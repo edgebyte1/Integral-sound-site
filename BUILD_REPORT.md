@@ -1,4 +1,4 @@
-# Integral Sound — Website Build Report
+# Integral Sound, Website Build Report
 
 **Client:** Rodney "Poj" Pollak
 **Business:** Integral Sound / Music Therapy Hub
@@ -13,33 +13,33 @@
 Single-page responsive website for Rodney Pollak's music therapy and sound healing practice, combining his clinical Music Therapy Hub brand with his Integral Sound journey offerings.
 
 ### Sections Included
-1. **Navigation** — Sticky, transparent-to-solid on scroll, mobile hamburger menu
-2. **Hero** — Animated concentric sound wave rings, headline "Where Music Becomes Medicine", dual CTA
-3. **Trust Bar** — 8+ years experience, NDIS registered, RMT credential, 4 healthcare settings
-4. **As Seen In** — Calvary Health Care, Monash Health, Humans Being Counselling, Caring For Kids
-5. **About** — Full bio, credentials list, profile photo from TheOrg CDN
-6. **Services** — 6 cards: Individual Music Therapy, Integral Sound Journeys, Paediatric, Corporate Wellness, Palliative/Aged Care, Mental Health
-7. **Sound Journey Feature** — Dedicated section with Einstein quote, session details (duration, format, what to bring)
-8. **Who I Work With** — 6 audience cards: Children, Adults, NDIS, Hospital/Palliative, Aged Care, Corporate
-9. **Testimonials** — 3 review cards (placeholder names — replace with real testimonials when available)
-10. **FAQ** — 10 questions with accordion, full FAQ schema markup for Google snippets
-11. **CTA Banner** — "Let Sound Find What Words Cannot"
-12. **Contact** — Form with interest dropdown, location/email/social info, NDIS badge
-13. **Footer** — Copyright, nav links
+1. **Navigation**, Sticky, transparent-to-solid on scroll, mobile hamburger menu
+2. **Hero**, Animated concentric sound wave rings, headline "Where Music Becomes Medicine", dual CTA
+3. **Trust Bar**, 8+ years experience, NDIS registered, RMT credential, 4 healthcare settings
+4. **As Seen In**, Calvary Health Care, Monash Health, Humans Being Counselling, Caring For Kids
+5. **About**, Full bio, credentials list, profile photo from TheOrg CDN
+6. **Services**, 6 cards: Individual Music Therapy, Integral Sound Journeys, Paediatric, Corporate Wellness, Palliative/Aged Care, Mental Health
+7. **Sound Journey Feature**, Dedicated section with Einstein quote, session details (duration, format, what to bring)
+8. **Who I Work With**, 6 audience cards: Children, Adults, NDIS, Hospital/Palliative, Aged Care, Corporate
+9. **Testimonials**, 3 review cards (placeholder names, replace with real testimonials when available)
+10. **FAQ**, 10 questions with accordion, full FAQ schema markup for Google snippets
+11. **CTA Banner**, "Let Sound Find What Words Cannot"
+12. **Contact**, Form with interest dropdown, location/email/social info, NDIS badge
+13. **Footer**, Copyright, nav links
 
 ### Integrations Wired
-- Contact form (frontend only — needs backend: Formspree, Netlify Forms, or Make.com webhook)
+- Contact form (frontend only, needs backend: Formspree, Netlify Forms, or Make.com webhook)
 - Social links: Instagram (@poj.integral.sound), Facebook, LinkedIn
 - SBS podcast feature link
 
 ### Placeholders to Replace
-- `rodney@musictherapyhub.com` — confirm correct email address
-- Testimonials — currently using representative quotes; replace with real client testimonials
-- ABN — "ABN to be confirmed" in footer
-- Profile photo — currently pulling from TheOrg CDN; replace with a high-res professional headshot
-- Contact form backend — currently a frontend-only mock; wire to Formspree, Netlify Forms, or a Make.com webhook
-- Google Maps embed — can be added to the contact section
-- Google Analytics 4 tag — add to `<head>` when tracking ID is ready
+- `rodney@musictherapyhub.com`, confirm correct email address
+- Testimonials, currently using representative quotes; replace with real client testimonials
+- ABN, "ABN to be confirmed" in footer
+- Profile photo, currently pulling from TheOrg CDN; replace with a high-res professional headshot
+- Contact form backend, currently a frontend-only mock; wire to Formspree, Netlify Forms, or a Make.com webhook
+- Google Maps embed, can be added to the contact section
+- Google Analytics 4 tag, add to `<head>` when tracking ID is ready
 
 ---
 
@@ -52,8 +52,8 @@ Single-page responsive website for Rodney Pollak's music therapy and sound heali
 **Meta Description:** "Registered Music Therapist and Sound Journey Facilitator in Melbourne. NDIS registered. Music therapy for mental health, paediatrics, disability, palliative care & immersive sound healing experiences."
 
 **Schema Types:**
-- `HealthBusiness` — full business details, founder, services
-- `FAQPage` — 8 questions with answers (Google snippet eligible)
+- `HealthBusiness`, full business details, founder, services
+- `FAQPage`, 8 questions with answers (Google snippet eligible)
 
 **On-Page SEO:**
 - Single H1 per page
@@ -80,28 +80,28 @@ Single-page responsive website for Rodney Pollak's music therapy and sound heali
 | Cream | #faf7f0 | Highlight text |
 
 ### Typography
-- **Headings:** Cormorant Garamond (Google Fonts) — elegant, therapeutic, warm
-- **Body:** Inter (Google Fonts) — clean, modern, highly readable
+- **Headings:** Cormorant Garamond (Google Fonts), elegant, therapeutic, warm
+- **Body:** Inter (Google Fonts), clean, modern, highly readable
 
 ### Photo Sources
 - Profile photo: TheOrg CDN (Rodney's professional headshot)
-- No other photos currently embedded — all visual interest comes from the design system (waves, gradients, cards)
+- No other photos currently embedded, all visual interest comes from the design system (waves, gradients, cards)
 
 ---
 
 ## Recommendations for Rodney
 
 ### Immediate Actions
-1. **Professional headshot** — replace the TheOrg photo with a high-res image of Rodney with instruments
-2. **Real testimonials** — collect 3–5 from clients/participants and replace the placeholders
-3. **Confirm email** — verify the contact email address
-4. **ABN** — add Music Therapy Hub's ABN to the footer
-5. **Contact form backend** — wire to Formspree (free tier) or a Make.com webhook
+1. **Professional headshot**, replace the TheOrg photo with a high-res image of Rodney with instruments
+2. **Real testimonials**, collect 3–5 from clients/participants and replace the placeholders
+3. **Confirm email**, verify the contact email address
+4. **ABN**, add Music Therapy Hub's ABN to the footer
+5. **Contact form backend**, wire to Formspree (free tier) or a Make.com webhook
 
 ### Quick SEO Wins
-1. **Google Search Console** — set up and submit the sitemap
-2. **Google Business Profile** — claim/verify for Music Therapy Hub in St Kilda East
-3. **Google Analytics 4** — add tracking tag to `<head>`
+1. **Google Search Console**, set up and submit the sitemap
+2. **Google Business Profile**, claim/verify for Music Therapy Hub in St Kilda East
+3. **Google Analytics 4**, add tracking tag to `<head>`
 
 ### Photography Needed
 - Rodney playing singing bowls in a group setting
@@ -111,12 +111,12 @@ Single-page responsive website for Rodney Pollak's music therapy and sound heali
 - Studio/treatment room interior
 
 ### Phase 2 Suggestions
-- **Event listings section** — pull upcoming sound journeys from Humanitix or Eventbrite
-- **Blog** — 3 starter articles: "What to Expect at Your First Sound Journey", "Music Therapy vs Sound Healing: What's the Difference?", "How NDIS Funds Music Therapy"
-- **Online booking integration** — Calendly or Acuity for individual sessions
-- **Instagram feed embed** — show latest @poj.integral.sound posts
-- **Video** — embed the SBS podcast or a short promo video in the hero/about section
-- **Review widget** — Google Reviews integration once reviews accumulate
+- **Event listings section**, pull upcoming sound journeys from Humanitix or Eventbrite
+- **Blog**, 3 starter articles: "What to Expect at Your First Sound Journey", "Music Therapy vs Sound Healing: What's the Difference?", "How NDIS Funds Music Therapy"
+- **Online booking integration**, Calendly or Acuity for individual sessions
+- **Instagram feed embed**, show latest @poj.integral.sound posts
+- **Video**, embed the SBS podcast or a short promo video in the hero/about section
+- **Review widget**, Google Reviews integration once reviews accumulate
 
 ---
 
