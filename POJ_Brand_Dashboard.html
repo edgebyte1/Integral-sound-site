@@ -1,0 +1,1393 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>POJ Integral Sound — Brand Curation Dashboard</title>
+<style>
+  @import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap');
+
+  * { margin:0; padding:0; box-sizing:border-box; }
+
+  :root {
+    --bg: #1a1a1a;
+    --bg-card: #242424;
+    --bg-card-hover: #2c2c2c;
+    --bg-section: #1e1e1e;
+    --text: #e8e4de;
+    --text-muted: #9a958e;
+    --text-dim: #6b6660;
+    --accent: #c8b89a;
+    --accent-bright: #e0d4bc;
+    --clinical: #5b9bd5;
+    --experiential: #c97b4b;
+    --corporate: #6bae8a;
+    --border: #333;
+    --border-light: #3a3a3a;
+    --danger: #d9534f;
+    --success: #5cb85c;
+    --warning: #f0ad4e;
+  }
+
+  body {
+    font-family: 'Inter', -apple-system, sans-serif;
+    background: var(--bg);
+    color: var(--text);
+    line-height: 1.6;
+    -webkit-font-smoothing: antialiased;
+  }
+
+  /* ── HEADER ── */
+  .header {
+    background: linear-gradient(135deg, #1a1a1a 0%, #2a2520 100%);
+    border-bottom: 1px solid var(--border);
+    padding: 28px 40px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+  }
+  .header-left h1 {
+    font-size: 22px;
+    font-weight: 700;
+    color: var(--accent-bright);
+    letter-spacing: -0.5px;
+  }
+  .header-left .subtitle {
+    font-size: 12px;
+    color: var(--text-muted);
+    margin-top: 2px;
+    font-weight: 400;
+  }
+  .header-right {
+    display: flex;
+    gap: 8px;
+    align-items: center;
+  }
+  .header-badge {
+    font-size: 10px;
+    padding: 4px 10px;
+    border-radius: 20px;
+    font-weight: 600;
+    text-transform: uppercase;
+    letter-spacing: 0.5px;
+  }
+  .badge-clinical { background: rgba(91,155,213,0.15); color: var(--clinical); border: 1px solid rgba(91,155,213,0.3); }
+  .badge-experiential { background: rgba(201,123,75,0.15); color: var(--experiential); border: 1px solid rgba(201,123,75,0.3); }
+  .badge-corporate { background: rgba(107,174,138,0.15); color: var(--corporate); border: 1px solid rgba(107,174,138,0.3); }
+
+  /* ── NAV ── */
+  .nav-bar {
+    display: flex;
+    gap: 0;
+    border-bottom: 1px solid var(--border);
+    background: var(--bg-section);
+    padding: 0 40px;
+    overflow-x: auto;
+  }
+  .nav-btn {
+    padding: 14px 20px;
+    font-size: 12px;
+    font-weight: 500;
+    color: var(--text-muted);
+    cursor: pointer;
+    border: none;
+    background: none;
+    border-bottom: 2px solid transparent;
+    transition: all 0.2s;
+    white-space: nowrap;
+    letter-spacing: 0.3px;
+  }
+  .nav-btn:hover { color: var(--text); }
+  .nav-btn.active { color: var(--accent-bright); border-bottom-color: var(--accent); font-weight: 600; }
+
+  /* ── MAIN ── */
+  .main { padding: 32px 40px; max-width: 1400px; margin: 0 auto; }
+
+  /* ── CARDS ── */
+  .card-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(320px, 1fr)); gap: 20px; margin-bottom: 32px; }
+  .card {
+    background: var(--bg-card);
+    border: 1px solid var(--border);
+    border-radius: 12px;
+    padding: 24px;
+    transition: all 0.2s;
+  }
+  .card:hover { background: var(--bg-card-hover); border-color: var(--border-light); }
+  .card-label {
+    font-size: 10px;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+    color: var(--text-dim);
+    margin-bottom: 8px;
+    font-weight: 600;
+  }
+  .card-value {
+    font-size: 28px;
+    font-weight: 700;
+    color: var(--accent-bright);
+    line-height: 1.2;
+  }
+  .card-sub { font-size: 12px; color: var(--text-muted); margin-top: 6px; }
+
+  /* ── STAT CARDS (smaller) ── */
+  .stat-row { display: grid; grid-template-columns: repeat(auto-fill, minmax(200px, 1fr)); gap: 14px; margin-bottom: 28px; }
+  .stat-card {
+    background: var(--bg-card);
+    border: 1px solid var(--border);
+    border-radius: 10px;
+    padding: 16px 20px;
+  }
+  .stat-card .stat-num { font-size: 22px; font-weight: 700; color: var(--accent-bright); }
+  .stat-card .stat-label { font-size: 11px; color: var(--text-muted); margin-top: 2px; }
+
+  /* ── SECTIONS ── */
+  .section { margin-bottom: 36px; }
+  .section-title {
+    font-size: 16px;
+    font-weight: 700;
+    color: var(--text);
+    margin-bottom: 16px;
+    padding-bottom: 8px;
+    border-bottom: 1px solid var(--border);
+    display: flex;
+    align-items: center;
+    gap: 8px;
+  }
+  .section-title .dot {
+    width: 8px; height: 8px; border-radius: 50%; display: inline-block;
+  }
+
+  /* ── TABLES ── */
+  .table-wrap { overflow-x: auto; }
+  table { width: 100%; border-collapse: collapse; font-size: 13px; }
+  th {
+    text-align: left;
+    padding: 10px 14px;
+    font-size: 10px;
+    text-transform: uppercase;
+    letter-spacing: 0.8px;
+    color: var(--text-dim);
+    font-weight: 600;
+    border-bottom: 1px solid var(--border);
+    background: var(--bg-section);
+  }
+  td {
+    padding: 10px 14px;
+    border-bottom: 1px solid var(--border);
+    color: var(--text-muted);
+    vertical-align: top;
+  }
+  tr:hover td { background: rgba(200,184,154,0.03); }
+
+  /* ── TAGS ── */
+  .tag {
+    display: inline-block;
+    font-size: 10px;
+    padding: 3px 8px;
+    border-radius: 4px;
+    font-weight: 500;
+    margin: 2px 2px;
+  }
+  .tag-clinical { background: rgba(91,155,213,0.12); color: var(--clinical); }
+  .tag-experiential { background: rgba(201,123,75,0.12); color: var(--experiential); }
+  .tag-corporate { background: rgba(107,174,138,0.12); color: var(--corporate); }
+  .tag-neutral { background: rgba(200,184,154,0.1); color: var(--text-muted); }
+  .tag-status { background: rgba(92,184,92,0.12); color: var(--success); }
+  .tag-warning { background: rgba(240,173,78,0.12); color: var(--warning); }
+  .tag-danger { background: rgba(217,83,79,0.12); color: var(--danger); }
+
+  /* ── PILLAR CARDS ── */
+  .pillar-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 20px; margin-bottom: 28px; }
+  .pillar-card {
+    background: var(--bg-card);
+    border: 1px solid var(--border);
+    border-radius: 12px;
+    padding: 24px;
+    position: relative;
+    overflow: hidden;
+  }
+  .pillar-card::before {
+    content: '';
+    position: absolute;
+    top: 0; left: 0; right: 0;
+    height: 3px;
+  }
+  .pillar-card.clinical::before { background: var(--clinical); }
+  .pillar-card.experiential::before { background: var(--experiential); }
+  .pillar-card.corporate::before { background: var(--corporate); }
+  .pillar-card h3 { font-size: 15px; font-weight: 700; margin-bottom: 8px; }
+  .pillar-card p { font-size: 12px; color: var(--text-muted); line-height: 1.7; }
+  .pillar-meta { margin-top: 14px; padding-top: 12px; border-top: 1px solid var(--border); }
+  .pillar-meta div { font-size: 11px; color: var(--text-dim); margin-bottom: 4px; }
+  .pillar-meta span { color: var(--text-muted); }
+
+  /* ── TIMELINE ── */
+  .timeline { position: relative; padding-left: 28px; }
+  .timeline::before {
+    content: '';
+    position: absolute;
+    left: 8px; top: 0; bottom: 0;
+    width: 2px;
+    background: var(--border);
+  }
+  .tl-item { position: relative; margin-bottom: 28px; }
+  .tl-item::before {
+    content: '';
+    position: absolute;
+    left: -24px; top: 6px;
+    width: 12px; height: 12px;
+    border-radius: 50%;
+    background: var(--accent);
+    border: 2px solid var(--bg);
+  }
+  .tl-item.current::before { background: var(--success); box-shadow: 0 0 8px rgba(92,184,92,0.4); }
+  .tl-date { font-size: 10px; color: var(--text-dim); text-transform: uppercase; letter-spacing: 0.8px; font-weight: 600; }
+  .tl-title { font-size: 14px; font-weight: 600; color: var(--text); margin: 4px 0; }
+  .tl-body { font-size: 12px; color: var(--text-muted); line-height: 1.7; }
+
+  /* ── COPY PREVIEW ── */
+  .copy-block {
+    background: var(--bg-section);
+    border: 1px solid var(--border);
+    border-radius: 10px;
+    padding: 24px;
+    margin-bottom: 16px;
+  }
+  .copy-label {
+    font-size: 10px;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+    color: var(--accent);
+    font-weight: 600;
+    margin-bottom: 10px;
+  }
+  .copy-hero { font-size: 20px; font-weight: 700; color: var(--accent-bright); line-height: 1.3; margin-bottom: 6px; }
+  .copy-tagline { font-size: 16px; font-weight: 600; color: var(--text); margin-bottom: 8px; }
+  .copy-body { font-size: 13px; color: var(--text-muted); line-height: 1.8; }
+  .copy-cta {
+    display: inline-block;
+    margin-top: 12px;
+    padding: 8px 18px;
+    border-radius: 6px;
+    font-size: 12px;
+    font-weight: 600;
+    margin-right: 8px;
+  }
+  .cta-primary { background: var(--accent); color: var(--bg); }
+  .cta-secondary { background: transparent; color: var(--accent); border: 1px solid var(--accent); }
+
+  /* ── CHECKLIST ── */
+  .checklist { list-style: none; }
+  .checklist li {
+    display: flex;
+    align-items: flex-start;
+    gap: 10px;
+    padding: 10px 0;
+    border-bottom: 1px solid var(--border);
+    font-size: 13px;
+    color: var(--text-muted);
+  }
+  .check-icon {
+    width: 20px; height: 20px;
+    border-radius: 5px;
+    display: flex; align-items: center; justify-content: center;
+    font-size: 11px;
+    flex-shrink: 0;
+    margin-top: 1px;
+  }
+  .check-done { background: rgba(92,184,92,0.15); color: var(--success); }
+  .check-pending { background: rgba(240,173,78,0.15); color: var(--warning); }
+  .check-missing { background: rgba(217,83,79,0.1); color: var(--danger); }
+
+  /* ── LINKS TABLE ── */
+  td a { color: var(--accent); text-decoration: none; }
+  td a:hover { text-decoration: underline; color: var(--accent-bright); }
+
+  /* ── MODAL ── */
+  #modal-ovl {
+    display: none;
+    position: fixed; inset: 0;
+    background: rgba(0,0,0,0.6);
+    z-index: 900;
+    backdrop-filter: blur(4px);
+  }
+  #modal {
+    display: none;
+    position: fixed;
+    top: 50%; left: 50%;
+    transform: translate(-50%, -50%);
+    width: min(92vw, 700px);
+    max-height: 80vh;
+    background: var(--bg-card);
+    border: 1px solid var(--border);
+    border-radius: 14px;
+    z-index: 901;
+    flex-direction: column;
+    overflow: hidden;
+  }
+  #modal-hdr {
+    padding: 16px 24px;
+    background: linear-gradient(135deg, #2a2520, #1a1a1a);
+    border-bottom: 1px solid var(--border);
+    font-size: 14px;
+    font-weight: 600;
+    color: var(--accent-bright);
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+  }
+  #modal-close {
+    cursor: pointer;
+    color: var(--text-dim);
+    font-size: 18px;
+    background: none;
+    border: none;
+    padding: 4px;
+  }
+  #modal-close:hover { color: var(--text); }
+  #modal-body { padding: 20px 24px; overflow-y: auto; flex: 1; font-size: 13px; color: var(--text-muted); line-height: 1.8; }
+
+  /* ── TONE SPECTRUM ── */
+  .spectrum-bar {
+    height: 32px;
+    border-radius: 8px;
+    background: linear-gradient(to right, var(--clinical), var(--accent), var(--experiential));
+    position: relative;
+    margin: 20px 0 8px;
+  }
+  .spectrum-marker {
+    position: absolute;
+    top: -8px;
+    width: 3px; height: 48px;
+    background: var(--text);
+    border-radius: 2px;
+  }
+  .spectrum-labels {
+    display: flex;
+    justify-content: space-between;
+    font-size: 10px;
+    color: var(--text-dim);
+    text-transform: uppercase;
+    letter-spacing: 0.5px;
+  }
+
+  /* ── RESPONSIVE ── */
+  @media (max-width: 900px) {
+    .pillar-grid { grid-template-columns: 1fr; }
+    .card-grid { grid-template-columns: 1fr; }
+    .header { padding: 20px; }
+    .main { padding: 20px; }
+    .nav-bar { padding: 0 20px; }
+  }
+</style>
+</head>
+<body>
+
+<!-- HEADER -->
+<div class="header">
+  <div class="header-left">
+    <h1>POJ Integral Sound</h1>
+    <div class="subtitle">Brand Curation Dashboard — Curated by Cre8m8 for Elliot Del Greco — April 2026</div>
+  </div>
+  <div class="header-right">
+    <span class="header-badge badge-clinical">Clinical</span>
+    <span class="header-badge badge-experiential">Experiential</span>
+    <span class="header-badge badge-corporate">Corporate</span>
+  </div>
+</div>
+
+<!-- NAV -->
+<div class="nav-bar">
+  <button class="nav-btn active" onclick="showTab('overview')">Overview</button>
+  <button class="nav-btn" onclick="showTab('practitioner')">The Practitioner</button>
+  <button class="nav-btn" onclick="showTab('architecture')">Brand Architecture</button>
+  <button class="nav-btn" onclick="showTab('evolution')">Brand Evolution</button>
+  <button class="nav-btn" onclick="showTab('copy')">Website Copy</button>
+  <button class="nav-btn" onclick="showTab('discovery')">Discovery Notes</button>
+  <button class="nav-btn" onclick="showTab('competitive')">Competitive</button>
+  <button class="nav-btn" onclick="showTab('checklist')">Build Checklist</button>
+  <button class="nav-btn" onclick="showTab('execution')">Project Execution</button>
+  <button class="nav-btn" onclick="showTab('links')">Source Links</button>
+</div>
+
+<!-- MODAL -->
+<div id="modal-ovl" onclick="closeModal()"></div>
+<div id="modal">
+  <div id="modal-hdr"><span id="modal-title"></span><button id="modal-close" onclick="closeModal()">&times;</button></div>
+  <div id="modal-body"></div>
+</div>
+
+<!-- MAIN -->
+<div class="main" id="main-content"></div>
+
+<script>
+// ── DATA ──
+const PRACTITIONER = {
+  name: 'Rodney Pollak',
+  alias: 'Poj',
+  pronouns: 'He/Him',
+  location: 'St Kilda East, Melbourne, VIC 3183',
+  education: 'Yavneh College (Melbourne)',
+  qualifications: [
+    'Masters of Music Therapy',
+    'Registered Music Therapist (since 2017)',
+    'Certificate in Foundations of Integral Sound Healing',
+    'Bachelor of Psychology and Management Marketing'
+  ],
+  ndis: {
+    legalName: 'POLLAK, RODNEY S',
+    abn: '96754692317',
+    status: 'Approved',
+    validUntil: '18 May 2026',
+    groups: ['Innov Community Participation', 'Therapeutic Supports']
+  },
+  specialAreas: [
+    'Hospitals (palliative care, inpatient, mental health, secure extended care)',
+    'Community (at-home visits)',
+    'Not-for-profit organisations',
+    'Corporate & workplace',
+    'Mental health & trauma',
+    'Progressive neurological disorders',
+    'Schizoaffective disorders',
+    'Adolescents & paediatrics',
+    'Disability',
+    'Aged care and dementia',
+    'Palliative care (end of life)',
+    'Sound bath: group relaxation',
+    'Staff wellness'
+  ],
+  collaborations: [
+    { name: 'Humans Being Counselling', detail: 'Integral sound bath meditation sessions alongside Jeremy Neumann', type: 'ongoing' },
+    { name: 'Wanderlust Festival', detail: 'Sound baths on the Gold Coast with Saint Haven', type: 'event' },
+    { name: 'AN/ARI Balaclava', detail: 'Integral Sound Journey with naturopath Adina (Apr 2023)', type: 'event' },
+    { name: 'Very Special Kids', detail: 'Group songwriting workshop at retreat', type: 'event' },
+    { name: 'Giddy Garden', detail: 'Sound Journey Meditation at Imagination Workshop Day (Dec 2023)', type: 'event' },
+    { name: 'Caring For Kids Clinic', detail: 'Previously listed as team member (Glen Iris) — page now removed', type: 'past' }
+  ]
+};
+
+const PILLARS = [
+  {
+    name: 'Music Therapy Hub',
+    color: 'clinical',
+    tagline: 'Clinical music therapy supporting mental health, neurodiversity and emotional wellbeing.',
+    audience: 'Carers, parents, NDIS carers',
+    need: 'Authority, credibility, clinical validity',
+    conversion: 'Trust-first, evidence-based, clear NDIS/referral pathways',
+    status: 'Established (since 2021)'
+  },
+  {
+    name: 'Integral Sound',
+    color: 'experiential',
+    tagline: 'Sound-based sessions for nervous system regulation, deep rest and embodied awareness.',
+    audience: 'Experiential/wellness seekers, retreat-goers, collaborators',
+    need: 'Sensory, immersive, grounded language',
+    conversion: 'Experience-led, booking-focused',
+    status: 'Emerging identity'
+  },
+  {
+    name: 'Corporate Wellbeing',
+    color: 'corporate',
+    tagline: 'Nervous system regulation experiences designed to improve focus, reduce stress and support team performance.',
+    audience: 'Corporate buildings, service providers, conference organisers',
+    need: 'ROI language, team performance, preventative health framing',
+    conversion: 'Monthly retainer model, ongoing relationship',
+    status: 'New — not in original proposal'
+  }
+];
+
+const NAV_PAGES = [
+  { page: 'Home', status: 'Copy written', pillar: 'all' },
+  { page: 'Music Therapy', status: 'Copy needed', pillar: 'clinical' },
+  { page: 'Integral Sound', status: 'Copy needed', pillar: 'experiential' },
+  { page: 'Workshops & Events', status: 'Copy needed', pillar: 'experiential' },
+  { page: 'Corporate Wellbeing', status: 'Copy needed', pillar: 'corporate' },
+  { page: 'End of Life Support', status: 'Copy needed', pillar: 'clinical' },
+  { page: 'Contact', status: 'Copy needed', pillar: 'all' }
+];
+
+const LINKS = [
+  { source: 'Instagram', url: 'https://www.instagram.com/poj.integral.sound/', note: '@poj.integral.sound — Music Therapist | Sound Journey Facilitator' },
+  { source: 'LinkedIn', url: 'https://www.linkedin.com/in/rodney-pollak-66073870/', note: 'Director at Music Therapy Hub — 306 connections, 318 followers' },
+  { source: 'Current Website', url: 'https://www.musictherapyhub.com/', note: 'Wix-based, St Kilda East — visually outdated' },
+  { source: 'SBS Hebrew Podcast', url: 'https://www.sbs.com.au/language/hebrew/en/podcast-episode/the-power-of-music-with-rodney-pollak/4yvo76plf', note: '"The Power of Music" — Aug 2023, 14m46s, hosted by Amit Rehak' },
+  { source: 'NDIS Registration', url: 'https://www.ndiscommission.gov.au/provider-registration/music-therapy-hub', note: 'Approved until 18 May 2026' },
+  { source: 'Humanitix Event', url: 'https://events.humanitix.com/integral-sound-an-immersive-experience-for-digestion-and-rejuvenation', note: 'Sound Journey at AN/ARI Balaclava — Apr 2023' },
+  { source: 'Humans Being', url: 'https://humansbeing.com.au/mindfulness-studio/', note: 'Sound bath meditation in mindfulness studio' },
+  { source: 'Sound Healing Melb (competitor)', url: 'https://soundhealingmelbourne.com/', note: 'Romy Paltoglou — Peter Hess method' },
+  { source: 'Facebook (Giddy Garden)', url: 'https://www.facebook.com/photo.php?fbid=122114952728133481&id=61554004444179&set=a.122101708304133481', note: 'Sound Journey at Imagination Workshop Day — Dec 2023' },
+  { source: 'Facebook (Caring For Kids)', url: 'https://www.facebook.com/CaringForKidsClinic/photos/rodney-pollak-is-a-registered-music-therapist-who-is-passionate-about-connecting/204861085591042/', note: 'Team intro post — Apr 2023 (page now removed)' },
+  { source: 'Facebook (Personal)', url: 'https://www.facebook.com/rodney.pollak/', note: 'Personal profile' },
+  { source: 'Brand Proposal PDF', url: '#', note: 'POJ_BrandProp_V2.pdf — Hannah Grey Design, 2025-2026' }
+];
+
+const CHECKLIST = {
+  copy: [
+    { item: 'Home page copy', done: true },
+    { item: 'Music Therapy page (full clinical services detail)', done: false },
+    { item: 'Integral Sound page (session descriptions, what to expect)', done: false },
+    { item: 'Workshops & Events page (upcoming, past collaborations)', done: false },
+    { item: 'Corporate Wellbeing page (value prop, retainer model, case studies)', done: false },
+    { item: 'End of Life Support page (palliative approach, sensitivity framing)', done: false },
+    { item: 'Contact page (booking process, location, enquiry form)', done: false },
+    { item: 'About / Bio copy', done: false },
+    { item: 'Testimonials (clinical and experiential)', done: false }
+  ],
+  assets: [
+    { item: 'Brand identity deliverables from Hannah Grey (logo, colours, typography)', done: false },
+    { item: 'Photography / imagery direction', done: false },
+    { item: 'Platform decision (Wix / Framer / other)', done: false },
+    { item: 'Booking / enquiry system choice', done: false },
+    { item: 'Domain purchase (poj-integralsound.com)', done: false },
+    { item: 'Domain purchase (portalofjourneys.com)', done: false },
+    { item: 'Final brand name confirmation', done: false }
+  ]
+};
+
+const PROJECT_PHASES = [
+  {
+    phase: 'Phase 0: Foundation',
+    status: 'in-progress',
+    tasks: [
+      { task: 'Brand curation & research', owner: 'Claude + Elliot', tool: 'Cowork (this dashboard)', status: 'done', notes: 'Complete — all sources researched, copy extracted, competitive mapped' },
+      { task: 'Resolve brand name (Poj Integral Sound vs MTH × Integral Sound)', owner: 'Elliot + Poj', tool: 'Client conversation', status: 'blocked', notes: 'Proposal and client copy diverge — needs alignment before anything else' },
+      { task: 'Secure domains', owner: 'Elliot', tool: 'Cloudflare / registrar', status: 'todo', notes: 'poj-integralsound.com + portalofjourneys.com both available per proposal' },
+      { task: 'Set up Google Business Profile', owner: 'Elliot + Claude', tool: 'Chrome (manual) + Claude for copy', status: 'todo', notes: 'Claude drafts business description, categories, service listings. Elliot creates account.' },
+      { task: 'Create project brief document', owner: 'Claude', tool: 'Cowork', status: 'in-progress', notes: 'This dashboard IS the brief — will export to doc if needed' }
+    ]
+  },
+  {
+    phase: 'Phase 1: Brand Identity',
+    status: 'not-started',
+    tasks: [
+      { task: 'Define brand archetype', owner: 'Claude + Elliot', tool: 'Cowork research + discussion', status: 'todo', notes: 'Claude can propose archetypes based on curation; Elliot + Poj validate' },
+      { task: 'Colour palette exploration', owner: 'Claude + Elliot', tool: 'Claude (generates palettes as code/swatches) + Canva', status: 'todo', notes: 'Claude generates palette options; refine in Canva or Coolors' },
+      { task: 'Typography selection', owner: 'Claude + Elliot', tool: 'Google Fonts + Claude recommendations', status: 'todo', notes: 'Claude recommends pairings based on brand positioning; preview in Google Fonts' },
+      { task: 'Logo concept exploration', owner: 'Elliot', tool: 'ChatGPT image gen (GPT-4o) → refine in Canva', status: 'todo', notes: 'Use GPT-4o to iterate on concepts. Sound-wave, textural, organic geometric direction. Export SVG from Canva.' },
+      { task: 'Logo refinement + production files', owner: 'Elliot', tool: 'Canva Pro (SVG export) or Looka/Brandmark', status: 'todo', notes: 'Need: primary logo, symbol mark, colour variations, PNG + SVG' },
+      { task: 'Social templates (event tile + text tile)', owner: 'Elliot', tool: 'Canva', status: 'todo', notes: '2x templates per brand proposal — apply new colours/fonts/logo' },
+      { task: 'Mini brand guide', owner: 'Claude', tool: 'Cowork → PDF or DOCX', status: 'todo', notes: 'Claude compiles logo usage, colours, fonts, tone of voice into a deliverable doc' },
+      { task: 'Tone of voice guide', owner: 'Claude', tool: 'Cowork', status: 'todo', notes: 'Define brand voice from the tonal spectrum already mapped — clinical-warm middle' },
+      { task: 'Image style direction', owner: 'Claude + Elliot', tool: 'ChatGPT image gen for mood boards', status: 'todo', notes: 'Generate sample imagery in the textural/sensory direction from Hannah\'s mood board' }
+    ]
+  },
+  {
+    phase: 'Phase 2: Website Build',
+    status: 'not-started',
+    tasks: [
+      { task: 'Finalise sitemap + IA', owner: 'Claude + Elliot', tool: 'Cowork', status: 'todo', notes: '7 pages confirmed — need to resolve About/Bio and Testimonials placement' },
+      { task: 'Write remaining page copy (6 pages)', owner: 'Claude + Poj', tool: 'Cowork + client review', status: 'todo', notes: 'Music Therapy, Integral Sound, Workshops, Corporate, End of Life, Contact' },
+      { task: 'Build Home page', owner: 'Elliot', tool: 'HTML + Cloudflare Pages (existing pipeline)', status: 'in-progress', notes: 'Already started in another session — copy is ready' },
+      { task: 'Build remaining pages', owner: 'Elliot + Claude', tool: 'HTML + Claude for code generation', status: 'todo', notes: 'Claude generates HTML/CSS per page, Elliot integrates and deploys' },
+      { task: 'Responsive design (mobile + desktop)', owner: 'Elliot + Claude', tool: 'HTML/CSS', status: 'todo', notes: 'Build mobile-first — test across devices' },
+      { task: 'Booking/enquiry system', owner: 'Elliot', tool: 'Calendly / Cal.com / custom form', status: 'todo', notes: 'Decide on system — embed or link. Contact form at minimum.' },
+      { task: 'Domain redirect from musictherapyhub.com', owner: 'Elliot', tool: 'DNS / Cloudflare', status: 'todo', notes: 'Old site redirects to new domain once live' },
+      { task: 'Testing + QA', owner: 'Elliot', tool: 'Chrome + mobile devices', status: 'todo', notes: 'Cross-browser, mobile, forms, links, speed' }
+    ]
+  },
+  {
+    phase: 'Phase 3: Content & SEO',
+    status: 'not-started',
+    tasks: [
+      { task: 'Blog architecture (section on site)', owner: 'Elliot + Claude', tool: 'HTML or CMS integration', status: 'todo', notes: 'Decide: static blog pages or CMS (Notion-powered, markdown, etc.)' },
+      { task: 'Write 3-5 launch blog posts', owner: 'Claude', tool: 'Cowork', status: 'todo', notes: 'Topics: What is music therapy, Sound bath vs music therapy, Nervous system regulation, Corporate wellbeing through sound, End of life music therapy' },
+      { task: 'SEO meta tags + page titles', owner: 'Claude', tool: 'Cowork', status: 'todo', notes: 'Write title tags, meta descriptions, OG tags for all pages' },
+      { task: 'Google Business Profile — full setup', owner: 'Elliot + Claude', tool: 'Chrome + Claude for copy', status: 'todo', notes: 'Business description, categories, services, photos, hours, service area' },
+      { task: 'Schema markup (LocalBusiness + MedicalBusiness)', owner: 'Claude', tool: 'Cowork → JSON-LD', status: 'todo', notes: 'Structured data for Google — clinical credibility signal' }
+    ]
+  },
+  {
+    phase: 'Phase 4: Launch & Handover',
+    status: 'not-started',
+    tasks: [
+      { task: 'Transition announcement message', owner: 'Claude + Poj', tool: 'Cowork', status: 'todo', notes: 'Short message for social/email announcing the rebrand' },
+      { task: 'Go live — switch DNS', owner: 'Elliot', tool: 'Cloudflare', status: 'todo', notes: 'Point new domain to Cloudflare Pages build' },
+      { task: 'Verify redirects from old domain', owner: 'Elliot', tool: 'Chrome', status: 'todo', notes: 'musictherapyhub.com → new site' },
+      { task: 'Client handover + tutorial', owner: 'Elliot', tool: 'Loom / meeting', status: 'todo', notes: 'How to update content, add events, manage enquiries' }
+    ]
+  }
+];
+
+const TOOL_GUIDE = [
+  { task: 'Logo exploration & concepts', tool: 'ChatGPT (GPT-4o image gen)', why: 'Best current AI for iterative visual concepts. Describe the direction, generate 20-30 options, refine. Not production-ready but great for direction.', alternative: 'Midjourney (if you get access) — higher aesthetic quality but less iterative control' },
+  { task: 'Logo production files', tool: 'Canva Pro', why: 'Take the best GPT concept, recreate/refine in Canva. Export SVG + PNG. Canva has good vector editing for simple marks.', alternative: 'Looka or Brandmark for AI-generated production logos if Canva isn\'t enough' },
+  { task: 'Colour palettes', tool: 'Claude (Cowork) + Coolors.co', why: 'Claude generates palette codes based on brand strategy. Preview and tweak in Coolors or Canva.', alternative: 'Canva colour palette generator' },
+  { task: 'Typography', tool: 'Google Fonts + Claude recs', why: 'Claude recommends pairings. Preview at fonts.google.com. All free, web-optimised.', alternative: 'Fontpair.co for curated pairings' },
+  { task: 'Social templates', tool: 'Canva', why: 'Best tool for this. Apply brand colours/fonts/logo, create event + text tile templates. Share as editable links with Poj.', alternative: 'Figma if you want more design control' },
+  { task: 'Website copy (all pages)', tool: 'Claude (Cowork)', why: 'Already have the brand voice mapped. Claude writes copy in the clinical-warm tone, Poj reviews.', alternative: 'N/A — Claude is the best tool for this' },
+  { task: 'Website build', tool: 'HTML/CSS/JS + Cloudflare Pages', why: 'You already have this pipeline. Full control, fast, cheap. Claude generates the code, you deploy.', alternative: 'Webflow (connected) if you want visual editing + CMS for Poj' },
+  { task: 'Blog posts', tool: 'Claude (Cowork)', why: 'SEO-optimised long-form content. Claude writes, Poj reviews for clinical accuracy.', alternative: 'N/A' },
+  { task: 'Image generation (mood boards, hero images)', tool: 'ChatGPT (GPT-4o image gen)', why: 'Generate textural, sound-wave inspired imagery. Grainy, organic, warm tones per the mood board direction.', alternative: 'Higgsfield for video/animation content (events, social reels)' },
+  { task: 'Brand guide document', tool: 'Claude (Cowork) → PDF/DOCX', why: 'Claude compiles everything into a formatted deliverable. Use the pdf or docx skill.', alternative: 'Canva for a more visual brand guide' },
+  { task: 'Google Business Profile', tool: 'Chrome (manual) + Claude for copy', why: 'Must be set up manually via Google. Claude drafts all the content.', alternative: 'N/A' },
+  { task: 'SEO + schema markup', tool: 'Claude (Cowork)', why: 'Claude generates meta tags, JSON-LD structured data, sitemap.xml.', alternative: 'N/A' },
+  { task: 'Project tracking', tool: 'This dashboard', why: 'Update status here as work progresses. Single source of truth.', alternative: 'Notion if you want Poj to have access too' }
+];
+
+// ── STATE ──
+let CUR_TAB = 'overview';
+
+// ── HELPERS ──
+function esc(s) { return String(s).replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/>/g,'&gt;').replace(/"/g,'&quot;'); }
+
+function showTab(tab) {
+  CUR_TAB = tab;
+  document.querySelectorAll('.nav-btn').forEach(b => b.classList.toggle('active', b.textContent.trim().toLowerCase().replace(/\s+/g,'') === tab.toLowerCase().replace(/\s+/g,'')));
+  // manual match
+  document.querySelectorAll('.nav-btn').forEach(b => {
+    const map = {
+      'Overview': 'overview',
+      'The Practitioner': 'practitioner',
+      'Brand Architecture': 'architecture',
+      'Brand Evolution': 'evolution',
+      'Website Copy': 'copy',
+      'Discovery Notes': 'discovery',
+      'Competitive': 'competitive',
+      'Build Checklist': 'checklist',
+      'Project Execution': 'execution',
+      'Source Links': 'links'
+    };
+    b.classList.toggle('active', map[b.textContent.trim()] === tab);
+  });
+  render();
+}
+
+function openModal(title, html) {
+  document.getElementById('modal-title').textContent = title;
+  document.getElementById('modal-body').innerHTML = html;
+  document.getElementById('modal-ovl').style.display = 'block';
+  document.getElementById('modal').style.display = 'flex';
+}
+function closeModal() {
+  document.getElementById('modal-ovl').style.display = 'none';
+  document.getElementById('modal').style.display = 'none';
+}
+
+// ── RENDER ──
+function render() {
+  const el = document.getElementById('main-content');
+  switch(CUR_TAB) {
+    case 'overview': el.innerHTML = renderOverview(); break;
+    case 'practitioner': el.innerHTML = renderPractitioner(); break;
+    case 'architecture': el.innerHTML = renderArchitecture(); break;
+    case 'evolution': el.innerHTML = renderEvolution(); break;
+    case 'copy': el.innerHTML = renderCopy(); break;
+    case 'discovery': el.innerHTML = renderDiscovery(); break;
+    case 'competitive': el.innerHTML = renderCompetitive(); break;
+    case 'checklist': el.innerHTML = renderChecklist(); break;
+    case 'execution': el.innerHTML = renderExecution(); break;
+    case 'links': el.innerHTML = renderLinks(); break;
+  }
+}
+
+// ── TAB: OVERVIEW ──
+function renderOverview() {
+  const copyDone = CHECKLIST.copy.filter(c => c.done).length;
+  const copyTotal = CHECKLIST.copy.length;
+  const assetDone = CHECKLIST.assets.filter(c => c.done).length;
+  const assetTotal = CHECKLIST.assets.length;
+
+  return `
+    <div class="stat-row">
+      <div class="stat-card"><div class="stat-num">3</div><div class="stat-label">Brand Pillars</div></div>
+      <div class="stat-card"><div class="stat-num">7</div><div class="stat-label">Website Pages</div></div>
+      <div class="stat-card"><div class="stat-num">${copyDone}/${copyTotal}</div><div class="stat-label">Copy Sections Complete</div></div>
+      <div class="stat-card"><div class="stat-num">${assetDone}/${assetTotal}</div><div class="stat-label">Assets Confirmed</div></div>
+      <div class="stat-card"><div class="stat-num">7+</div><div class="stat-label">Years Experience</div></div>
+    </div>
+
+    <div class="section">
+      <div class="section-title">Brand Pillars</div>
+      <div class="pillar-grid">
+        ${PILLARS.map(p => `
+          <div class="pillar-card ${p.color}" onclick="openModal('${esc(p.name)}', renderPillarDetail(${PILLARS.indexOf(p)}))" style="cursor:pointer">
+            <div class="card-label">${esc(p.status)}</div>
+            <h3>${esc(p.name)}</h3>
+            <p>${esc(p.tagline)}</p>
+            <div class="pillar-meta">
+              <div>Audience: <span>${esc(p.audience)}</span></div>
+              <div>Conversion: <span>${esc(p.conversion)}</span></div>
+            </div>
+          </div>
+        `).join('')}
+      </div>
+    </div>
+
+    <div class="section">
+      <div class="section-title">Website Pages Status</div>
+      <div class="table-wrap">
+        <table>
+          <tr><th>Page</th><th>Pillar</th><th>Copy Status</th></tr>
+          ${NAV_PAGES.map(p => `
+            <tr>
+              <td style="color:var(--text);font-weight:500">${esc(p.page)}</td>
+              <td><span class="tag tag-${p.pillar === 'all' ? 'neutral' : p.pillar}">${esc(p.pillar)}</span></td>
+              <td><span class="tag ${p.status === 'Copy written' ? 'tag-status' : 'tag-warning'}">${esc(p.status)}</span></td>
+            </tr>
+          `).join('')}
+        </table>
+      </div>
+    </div>
+
+    <div class="section">
+      <div class="section-title">Key Decision Point</div>
+      <div class="card" style="border-left: 3px solid var(--warning)">
+        <div class="card-label" style="color:var(--warning)">Unresolved</div>
+        <div style="font-size:14px;font-weight:600;margin-bottom:8px;color:var(--text)">Brand Name Alignment</div>
+        <div style="font-size:13px;color:var(--text-muted);line-height:1.8">
+          The brand proposal recommended <strong style="color:var(--accent)">"Poj Integral Sound"</strong> as the master brand (personal name in brand).
+          The client's website copy uses <strong style="color:var(--accent)">"Music Therapy Hub × Integral Sound"</strong> (personal name removed).
+          This affects domain strategy, SEO, and the entire brand architecture. Needs resolution before build begins.
+        </div>
+      </div>
+    </div>
+  `;
+}
+
+function renderPillarDetail(idx) {
+  const p = PILLARS[idx];
+  return `
+    <div style="margin-bottom:16px">
+      <span class="tag tag-${p.color}" style="font-size:11px">${esc(p.status)}</span>
+    </div>
+    <p style="font-size:14px;color:var(--text);margin-bottom:16px;line-height:1.7">${esc(p.tagline)}</p>
+    <div style="display:grid;gap:12px">
+      <div><strong style="color:var(--text-dim);font-size:11px;text-transform:uppercase;letter-spacing:0.5px">Target Audience</strong><br/>${esc(p.audience)}</div>
+      <div><strong style="color:var(--text-dim);font-size:11px;text-transform:uppercase;letter-spacing:0.5px">Key Need</strong><br/>${esc(p.need)}</div>
+      <div><strong style="color:var(--text-dim);font-size:11px;text-transform:uppercase;letter-spacing:0.5px">Conversion Model</strong><br/>${esc(p.conversion)}</div>
+    </div>
+  `;
+}
+
+// ── TAB: PRACTITIONER ──
+function renderPractitioner() {
+  return `
+    <div class="card-grid">
+      <div class="card">
+        <div class="card-label">Full Name</div>
+        <div class="card-value" style="font-size:22px">${esc(PRACTITIONER.name)}</div>
+        <div class="card-sub">Goes by "${esc(PRACTITIONER.alias)}" — ${esc(PRACTITIONER.pronouns)}</div>
+      </div>
+      <div class="card">
+        <div class="card-label">Location</div>
+        <div class="card-value" style="font-size:18px">${esc(PRACTITIONER.location)}</div>
+        <div class="card-sub">${esc(PRACTITIONER.education)}</div>
+      </div>
+      <div class="card">
+        <div class="card-label">NDIS Registration</div>
+        <div class="card-value" style="font-size:18px;color:var(--success)">${esc(PRACTITIONER.ndis.status)}</div>
+        <div class="card-sub">Valid until ${esc(PRACTITIONER.ndis.validUntil)} — ABN: ${esc(PRACTITIONER.ndis.abn)}</div>
+      </div>
+    </div>
+
+    <div class="section">
+      <div class="section-title">Qualifications</div>
+      <div class="table-wrap">
+        <table>
+          <tr><th>Qualification</th></tr>
+          ${PRACTITIONER.qualifications.map(q => `<tr><td style="color:var(--text)">${esc(q)}</td></tr>`).join('')}
+        </table>
+      </div>
+    </div>
+
+    <div class="section">
+      <div class="section-title">Specialist Areas</div>
+      <div style="display:flex;flex-wrap:wrap;gap:6px">
+        ${PRACTITIONER.specialAreas.map(a => `<span class="tag tag-neutral">${esc(a)}</span>`).join('')}
+      </div>
+    </div>
+
+    <div class="section">
+      <div class="section-title">Collaborations & Venues</div>
+      <div class="table-wrap">
+        <table>
+          <tr><th>Partner / Venue</th><th>Detail</th><th>Type</th></tr>
+          ${PRACTITIONER.collaborations.map(c => `
+            <tr>
+              <td style="color:var(--text);font-weight:500">${esc(c.name)}</td>
+              <td>${esc(c.detail)}</td>
+              <td><span class="tag ${c.type === 'ongoing' ? 'tag-status' : c.type === 'past' ? 'tag-danger' : 'tag-neutral'}">${esc(c.type)}</span></td>
+            </tr>
+          `).join('')}
+        </table>
+      </div>
+    </div>
+
+    <div class="section">
+      <div class="section-title">Instagram Brand Signals</div>
+      <div class="card">
+        <div style="font-size:13px;color:var(--text-muted);line-height:1.8">
+          Content themes: nature immersion, river trips, slow living, live music (Parcels), community gatherings, mountains and stillness, nervous system reset through nature.
+          <br/><br/>
+          <strong style="color:var(--text)">Tone:</strong> Reflective, grounded, warm, non-performative. Personal without being oversharing. The Instagram presence feels like a practitioner who lives what they practice.
+        </div>
+      </div>
+    </div>
+  `;
+}
+
+// ── TAB: ARCHITECTURE ──
+function renderArchitecture() {
+  return `
+    <div class="section">
+      <div class="section-title">Current Brand Name</div>
+      <div class="copy-block">
+        <div class="copy-hero">Music Therapy Hub × Integral Sound</div>
+        <div class="copy-body">Co-equal pairing — neither brand subordinate to the other. Practitioner's personal name "Poj" does not appear in the public-facing brand name.</div>
+      </div>
+    </div>
+
+    <div class="section">
+      <div class="section-title">Three Pillars</div>
+      <div class="pillar-grid">
+        ${PILLARS.map(p => `
+          <div class="pillar-card ${p.color}">
+            <h3 style="color:var(--${p.color})">${esc(p.name)}</h3>
+            <p>${esc(p.tagline)}</p>
+            <div class="pillar-meta">
+              <div>Audience: <span>${esc(p.audience)}</span></div>
+              <div>Need: <span>${esc(p.need)}</span></div>
+              <div>Conversion: <span>${esc(p.conversion)}</span></div>
+            </div>
+          </div>
+        `).join('')}
+      </div>
+    </div>
+
+    <div class="section">
+      <div class="section-title">Navigation Structure (7 Pages)</div>
+      <div style="display:flex;gap:10px;flex-wrap:wrap;margin-bottom:20px">
+        ${NAV_PAGES.map(p => `
+          <div style="background:var(--bg-card);border:1px solid var(--border);border-radius:8px;padding:12px 18px;text-align:center;min-width:130px">
+            <div style="font-size:13px;font-weight:600;color:var(--text)">${esc(p.page)}</div>
+            <div style="font-size:10px;color:var(--text-dim);margin-top:4px"><span class="tag tag-${p.pillar === 'all' ? 'neutral' : p.pillar}" style="font-size:9px">${esc(p.pillar)}</span></div>
+          </div>
+        `).join('')}
+      </div>
+    </div>
+
+    <div class="section">
+      <div class="section-title">Tonal Spectrum</div>
+      <div class="card">
+        <div style="font-size:13px;color:var(--text-muted);margin-bottom:8px">The website copy deliberately sits in the clinical-but-warm middle ground, using nervous system regulation as the unifying language across all three pillars.</div>
+        <div class="spectrum-bar">
+          <div class="spectrum-marker" style="left:45%" title="Website copy lands here"></div>
+        </div>
+        <div class="spectrum-labels">
+          <span>Clinical / Evidence-based</span>
+          <span style="color:var(--text)">Website Copy ▲</span>
+          <span>Spiritual / Experiential</span>
+        </div>
+        <div style="margin-top:16px;font-size:12px;color:var(--text-dim);line-height:1.7">
+          <strong style="color:var(--clinical)">Clinical end:</strong> NDIS registration, "registered music therapist," "evidence-based" (current MTH site, NDIS listing)<br/>
+          <strong style="color:var(--accent)">Middle ground:</strong> "Nervous system regulation," "deep rest," "embodied awareness" (new website copy)<br/>
+          <strong style="color:var(--experiential)">Experiential end:</strong> "Ancient sound healing instruments... rebalance mind, body and soul" (Humans Being listing)
+        </div>
+      </div>
+    </div>
+
+    <div class="section">
+      <div class="section-title">Proposal vs. Client Direction</div>
+      <div class="table-wrap">
+        <table>
+          <tr><th>Element</th><th>Proposal (Hannah Grey)</th><th>Client Direction (Poj)</th><th>Status</th></tr>
+          <tr>
+            <td style="color:var(--text);font-weight:500">Brand Name</td>
+            <td>Poj Integral Sound</td>
+            <td>Music Therapy Hub × Integral Sound</td>
+            <td><span class="tag tag-warning">Divergent</span></td>
+          </tr>
+          <tr>
+            <td style="color:var(--text);font-weight:500">Architecture</td>
+            <td>Personal brand → MTH as clinical division</td>
+            <td>Co-equal pairing, no personal name</td>
+            <td><span class="tag tag-warning">Divergent</span></td>
+          </tr>
+          <tr>
+            <td style="color:var(--text);font-weight:500">Corporate Arm</td>
+            <td>Not mentioned</td>
+            <td>Third pillar — Corporate Wellbeing</td>
+            <td><span class="tag tag-experiential">New scope</span></td>
+          </tr>
+          <tr>
+            <td style="color:var(--text);font-weight:500">Workshops & Events</td>
+            <td>Not standalone page</td>
+            <td>Standalone nav item</td>
+            <td><span class="tag tag-experiential">New scope</span></td>
+          </tr>
+          <tr>
+            <td style="color:var(--text);font-weight:500">About / Bio</td>
+            <td>Dedicated section</td>
+            <td>Not in current nav</td>
+            <td><span class="tag tag-danger">Missing</span></td>
+          </tr>
+          <tr>
+            <td style="color:var(--text);font-weight:500">Testimonials</td>
+            <td>Dedicated section (clinical + experiential)</td>
+            <td>Not in current nav</td>
+            <td><span class="tag tag-danger">Missing</span></td>
+          </tr>
+          <tr>
+            <td style="color:var(--text);font-weight:500">Domain</td>
+            <td>poj-integralsound.com</td>
+            <td>TBC</td>
+            <td><span class="tag tag-warning">Unresolved</span></td>
+          </tr>
+        </table>
+      </div>
+    </div>
+  `;
+}
+
+// ── TAB: EVOLUTION ──
+function renderEvolution() {
+  return `
+    <div class="section">
+      <div class="section-title">Brand Timeline</div>
+      <div class="timeline">
+        <div class="tl-item">
+          <div class="tl-date">2017</div>
+          <div class="tl-title">Registered Music Therapist</div>
+          <div class="tl-body">Rodney Pollak becomes a registered music therapist with the Australian Music Therapy Association.</div>
+        </div>
+        <div class="tl-item">
+          <div class="tl-date">2021</div>
+          <div class="tl-title">Music Therapy Hub Founded</div>
+          <div class="tl-body">Wix-based website launched at musictherapyhub.com. Positioned as allied health provider in Melbourne's south-eastern suburbs. NDIS registered. Clinical focus with broad scope language.</div>
+        </div>
+        <div class="tl-item">
+          <div class="tl-date">April 2023</div>
+          <div class="tl-title">Caring For Kids + AN/ARI Collaborations</div>
+          <div class="tl-body">Team member at Caring For Kids Clinic (Glen Iris). Co-facilitated Integral Sound Journey at AN/ARI Balaclava with naturopath Adina. Sound work starting to emerge as distinct offering.</div>
+        </div>
+        <div class="tl-item">
+          <div class="tl-date">August 2023</div>
+          <div class="tl-title">SBS Hebrew Podcast</div>
+          <div class="tl-body">"The Power of Music with Rodney Pollak" — 15-minute interview covering music therapy across mental health, paediatrics, disability, and palliative care.</div>
+        </div>
+        <div class="tl-item">
+          <div class="tl-date">December 2023</div>
+          <div class="tl-title">Giddy Garden Collaboration</div>
+          <div class="tl-body">Sound Journey Meditation at Imagination Workshop Day. Practice increasingly spanning both clinical and experiential contexts.</div>
+        </div>
+        <div class="tl-item">
+          <div class="tl-date">2025</div>
+          <div class="tl-title">Brand Proposal by Hannah Grey</div>
+          <div class="tl-body">Strategic Reflection & Project Proposal received. Three options presented. Option A recommended: Poj Integral Sound as unified personal brand with MTH as clinical division. Portal of Journeys preserved as long-term evolution. Phase 1 ($1,600) + Phase 2 ($3,000+).</div>
+        </div>
+        <div class="tl-item">
+          <div class="tl-date">2025–2026</div>
+          <div class="tl-title">Integral Sound Identity Emerges</div>
+          <div class="tl-body">Instagram handle @poj.integral.sound established. Humans Being Counselling lists Rodney as facilitating "integral sound bath meditation." Wanderlust Festival collaboration. The experiential arm grows in visibility.</div>
+        </div>
+        <div class="tl-item current">
+          <div class="tl-date">April 2026 — Now</div>
+          <div class="tl-title">Website Copy & Rebrand In Progress</div>
+          <div class="tl-body">Client has written complete Home page copy under "Music Therapy Hub × Integral Sound" — a co-equal paired identity. Three pillars defined: MTH (clinical), Integral Sound (experiential), Corporate Wellbeing (new). Brand name has diverged from proposal recommendation. Build phase beginning via Cre8m8.</div>
+        </div>
+      </div>
+    </div>
+  `;
+}
+
+// ── TAB: COPY ──
+function renderCopy() {
+  return `
+    <div class="section">
+      <div class="section-title">Home Page — Complete Copy</div>
+
+      <div class="copy-block">
+        <div class="copy-label">Hero</div>
+        <div class="copy-hero">Music Therapy Hub × Integral Sound</div>
+        <div class="copy-tagline">Regulate. Reset. Reconnect.</div>
+        <div class="copy-body">Music therapy and sound-based support for emotional wellbeing and nervous system regulation.<br/>Registered Music Therapist working with individuals, groups and organisations.</div>
+        <span class="copy-cta cta-primary">Book a Session</span>
+        <span class="copy-cta cta-secondary">Explore Services</span>
+      </div>
+
+      <div class="copy-block">
+        <div class="copy-label">Signature Line</div>
+        <div class="copy-body" style="font-size:15px;font-style:italic;color:var(--accent-bright)">Supporting people through transitions — from stress to regulation, from activity to rest, and from overwhelm into clarity.</div>
+      </div>
+
+      <div class="copy-block">
+        <div class="copy-label">Services Section</div>
+        <div style="display:grid;grid-template-columns:repeat(2,1fr);gap:16px;margin-top:8px">
+          <div style="padding:16px;background:var(--bg-card);border-radius:8px;border-left:3px solid var(--clinical)">
+            <div style="font-size:13px;font-weight:600;color:var(--text);margin-bottom:4px">Music Therapy</div>
+            <div style="font-size:12px;color:var(--text-muted)">Clinical, evidence-based support for mental health, neurodiversity and emotional regulation.</div>
+          </div>
+          <div style="padding:16px;background:var(--bg-card);border-radius:8px;border-left:3px solid var(--experiential)">
+            <div style="font-size:13px;font-weight:600;color:var(--text);margin-bottom:4px">Integral Sound</div>
+            <div style="font-size:12px;color:var(--text-muted)">Sound-based sessions for deep rest, grounding and embodied awareness.</div>
+          </div>
+          <div style="padding:16px;background:var(--bg-card);border-radius:8px;border-left:3px solid var(--accent)">
+            <div style="font-size:13px;font-weight:600;color:var(--text);margin-bottom:4px">Workshops & Events</div>
+            <div style="font-size:12px;color:var(--text-muted)">Retreats, collaborations and group experiences designed to support regulation, connection and shared experience.</div>
+          </div>
+          <div style="padding:16px;background:var(--bg-card);border-radius:8px;border-left:3px solid var(--corporate)">
+            <div style="font-size:13px;font-weight:600;color:var(--text);margin-bottom:4px">Corporate Wellbeing</div>
+            <div style="font-size:12px;color:var(--text-muted)">Nervous system regulation experiences designed to improve focus, reduce stress and support team performance.</div>
+          </div>
+        </div>
+      </div>
+
+      <div class="copy-block">
+        <div class="copy-label">How This Works</div>
+        <div class="copy-body">Sound is used as a medium for regulation, expression and integration — bridging clinical music therapy with embodied sound practice.<br/><br/>Sessions are designed to support the nervous system to shift between states, creating space for rest, processing and clarity.</div>
+      </div>
+
+      <div class="copy-block">
+        <div class="copy-label">Who This Is For</div>
+        <div style="display:flex;flex-wrap:wrap;gap:8px;margin-top:8px">
+          ${['Stress, overwhelm or burnout','Emotional regulation support','Neurodivergent individuals (Autism / ADHD)','Life transitions','Those seeking non-verbal therapeutic approaches'].map(t => `<span class="tag tag-neutral" style="font-size:12px;padding:6px 12px">${t}</span>`).join('')}
+        </div>
+      </div>
+
+      <div class="copy-block">
+        <div class="copy-label">Approach</div>
+        <div style="display:flex;gap:16px;margin-top:8px;flex-wrap:wrap">
+          ${['Registered Music Therapist','Trauma-informed approach','Experience across healthcare and NDIS settings'].map(t => `<span class="tag tag-status" style="font-size:12px;padding:6px 12px">${t}</span>`).join('')}
+        </div>
+      </div>
+
+      <div class="copy-block">
+        <div class="copy-label">Final CTA</div>
+        <div class="copy-body" style="font-size:15px;color:var(--text);margin-bottom:12px">A grounded, human approach to therapy and sound.</div>
+        <span class="copy-cta cta-primary">Book a Session</span>
+        <span class="copy-cta cta-secondary">Get in Touch</span>
+      </div>
+    </div>
+
+    <div class="section">
+      <div class="section-title" style="color:var(--warning)">Pages Still Needed</div>
+      <div class="table-wrap">
+        <table>
+          <tr><th>Page</th><th>What's Needed</th><th>Pillar</th></tr>
+          <tr><td style="color:var(--text)">Music Therapy</td><td>Full clinical services detail, NDIS pathway, session types</td><td><span class="tag tag-clinical">clinical</span></td></tr>
+          <tr><td style="color:var(--text)">Integral Sound</td><td>Sound session descriptions, what to expect, booking</td><td><span class="tag tag-experiential">experiential</span></td></tr>
+          <tr><td style="color:var(--text)">Workshops & Events</td><td>Upcoming events, past collaborations, format descriptions</td><td><span class="tag tag-experiential">experiential</span></td></tr>
+          <tr><td style="color:var(--text)">Corporate Wellbeing</td><td>Value proposition, retainer model, case studies</td><td><span class="tag tag-corporate">corporate</span></td></tr>
+          <tr><td style="color:var(--text)">End of Life Support</td><td>Palliative care approach, sensitivity framing</td><td><span class="tag tag-clinical">clinical</span></td></tr>
+          <tr><td style="color:var(--text)">Contact</td><td>Booking process, location, enquiry form</td><td><span class="tag tag-neutral">all</span></td></tr>
+          <tr><td style="color:var(--text)">About / Bio</td><td>Practitioner story, credentials, philosophy</td><td><span class="tag tag-neutral">all</span></td></tr>
+          <tr><td style="color:var(--text)">Testimonials</td><td>Clinical and experiential testimonials</td><td><span class="tag tag-neutral">all</span></td></tr>
+        </table>
+      </div>
+    </div>
+  `;
+}
+
+// ── TAB: DISCOVERY ──
+function renderDiscovery() {
+  return `
+    <div class="section">
+      <div class="section-title"><span class="dot" style="background:var(--clinical)"></span> Music Therapy Arm — Discovery</div>
+      <div class="card">
+        <div style="font-size:13px;color:var(--text-muted);line-height:1.9">
+          <strong style="color:var(--text)">Key audiences:</strong> Carers, parents, NDIS carers<br/><br/>
+          <strong style="color:var(--text)">Critical need:</strong> Validity and authority — a credibility piece. These people need to know the work is legitimate, evidence-based, and clinically grounded before they'll engage.<br/><br/>
+          <strong style="color:var(--text)">Implication for website:</strong> The Music Therapy page must do trust-building work upfront. Lead with credentials, registration, clinical evidence. The NDIS pathway needs to be clear and frictionless. This audience is not browsing for vibes — they're looking for a qualified practitioner they can refer to or trust with their family member.
+        </div>
+      </div>
+    </div>
+
+    <div class="section">
+      <div class="section-title"><span class="dot" style="background:var(--corporate)"></span> Corporate Wellbeing Arm — Discovery</div>
+      <div class="card">
+        <div style="font-size:13px;color:var(--text-muted);line-height:1.9">
+          <strong style="color:var(--text)">Revenue model:</strong> Monthly retainer for corporate clients (not one-off sessions)<br/><br/>
+          <strong style="color:var(--text)">Positioning:</strong> Nervous system regulation as a preventative health measure that reduces burnout<br/><br/>
+          <strong style="color:var(--text)">Target venues:</strong> Corporate buildings and service providers<br/><br/>
+          <strong style="color:var(--text)">Value proposition (Poj's words):</strong> "Sound bathing clears all the shit — which can then pave the way for creativity"<br/><br/>
+          <strong style="color:var(--text)">Use cases:</strong><br/>
+          — Supporting corporates at their conferences<br/>
+          — Facilitating corporates on their team experiences<br/>
+          — Opening up community to hold space for collaboration (instead of needing HR)<br/><br/>
+          <strong style="color:var(--text)">Proof:</strong> Previous clients and work already done — portfolio/case study opportunity<br/><br/>
+          <strong style="color:var(--text)">Implication for website:</strong> Corporate page needs ROI language, preventative health framing, retainer pricing structure, and social proof from past corporate work. The conversion journey is fundamentally different from clinical — it's a B2B sale, not a referral pathway.
+        </div>
+      </div>
+    </div>
+
+    <div class="section">
+      <div class="section-title">Key Insight</div>
+      <div class="card" style="border-left:3px solid var(--accent)">
+        <div style="font-size:13px;color:var(--text-muted);line-height:1.9">
+          The two core arms of the business have <strong style="color:var(--text)">very different conversion needs</strong>. The Music Therapy side needs clinical authority, credibility markers, and clear NDIS/referral pathways. The Corporate side needs a value proposition around ROI, team performance, and preventative wellbeing — plus a pathway to retainer conversations. These are fundamentally different audiences reading fundamentally different pages, and the design needs to serve both without diluting either.
+        </div>
+      </div>
+    </div>
+  `;
+}
+
+// ── TAB: COMPETITIVE ──
+function renderCompetitive() {
+  return `
+    <div class="section">
+      <div class="section-title">Competitive Landscape</div>
+      <div class="card-grid">
+        <div class="card" style="border-left:3px solid var(--text-dim)">
+          <div class="card-label">Comparator</div>
+          <div style="font-size:16px;font-weight:600;color:var(--text);margin-bottom:8px">Sound Healing Melbourne</div>
+          <div style="font-size:12px;color:var(--text-muted);line-height:1.8">
+            <strong>Practitioner:</strong> Romy Paltoglou<br/>
+            <strong>Services:</strong> Sound bath (group), Klangmassage (1:1), corporate wellness, outdoor sessions (Rippon Lea Estate)<br/>
+            <strong>Method:</strong> Peter Hess approach<br/>
+            <strong>Tone:</strong> Scientific credibility + holistic wellness language. Einstein quote: "Everything in life is vibration"<br/>
+            <strong>Extras:</strong> Soundtracks for purchase, vouchers/gifts
+          </div>
+        </div>
+        <div class="card" style="border-left:3px solid var(--accent)">
+          <div class="card-label">Poj's Differentiator</div>
+          <div style="font-size:16px;font-weight:600;color:var(--text);margin-bottom:8px">Clinical Registration</div>
+          <div style="font-size:12px;color:var(--text-muted);line-height:1.8">
+            Poj is a <strong style="color:var(--clinical)">Registered Music Therapist</strong> with a Masters degree and NDIS registration. This separates him from sound bath facilitators who don't have clinical qualifications. He can operate in healthcare settings, accept NDIS referrals, and bridge clinical and experiential work in a way that certificate-only practitioners cannot.
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div class="section">
+      <div class="section-title">Tonal Comparison</div>
+      <div class="table-wrap">
+        <table>
+          <tr><th>Element</th><th>Sound Healing Melbourne</th><th>Poj / Integral Sound</th></tr>
+          <tr>
+            <td style="color:var(--text)">Credentials</td>
+            <td>Sound Bath Facilitator certificate, Peter Hess Klangmassage</td>
+            <td style="color:var(--clinical)">Masters of Music Therapy, Registered Music Therapist, NDIS registered, Bachelor of Psych</td>
+          </tr>
+          <tr>
+            <td style="color:var(--text)">Language</td>
+            <td>"Vibro-acoustic effect," "removing blockages," "restoring natural flow of energy"</td>
+            <td>"Nervous system regulation," "embodied awareness," "evidence-based"</td>
+          </tr>
+          <tr>
+            <td style="color:var(--text)">Clinical access</td>
+            <td>No clinical pathways mentioned</td>
+            <td style="color:var(--success)">NDIS, hospitals, mental health settings</td>
+          </tr>
+          <tr>
+            <td style="color:var(--text)">Corporate</td>
+            <td>Listed but no detail</td>
+            <td>Defined pillar with retainer model</td>
+          </tr>
+          <tr>
+            <td style="color:var(--text)">Experiential range</td>
+            <td>Sound baths, 1:1 massage, outdoor sessions</td>
+            <td>Sound journeys, retreats, festival collaborations, workshops</td>
+          </tr>
+        </table>
+      </div>
+    </div>
+  `;
+}
+
+// ── TAB: CHECKLIST ──
+function renderChecklist() {
+  const copyDone = CHECKLIST.copy.filter(c => c.done).length;
+  const assetDone = CHECKLIST.assets.filter(c => c.done).length;
+
+  return `
+    <div class="stat-row">
+      <div class="stat-card">
+        <div class="stat-num" style="color:${copyDone === CHECKLIST.copy.length ? 'var(--success)' : 'var(--warning)'}">${copyDone}/${CHECKLIST.copy.length}</div>
+        <div class="stat-label">Copy Sections</div>
+      </div>
+      <div class="stat-card">
+        <div class="stat-num" style="color:${assetDone === CHECKLIST.assets.length ? 'var(--success)' : 'var(--warning)'}">${assetDone}/${CHECKLIST.assets.length}</div>
+        <div class="stat-label">Assets & Decisions</div>
+      </div>
+      <div class="stat-card">
+        <div class="stat-num" style="color:var(--danger)">${CHECKLIST.copy.length - copyDone + CHECKLIST.assets.length - assetDone}</div>
+        <div class="stat-label">Items Outstanding</div>
+      </div>
+    </div>
+
+    <div class="section">
+      <div class="section-title">Website Copy</div>
+      <ul class="checklist">
+        ${CHECKLIST.copy.map(c => `
+          <li>
+            <span class="check-icon ${c.done ? 'check-done' : 'check-missing'}">${c.done ? '✓' : '—'}</span>
+            <span style="${c.done ? 'text-decoration:line-through;color:var(--text-dim)' : ''}">${esc(c.item)}</span>
+          </li>
+        `).join('')}
+      </ul>
+    </div>
+
+    <div class="section">
+      <div class="section-title">Assets & Decisions</div>
+      <ul class="checklist">
+        ${CHECKLIST.assets.map(c => `
+          <li>
+            <span class="check-icon ${c.done ? 'check-done' : 'check-missing'}">${c.done ? '✓' : '—'}</span>
+            <span style="${c.done ? 'text-decoration:line-through;color:var(--text-dim)' : ''}">${esc(c.item)}</span>
+          </li>
+        `).join('')}
+      </ul>
+    </div>
+  `;
+}
+
+// ── TAB: LINKS ──
+function renderLinks() {
+  return `
+    <div class="section">
+      <div class="section-title">All Source Links</div>
+      <div class="table-wrap">
+        <table>
+          <tr><th>Source</th><th>URL</th><th>Notes</th></tr>
+          ${LINKS.map(l => `
+            <tr>
+              <td style="color:var(--text);font-weight:500">${esc(l.source)}</td>
+              <td><a href="${esc(l.url)}" target="_blank" rel="noopener">${l.url.length > 50 ? esc(l.url.substring(0,50)) + '...' : esc(l.url)}</a></td>
+              <td>${esc(l.note)}</td>
+            </tr>
+          `).join('')}
+        </table>
+      </div>
+    </div>
+  `;
+}
+
+// ── TAB: EXECUTION ──
+function renderExecution() {
+  const totalTasks = PROJECT_PHASES.reduce((sum, p) => sum + p.tasks.length, 0);
+  const doneTasks = PROJECT_PHASES.reduce((sum, p) => sum + p.tasks.filter(t => t.status === 'done').length, 0);
+  const inProgress = PROJECT_PHASES.reduce((sum, p) => sum + p.tasks.filter(t => t.status === 'in-progress').length, 0);
+  const blocked = PROJECT_PHASES.reduce((sum, p) => sum + p.tasks.filter(t => t.status === 'blocked').length, 0);
+  const pct = Math.round((doneTasks / totalTasks) * 100);
+
+  return `
+    <div class="stat-row">
+      <div class="stat-card">
+        <div class="stat-num">${pct}%</div>
+        <div class="stat-label">Overall Progress</div>
+      </div>
+      <div class="stat-card">
+        <div class="stat-num" style="color:var(--success)">${doneTasks}</div>
+        <div class="stat-label">Tasks Complete</div>
+      </div>
+      <div class="stat-card">
+        <div class="stat-num" style="color:var(--clinical)">${inProgress}</div>
+        <div class="stat-label">In Progress</div>
+      </div>
+      <div class="stat-card">
+        <div class="stat-num" style="color:var(--danger)">${blocked}</div>
+        <div class="stat-label">Blocked</div>
+      </div>
+      <div class="stat-card">
+        <div class="stat-num">${totalTasks - doneTasks - inProgress - blocked}</div>
+        <div class="stat-label">To Do</div>
+      </div>
+    </div>
+
+    <div style="background:var(--bg-card);border-radius:8px;height:8px;margin-bottom:32px;overflow:hidden">
+      <div style="height:100%;width:${pct}%;background:linear-gradient(to right, var(--success), var(--accent));border-radius:8px;transition:width 0.3s"></div>
+    </div>
+
+    ${PROJECT_PHASES.map((phase, pi) => {
+      const pDone = phase.tasks.filter(t => t.status === 'done').length;
+      const pTotal = phase.tasks.length;
+      const statusColor = phase.status === 'in-progress' ? 'var(--clinical)' : phase.status === 'not-started' ? 'var(--text-dim)' : 'var(--success)';
+      const statusLabel = phase.status === 'in-progress' ? 'In Progress' : phase.status === 'not-started' ? 'Not Started' : 'Complete';
+
+      return '<div class="section">' +
+        '<div class="section-title" style="cursor:pointer" onclick="togglePhase(' + pi + ')">' +
+          '<span class="dot" style="background:' + statusColor + '"></span>' +
+          esc(phase.phase) +
+          '<span style="margin-left:auto;font-size:11px;color:var(--text-dim);font-weight:400">' + pDone + '/' + pTotal + ' — <span style="color:' + statusColor + '">' + statusLabel + '</span></span>' +
+          '<span id="phase-arrow-' + pi + '" style="margin-left:8px;font-size:10px;color:var(--text-dim);transition:transform 0.2s">▼</span>' +
+        '</div>' +
+        '<div id="phase-body-' + pi + '" class="table-wrap">' +
+          '<table>' +
+            '<tr><th style="width:25%">Task</th><th style="width:15%">Owner</th><th style="width:20%">Tool</th><th style="width:10%">Status</th><th>Notes</th></tr>' +
+            phase.tasks.map(function(t) {
+              var sc = t.status === 'done' ? 'tag-status' : t.status === 'in-progress' ? 'tag-clinical' : t.status === 'blocked' ? 'tag-danger' : 'tag-neutral';
+              var sl = t.status === 'done' ? 'Done' : t.status === 'in-progress' ? 'In Progress' : t.status === 'blocked' ? 'Blocked' : 'To Do';
+              return '<tr>' +
+                '<td style="color:var(--text);font-weight:500">' + esc(t.task) + '</td>' +
+                '<td>' + esc(t.owner) + '</td>' +
+                '<td style="font-size:11px">' + esc(t.tool) + '</td>' +
+                '<td><span class="tag ' + sc + '">' + sl + '</span></td>' +
+                '<td style="font-size:11px">' + esc(t.notes) + '</td>' +
+              '</tr>';
+            }).join('') +
+          '</table>' +
+        '</div>' +
+      '</div>';
+    }).join('')}
+
+    <div class="section">
+      <div class="section-title" style="cursor:pointer" onclick="toggleToolGuide()">
+        Tool Recommendations — What to Use for Each Task
+        <span id="tool-guide-arrow" style="margin-left:auto;font-size:10px;color:var(--text-dim)">▼</span>
+      </div>
+      <div id="tool-guide-body" class="table-wrap" style="display:none">
+        <table>
+          <tr><th>Task</th><th>Recommended Tool</th><th>Why</th><th>Alternative</th></tr>
+          ${TOOL_GUIDE.map(t => '<tr>' +
+            '<td style="color:var(--text);font-weight:500">' + esc(t.task) + '</td>' +
+            '<td style="color:var(--accent)">' + esc(t.tool) + '</td>' +
+            '<td style="font-size:11px">' + esc(t.why) + '</td>' +
+            '<td style="font-size:11px;color:var(--text-dim)">' + esc(t.alternative) + '</td>' +
+          '</tr>').join('')}
+        </table>
+      </div>
+    </div>
+
+    <div class="section">
+      <div class="section-title">Key Execution Notes</div>
+      <div class="card" style="border-left:3px solid var(--warning);margin-bottom:16px">
+        <div style="font-size:13px;font-weight:600;color:var(--text);margin-bottom:6px">Brand Design Without a Designer</div>
+        <div style="font-size:12px;color:var(--text-muted);line-height:1.8">
+          Since Cre8m8 is running this end-to-end without a dedicated designer, the approach is: <strong style="color:var(--accent)">Claude handles strategy and copy, ChatGPT handles visual generation, Canva handles production.</strong> Claude defines the brand archetype, palette logic, typography rationale, and tone of voice. ChatGPT generates visual concepts and imagery. Canva produces the final deliverable files (logo SVG, social templates, brand guide layout).
+        </div>
+      </div>
+      <div class="card" style="border-left:3px solid var(--clinical);margin-bottom:16px">
+        <div style="font-size:13px;font-weight:600;color:var(--text);margin-bottom:6px">Higgsfield — When to Use It</div>
+        <div style="font-size:12px;color:var(--text-muted);line-height:1.8">
+          Higgsfield is a video/animation AI tool — not ideal for static brand design work. However, it could be valuable for <strong style="color:var(--accent)">creating short video content</strong> for social media, website hero animations, or event promo clips once the brand identity is locked in. Park it for Phase 3/4.
+        </div>
+      </div>
+      <div class="card" style="border-left:3px solid var(--corporate)">
+        <div style="font-size:13px;font-weight:600;color:var(--text);margin-bottom:6px">The Order Matters</div>
+        <div style="font-size:12px;color:var(--text-muted);line-height:1.8">
+          <strong style="color:var(--danger)">Blocker:</strong> The brand name needs to be resolved first. Everything downstream — domains, logo, website header, Google Business Profile — depends on whether this is "Poj Integral Sound" or "Music Therapy Hub × Integral Sound" or something else. Have the conversation with Poj before investing in visual assets.
+        </div>
+      </div>
+    </div>
+  `;
+}
+
+function togglePhase(idx) {
+  var body = document.getElementById('phase-body-' + idx);
+  var arrow = document.getElementById('phase-arrow-' + idx);
+  if (body.style.display === 'none') {
+    body.style.display = '';
+    arrow.textContent = '▼';
+  } else {
+    body.style.display = 'none';
+    arrow.textContent = '▶';
+  }
+}
+
+function toggleToolGuide() {
+  var body = document.getElementById('tool-guide-body');
+  var arrow = document.getElementById('tool-guide-arrow');
+  if (body.style.display === 'none') {
+    body.style.display = '';
+    arrow.textContent = '▼';
+  } else {
+    body.style.display = 'none';
+    arrow.textContent = '▶';
+  }
+}
+
+// ── INIT ──
+render();
+</script>
+</body>
+</html>

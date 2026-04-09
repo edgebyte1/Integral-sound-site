@@ -1,0 +1,1350 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Integral Sound Journeys Melbourne | Sound Bath | Sound Healing | Integral Sound</title>
+    <meta name="description" content="Immersive sound journeys using therapeutic instruments for nervous system regulation. Experience deep rest, grounding, and embodied awareness with Integral Sound.">
+    <meta name="keywords" content="sound journey, sound bath, sound healing, nervous system regulation, singing bowls, gong, Melbourne wellness">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;600;700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        :root {
+            --midnight: #0a0e17;
+            --deep-navy: #111827;
+            --slate: #1e293b;
+            --warm-stone: #d4c5a9;
+            --gold: #c9a96e;
+            --gold-light: #e8d5a8;
+            --soft-white: #f5f0e8;
+            --cream: #faf7f0;
+            --text-primary: #f5f0e8;
+            --text-secondary: #a0977e;
+            --text-body: #c4bca6;
+        }
+
+        html {
+            scroll-behavior: smooth;
+        }
+
+        body {
+            font-family: 'Inter', sans-serif;
+            background-color: var(--midnight);
+            color: var(--text-primary);
+            line-height: 1.6;
+            overflow-x: hidden;
+        }
+
+        /* Navigation */
+        nav {
+            position: sticky;
+            top: 0;
+            z-index: 1000;
+            background: rgba(10, 14, 23, 0.95);
+            backdrop-filter: blur(10px);
+            border-bottom: 1px solid rgba(201, 169, 110, 0.1);
+        }
+
+        .nav-container {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 1rem 2rem;
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+        }
+
+        .nav-logo {
+            font-family: 'Cormorant Garamond', serif;
+            font-size: 1.5rem;
+            font-weight: 700;
+            color: var(--gold);
+            text-decoration: none;
+        }
+
+        .nav-links {
+            display: flex;
+            gap: 2rem;
+            list-style: none;
+            align-items: center;
+        }
+
+        .nav-links a {
+            color: var(--text-secondary);
+            text-decoration: none;
+            font-size: 0.95rem;
+            transition: color 0.3s ease;
+            position: relative;
+        }
+
+        .nav-links a:hover {
+            color: var(--gold);
+        }
+
+        .nav-links a.active {
+            color: var(--gold);
+        }
+
+        .cta-button {
+            background: var(--gold);
+            color: var(--midnight);
+            padding: 0.75rem 1.5rem;
+            border-radius: 4px;
+            font-weight: 600;
+            text-decoration: none;
+            transition: all 0.3s ease;
+            border: none;
+            cursor: pointer;
+        }
+
+        .cta-button:hover {
+            background: var(--gold-light);
+            transform: translateY(-2px);
+            box-shadow: 0 8px 24px rgba(201, 169, 110, 0.3);
+        }
+
+        /* Hero Section */
+        .hero {
+            background: linear-gradient(135deg, rgba(201, 169, 110, 0.15) 0%, rgba(17, 24, 39, 0.5) 50%, rgba(10, 14, 23, 0.8) 100%);
+            padding: 6rem 2rem;
+            text-align: center;
+            position: relative;
+            overflow: hidden;
+        }
+
+        .hero::before {
+            content: '';
+            position: absolute;
+            width: 600px;
+            height: 600px;
+            background: radial-gradient(circle, rgba(201, 169, 110, 0.08) 0%, transparent 70%);
+            border-radius: 50%;
+            top: 50%;
+            left: 50%;
+            transform: translate(-50%, -50%);
+            pointer-events: none;
+        }
+
+        .hero-content {
+            max-width: 900px;
+            margin: 0 auto;
+            position: relative;
+            z-index: 2;
+        }
+
+        .breadcrumb {
+            font-size: 0.9rem;
+            color: var(--text-secondary);
+            margin-bottom: 2rem;
+            text-transform: uppercase;
+            letter-spacing: 1px;
+        }
+
+        .breadcrumb a {
+            color: var(--gold);
+            text-decoration: none;
+        }
+
+        .breadcrumb a:hover {
+            text-decoration: underline;
+        }
+
+        h1 {
+            font-family: 'Cormorant Garamond', serif;
+            font-size: 4rem;
+            font-weight: 700;
+            color: var(--gold);
+            margin-bottom: 1.5rem;
+            line-height: 1.2;
+            letter-spacing: -1px;
+        }
+
+        .hero-subtitle {
+            font-size: 1.3rem;
+            color: var(--text-body);
+            line-height: 1.8;
+            max-width: 700px;
+            margin: 0 auto;
+        }
+
+        /* Container */
+        .container {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 0 2rem;
+        }
+
+        section {
+            padding: 5rem 0;
+            border-bottom: 1px solid rgba(201, 169, 110, 0.1);
+        }
+
+        h2 {
+            font-family: 'Cormorant Garamond', serif;
+            font-size: 2.5rem;
+            font-weight: 700;
+            color: var(--gold);
+            margin-bottom: 2rem;
+            text-align: center;
+        }
+
+        h3 {
+            font-family: 'Cormorant Garamond', serif;
+            font-size: 1.5rem;
+            font-weight: 600;
+            color: var(--gold-light);
+            margin-bottom: 1rem;
+        }
+
+        p {
+            color: var(--text-body);
+            margin-bottom: 1.5rem;
+            line-height: 1.8;
+        }
+
+        /* What is a Sound Journey */
+        .journey-intro {
+            background: rgba(17, 24, 39, 0.6);
+            padding: 3rem;
+            border-radius: 8px;
+            border: 1px solid rgba(201, 169, 110, 0.15);
+        }
+
+        .journey-intro p {
+            font-size: 1.05rem;
+            color: var(--text-primary);
+        }
+
+        /* Timeline / Experience Section */
+        .experience-timeline {
+            position: relative;
+            padding: 2rem 0;
+        }
+
+        .timeline-item {
+            display: flex;
+            gap: 2rem;
+            margin-bottom: 3rem;
+            opacity: 0;
+            animation: slideInUp 0.8s ease forwards;
+        }
+
+        .timeline-item:nth-child(1) { animation-delay: 0.1s; }
+        .timeline-item:nth-child(2) { animation-delay: 0.2s; }
+        .timeline-item:nth-child(3) { animation-delay: 0.3s; }
+        .timeline-item:nth-child(4) { animation-delay: 0.4s; }
+        .timeline-item:nth-child(5) { animation-delay: 0.5s; }
+
+        @keyframes slideInUp {
+            from {
+                opacity: 0;
+                transform: translateY(20px);
+            }
+            to {
+                opacity: 1;
+                transform: translateY(0);
+            }
+        }
+
+        .timeline-marker {
+            flex-shrink: 0;
+            width: 80px;
+            height: 80px;
+            background: linear-gradient(135deg, rgba(201, 169, 110, 0.2), rgba(232, 213, 168, 0.1));
+            border: 2px solid var(--gold);
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 0.9rem;
+            color: var(--gold);
+            font-weight: 600;
+            text-align: center;
+            padding: 0.5rem;
+        }
+
+        .timeline-content h3 {
+            margin-top: 0;
+        }
+
+        .timeline-time {
+            font-size: 0.9rem;
+            color: var(--text-secondary);
+            font-weight: 600;
+            margin-bottom: 0.5rem;
+            text-transform: uppercase;
+            letter-spacing: 1px;
+        }
+
+        /* What to Bring Checklist */
+        .checklist {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 1.5rem;
+            margin-top: 2rem;
+        }
+
+        .checklist-item {
+            display: flex;
+            align-items: center;
+            gap: 1rem;
+            padding: 1.5rem;
+            background: rgba(17, 24, 39, 0.5);
+            border-radius: 6px;
+            border-left: 3px solid var(--gold);
+            transition: all 0.3s ease;
+        }
+
+        .checklist-item:hover {
+            background: rgba(17, 24, 39, 0.8);
+            transform: translateX(8px);
+        }
+
+        .checklist-item::before {
+            content: '✓';
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            width: 32px;
+            height: 32px;
+            background: var(--gold);
+            color: var(--midnight);
+            border-radius: 50%;
+            font-weight: 700;
+            flex-shrink: 0;
+        }
+
+        /* Instruments Grid */
+        .instruments-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 2rem;
+            margin-top: 2rem;
+        }
+
+        .instrument-card {
+            background: linear-gradient(135deg, rgba(30, 41, 59, 0.8), rgba(17, 24, 39, 0.8));
+            border: 1px solid rgba(201, 169, 110, 0.2);
+            border-radius: 8px;
+            padding: 2rem;
+            transition: all 0.4s ease;
+            position: relative;
+            overflow: hidden;
+        }
+
+        .instrument-card::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            right: 0;
+            height: 3px;
+            background: linear-gradient(90deg, var(--gold), transparent);
+            opacity: 0;
+            transition: opacity 0.4s ease;
+        }
+
+        .instrument-card:hover {
+            border-color: var(--gold);
+            background: linear-gradient(135deg, rgba(30, 41, 59, 1), rgba(17, 24, 39, 0.95));
+            transform: translateY(-8px);
+            box-shadow: 0 12px 40px rgba(201, 169, 110, 0.15);
+        }
+
+        .instrument-card:hover::before {
+            opacity: 1;
+        }
+
+        .instrument-name {
+            font-family: 'Cormorant Garamond', serif;
+            font-size: 1.5rem;
+            color: var(--gold-light);
+            margin-bottom: 0.75rem;
+            font-weight: 600;
+        }
+
+        .instrument-description {
+            color: var(--text-body);
+            font-size: 0.95rem;
+            line-height: 1.6;
+        }
+
+        /* Session Types Cards */
+        .session-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));
+            gap: 2rem;
+            margin-top: 2rem;
+        }
+
+        .session-card {
+            background: linear-gradient(135deg, rgba(201, 169, 110, 0.08), rgba(30, 41, 59, 0.6));
+            border: 2px solid rgba(201, 169, 110, 0.25);
+            border-radius: 8px;
+            padding: 2.5rem;
+            text-align: center;
+            transition: all 0.4s ease;
+            position: relative;
+        }
+
+        .session-card::before {
+            content: '';
+            position: absolute;
+            inset: 0;
+            background: radial-gradient(circle at 50% 0%, rgba(201, 169, 110, 0.1), transparent);
+            opacity: 0;
+            transition: opacity 0.4s ease;
+            border-radius: 8px;
+            pointer-events: none;
+        }
+
+        .session-card:hover {
+            border-color: var(--gold);
+            background: linear-gradient(135deg, rgba(201, 169, 110, 0.15), rgba(30, 41, 59, 0.8));
+            transform: translateY(-12px);
+            box-shadow: 0 16px 48px rgba(201, 169, 110, 0.2);
+        }
+
+        .session-card:hover::before {
+            opacity: 1;
+        }
+
+        .session-card h3 {
+            text-align: center;
+            margin-bottom: 1rem;
+        }
+
+        .session-price {
+            font-size: 2rem;
+            color: var(--gold);
+            font-weight: 700;
+            margin: 1.5rem 0;
+        }
+
+        .session-description {
+            font-size: 0.95rem;
+            color: var(--text-body);
+            margin: 1.5rem 0;
+        }
+
+        /* Events Section */
+        .events-section {
+            margin-top: 2rem;
+        }
+
+        .event-card {
+            background: rgba(17, 24, 39, 0.6);
+            border: 1px solid rgba(201, 169, 110, 0.2);
+            border-radius: 8px;
+            padding: 2rem;
+            margin-bottom: 2rem;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            transition: all 0.3s ease;
+        }
+
+        .event-card:hover {
+            background: rgba(17, 24, 39, 0.8);
+            border-color: var(--gold);
+            box-shadow: 0 8px 24px rgba(201, 169, 110, 0.1);
+        }
+
+        .event-info h3 {
+            margin-top: 0;
+            margin-bottom: 0.5rem;
+        }
+
+        .event-details {
+            font-size: 0.9rem;
+            color: var(--text-secondary);
+            margin: 0.5rem 0;
+        }
+
+        .event-date {
+            font-weight: 600;
+            color: var(--gold);
+        }
+
+        .event-cta {
+            background: var(--gold);
+            color: var(--midnight);
+            padding: 0.75rem 1.5rem;
+            border-radius: 4px;
+            text-decoration: none;
+            font-weight: 600;
+            transition: all 0.3s ease;
+            border: none;
+            cursor: pointer;
+        }
+
+        .event-cta:hover {
+            background: var(--gold-light);
+            transform: translateY(-2px);
+        }
+
+        /* Testimonials */
+        .testimonials-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 2rem;
+            margin-top: 2rem;
+        }
+
+        .testimonial {
+            background: rgba(17, 24, 39, 0.7);
+            border-left: 4px solid var(--gold);
+            padding: 2rem;
+            border-radius: 4px;
+            italic: true;
+        }
+
+        .testimonial-text {
+            color: var(--text-primary);
+            margin-bottom: 1.5rem;
+            font-style: italic;
+            line-height: 1.8;
+        }
+
+        .testimonial-author {
+            color: var(--gold);
+            font-weight: 600;
+            font-style: normal;
+        }
+
+        .testimonial-role {
+            color: var(--text-secondary);
+            font-size: 0.9rem;
+            font-style: normal;
+        }
+
+        /* CTA Section */
+        .cta-section {
+            background: linear-gradient(135deg, rgba(201, 169, 110, 0.1), rgba(17, 24, 39, 0.6));
+            border: 1px solid rgba(201, 169, 110, 0.2);
+            border-radius: 8px;
+            padding: 4rem 2rem;
+            text-align: center;
+        }
+
+        .cta-section h2 {
+            margin-bottom: 2rem;
+        }
+
+        .cta-buttons {
+            display: flex;
+            gap: 1.5rem;
+            justify-content: center;
+            flex-wrap: wrap;
+        }
+
+        .cta-buttons a, .cta-buttons button {
+            padding: 1rem 2rem;
+            border-radius: 4px;
+            font-weight: 600;
+            text-decoration: none;
+            transition: all 0.3s ease;
+            border: none;
+            cursor: pointer;
+            font-size: 1rem;
+        }
+
+        .cta-primary {
+            background: var(--gold);
+            color: var(--midnight);
+        }
+
+        .cta-primary:hover {
+            background: var(--gold-light);
+            transform: translateY(-3px);
+            box-shadow: 0 8px 24px rgba(201, 169, 110, 0.3);
+        }
+
+        .cta-secondary {
+            background: transparent;
+            color: var(--gold);
+            border: 2px solid var(--gold);
+        }
+
+        .cta-secondary:hover {
+            background: rgba(201, 169, 110, 0.1);
+            transform: translateY(-3px);
+        }
+
+        /* Footer */
+        footer {
+            background: var(--deep-navy);
+            border-top: 1px solid rgba(201, 169, 110, 0.1);
+            padding: 3rem 2rem;
+            color: var(--text-secondary);
+            font-size: 0.9rem;
+        }
+
+        .footer-content {
+            max-width: 1200px;
+            margin: 0 auto;
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 2rem;
+            margin-bottom: 2rem;
+        }
+
+        .footer-section h4 {
+            color: var(--gold);
+            margin-bottom: 1rem;
+            font-weight: 600;
+            font-family: 'Cormorant Garamond', serif;
+            font-size: 1.1rem;
+        }
+
+        .footer-section ul {
+            list-style: none;
+        }
+
+        .footer-section ul li {
+            margin-bottom: 0.75rem;
+        }
+
+        .footer-section a {
+            color: var(--text-secondary);
+            text-decoration: none;
+            transition: color 0.3s ease;
+        }
+
+        .footer-section a:hover {
+            color: var(--gold);
+        }
+
+        .footer-bottom {
+            border-top: 1px solid rgba(201, 169, 110, 0.1);
+            padding-top: 2rem;
+            text-align: center;
+            color: var(--text-secondary);
+        }
+
+        /* Booking Modal */
+        .modal {
+            display: none;
+            position: fixed;
+            z-index: 2000;
+            left: 0;
+            top: 0;
+            width: 100%;
+            height: 100%;
+            background-color: rgba(10, 14, 23, 0.8);
+            backdrop-filter: blur(4px);
+        }
+
+        .modal-content {
+            background: var(--slate);
+            margin: 10% auto;
+            padding: 3rem;
+            border: 1px solid rgba(201, 169, 110, 0.2);
+            border-radius: 8px;
+            width: 90%;
+            max-width: 500px;
+            box-shadow: 0 20px 60px rgba(0, 0, 0, 0.5);
+            animation: slideDown 0.3s ease;
+        }
+
+        @keyframes slideDown {
+            from {
+                opacity: 0;
+                transform: translateY(-50px);
+            }
+            to {
+                opacity: 1;
+                transform: translateY(0);
+            }
+        }
+
+        .modal-header {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            margin-bottom: 1.5rem;
+        }
+
+        .modal-header h2 {
+            text-align: left;
+            margin: 0;
+            font-size: 1.8rem;
+        }
+
+        .close {
+            color: var(--text-secondary);
+            font-size: 2rem;
+            font-weight: 700;
+            cursor: pointer;
+            transition: color 0.3s ease;
+            border: none;
+            background: none;
+            padding: 0;
+            width: 40px;
+            height: 40px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+        }
+
+        .close:hover {
+            color: var(--gold);
+        }
+
+        .modal-form {
+            display: flex;
+            flex-direction: column;
+            gap: 1rem;
+        }
+
+        .form-group {
+            display: flex;
+            flex-direction: column;
+        }
+
+        .form-group label {
+            color: var(--text-secondary);
+            margin-bottom: 0.5rem;
+            font-weight: 600;
+            font-size: 0.9rem;
+        }
+
+        .form-group input,
+        .form-group textarea,
+        .form-group select {
+            padding: 0.75rem;
+            background: rgba(10, 14, 23, 0.5);
+            border: 1px solid rgba(201, 169, 110, 0.2);
+            color: var(--text-primary);
+            border-radius: 4px;
+            font-family: 'Inter', sans-serif;
+            transition: border-color 0.3s ease;
+        }
+
+        .form-group input:focus,
+        .form-group textarea:focus,
+        .form-group select:focus {
+            outline: none;
+            border-color: var(--gold);
+            background: rgba(10, 14, 23, 0.7);
+        }
+
+        .form-group textarea {
+            resize: vertical;
+            min-height: 100px;
+        }
+
+        .modal-submit {
+            background: var(--gold);
+            color: var(--midnight);
+            padding: 1rem;
+            border: none;
+            border-radius: 4px;
+            font-weight: 700;
+            cursor: pointer;
+            transition: all 0.3s ease;
+            font-size: 1rem;
+            margin-top: 1rem;
+        }
+
+        .modal-submit:hover {
+            background: var(--gold-light);
+            transform: translateY(-2px);
+            box-shadow: 0 8px 24px rgba(201, 169, 110, 0.3);
+        }
+
+        /* Accessibility Toggle */
+        .accessibility-toggle {
+            position: fixed;
+            bottom: 2rem;
+            right: 2rem;
+            z-index: 999;
+            background: var(--gold);
+            color: var(--midnight);
+            border: none;
+            width: 50px;
+            height: 50px;
+            border-radius: 50%;
+            font-size: 1.5rem;
+            cursor: pointer;
+            transition: all 0.3s ease;
+            box-shadow: 0 4px 16px rgba(201, 169, 110, 0.3);
+        }
+
+        .accessibility-toggle:hover {
+            transform: scale(1.1);
+            box-shadow: 0 8px 24px rgba(201, 169, 110, 0.4);
+        }
+
+        body.high-contrast {
+            --text-primary: #ffffff;
+            --text-body: #f0f0f0;
+            --text-secondary: #d0d0d0;
+        }
+
+        body.high-contrast .instrument-card,
+        body.high-contrast .session-card {
+            border-width: 2px;
+        }
+
+        /* Responsive */
+        @media (max-width: 768px) {
+            .nav-links {
+                display: none;
+            }
+
+            h1 {
+                font-size: 2.5rem;
+            }
+
+            h2 {
+                font-size: 1.8rem;
+            }
+
+            .hero {
+                padding: 4rem 2rem;
+            }
+
+            .event-card {
+                flex-direction: column;
+                align-items: flex-start;
+                gap: 1rem;
+            }
+
+            .cta-buttons {
+                flex-direction: column;
+            }
+
+            .cta-buttons a, .cta-buttons button {
+                width: 100%;
+            }
+
+            .modal-content {
+                width: 95%;
+                padding: 2rem;
+                margin: 30% auto;
+            }
+
+            .timeline-item {
+                flex-direction: column;
+                align-items: flex-start;
+            }
+
+            .timeline-marker {
+                width: 60px;
+                height: 60px;
+                font-size: 0.8rem;
+            }
+        }
+
+        @media (max-width: 480px) {
+            .nav-container {
+                padding: 1rem;
+            }
+
+            .nav-logo {
+                font-size: 1.2rem;
+            }
+
+            h1 {
+                font-size: 2rem;
+            }
+
+            h2 {
+                font-size: 1.5rem;
+            }
+
+            .hero-subtitle {
+                font-size: 1rem;
+            }
+
+            section {
+                padding: 3rem 0;
+            }
+
+            .container {
+                padding: 0 1rem;
+            }
+
+            .accessibility-toggle {
+                bottom: 1.5rem;
+                right: 1.5rem;
+                width: 45px;
+                height: 45px;
+                font-size: 1.2rem;
+            }
+        }
+    </style>
+</head>
+<body>
+    <!-- Navigation -->
+    <nav>
+        <div class="nav-container">
+            <a href="index.html" class="nav-logo">Integral Sound</a>
+            <ul class="nav-links">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="music-therapy.html">Music Therapy</a></li>
+                <li><a href="integral-sound.html" class="active">Integral Sound</a></li>
+                <li><a href="workshops-events.html">Workshops</a></li>
+                <li><a href="corporate-wellbeing.html">Corporate</a></li>
+                <li><a href="end-of-life.html">End of Life</a></li>
+                <li><a href="contact.html">Contact</a></li>
+                <li><button class="cta-button" onclick="openBookingModal()">Book Now</button></li>
+            </ul>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="hero">
+        <div class="hero-content">
+            <div class="breadcrumb">
+                <a href="index.html">Home</a> / Integral Sound
+            </div>
+            <h1>Integral Sound Journeys</h1>
+            <p class="hero-subtitle">Sound-based sessions for deep rest, grounding and embodied awareness. Using therapeutic instruments to support the nervous system to shift between states.</p>
+        </div>
+    </section>
+
+    <!-- What is a Sound Journey -->
+    <section class="container">
+        <h2>What is a Sound Journey?</h2>
+        <div class="journey-intro">
+            <p>A Sound Journey is an immersive sensory experience where you rest in a state of relaxation while layered soundscapes—from ancient instruments like singing bowls and gongs to modern therapeutic tools—guide your nervous system toward deeper states of rest and awareness.</p>
+
+            <p>The practice merges ancient wisdom with neuroscience. As sound vibrations wash over and through your body, they encourage parasympathetic nervous system activation, shifting you out of fight-or-flight and into rest-and-digest. Many describe the experience as cellular-level resonance—a clearing of mental chatter that creates space for genuine integration and embodied presence.</p>
+
+            <p>Sound bathing clears all the noise, which can then pave the way for creativity, clarity, and a deeper sense of who you are beneath the everyday.</p>
+        </div>
+    </section>
+
+    <!-- The Experience Timeline -->
+    <section class="container">
+        <h2>The Experience</h2>
+        <div class="experience-timeline">
+            <div class="timeline-item">
+                <div class="timeline-marker">1</div>
+                <div class="timeline-content">
+                    <div class="timeline-time">10 minutes</div>
+                    <h3>Arrival & Settling</h3>
+                    <p>You arrive in a calm, temperature-controlled space. Find your spot on the mat, arrange your pillows and blanket, and settle into darkness with your eye mask. Let your shoulders drop as the room's gentle ambience begins to settle your nervous system.</p>
+                </div>
+            </div>
+
+            <div class="timeline-item">
+                <div class="timeline-marker">2</div>
+                <div class="timeline-content">
+                    <div class="timeline-time">5–10 minutes</div>
+                    <h3>Guided Breathwork</h3>
+                    <p>Soft guidance invites you into slow, conscious breathing. This anchors your awareness to the present moment and begins the shift toward parasympathetic dominance, preparing your body and mind for deep listening.</p>
+                </div>
+            </div>
+
+            <div class="timeline-item">
+                <div class="timeline-marker">3</div>
+                <div class="timeline-content">
+                    <div class="timeline-time">40–45 minutes</div>
+                    <h3>The Sound Journey</h3>
+                    <p>Layered instruments begin subtly—singing bowls, shruti box drones, chimes—creating a rich, evolving soundscape. Intensity builds gradually, reaching moments of full-spectrum immersion before gently receding. You float in this sonic landscape, held and supported by waves of resonance.</p>
+                </div>
+            </div>
+
+            <div class="timeline-item">
+                <div class="timeline-marker">4</div>
+                <div class="timeline-content">
+                    <div class="timeline-time">10 minutes</div>
+                    <h3>Silence & Integration</h3>
+                    <p>The last tones fade into complete stillness. You rest in profound quiet, allowing the vibrations to continue their work at a cellular level. This silence is active—a moment of deep integration where shifts consolidate.</p>
+                </div>
+            </div>
+
+            <div class="timeline-item">
+                <div class="timeline-marker">5</div>
+                <div class="timeline-content">
+                    <div class="timeline-time">5 minutes</div>
+                    <h3>Closing Circle</h3>
+                    <p>Gentle guidance brings you back. You slowly remove your eye mask, reconnect with the room, and sit in shared stillness with others. Optional sharing and grounding rituals honour the journey you've just taken.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- What to Bring -->
+    <section class="container">
+        <h2>What to Bring</h2>
+        <p>Prepare for comfort and presence with these essentials:</p>
+        <div class="checklist">
+            <div class="checklist-item">Yoga mat</div>
+            <div class="checklist-item">Pillow</div>
+            <div class="checklist-item">Blanket (or two)</div>
+            <div class="checklist-item">Eye mask</div>
+            <div class="checklist-item">Water bottle</div>
+            <div class="checklist-item">Comfortable, warm clothing</div>
+        </div>
+    </section>
+
+    <!-- The Instruments -->
+    <section class="container">
+        <h2>The Instruments</h2>
+        <p style="text-align: center; color: var(--text-secondary);">Each tool brings its own frequency, timbre, and therapeutic quality to the journey.</p>
+        <div class="instruments-grid">
+            <div class="instrument-card">
+                <div class="instrument-name">Tibetan Singing Bowls</div>
+                <p class="instrument-description">Warm, resonant vibrations that penetrate deep into the body. Their complex overtones activate multiple frequencies, promoting parasympathetic response and grounding sensation.</p>
+            </div>
+
+            <div class="instrument-card">
+                <div class="instrument-name">Crystal Singing Bowls</div>
+                <p class="instrument-description">Bright, crystalline tones that soar and shimmer. These bowls carry high-frequency energy, often described as clearing and uplifting, perfect for shifting stagnant energy.</p>
+            </div>
+
+            <div class="instrument-card">
+                <div class="instrument-name">Gong</div>
+                <p class="instrument-description">Deep, expansive waves that move through your entire being. The gong's primal resonance connects to ancient sound healing traditions, creating waves of transformation and release.</p>
+            </div>
+
+            <div class="instrument-card">
+                <div class="instrument-name">Chimes & Bells</div>
+                <p class="instrument-description">Delicate, high-frequency accents that punctuate the soundscape. These bright tones bring lightness, clarity, and moments of surprise within the deeper sound field.</p>
+            </div>
+
+            <div class="instrument-card">
+                <div class="instrument-name">Shruti Box</div>
+                <p class="instrument-description">Continuous drone that serves as the harmonic foundation. This grounding reference point helps the nervous system relax into coherence and familiar resonance.</p>
+            </div>
+
+            <div class="instrument-card">
+                <div class="instrument-name">Drums & Frame Drums</div>
+                <p class="instrument-description">Rhythmic anchoring that connects to heartbeat and earth frequency. These primal instruments create a sense of safety, presence, and embodied rootedness.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Session Types -->
+    <section class="container">
+        <h2>Session Types</h2>
+        <div class="session-grid">
+            <div class="session-card">
+                <h3>Group Sound Journeys</h3>
+                <div class="session-price">$35</div>
+                <p class="session-description">Regular events at partner wellness venues across Melbourne. Share the experience with like-minded seekers in a supportive, collective field.</p>
+                <button class="cta-button" onclick="openBookingModal()">Book a Session</button>
+            </div>
+
+            <div class="session-card">
+                <h3>Private Sound Journeys</h3>
+                <div class="session-price">$250</div>
+                <p class="session-description">One-on-one sessions in an intimate setting. Tailored to your intention, space, and nervous system needs for deeply personalized healing.</p>
+                <button class="cta-button" onclick="openBookingModal()">Enquire</button>
+            </div>
+
+            <div class="session-card">
+                <h3>Collaboration Events</h3>
+                <div class="session-price">Custom</div>
+                <p class="session-description">Partner with festivals, retreats, and wellness centres for bespoke sound experiences. Custom pricing and timing.</p>
+                <button class="cta-button" onclick="openBookingModal()">Get in Touch</button>
+            </div>
+        </div>
+    </section>
+
+    <!-- Upcoming Events -->
+    <section class="container" id="events">
+        <h2>Upcoming Events</h2>
+        <div class="events-section">
+            <div class="event-card">
+                <div class="event-info">
+                    <h3>Full Moon Sound Journey</h3>
+                    <p class="event-details">
+                        <span class="event-date">Saturday, 26 April 2026 • 7:30 PM</span><br>
+                        Humans Being Counselling, St Kilda<br>
+                        Group • $35 per person
+                    </p>
+                </div>
+                <button class="event-cta" onclick="openBookingModal()">Register</button>
+            </div>
+
+            <div class="event-card">
+                <div class="event-info">
+                    <h3>Deep Rest Sound Bath</h3>
+                    <p class="event-details">
+                        <span class="event-date">Friday, 9 May 2026 • 7:00 PM</span><br>
+                        AN/ARI, Balaclava<br>
+                        Group • $35 per person
+                    </p>
+                </div>
+                <button class="event-cta" onclick="openBookingModal()">Register</button>
+            </div>
+
+            <div class="event-card">
+                <div class="event-info">
+                    <h3>Sound & Stillness Retreat</h3>
+                    <p class="event-details">
+                        <span class="event-date">Saturday–Sunday, 24–25 May 2026</span><br>
+                        Daylesford<br>
+                        Residential Retreat • Full Schedule Included
+                    </p>
+                </div>
+                <button class="event-cta" onclick="openBookingModal()">Learn More</button>
+            </div>
+        </div>
+    </section>
+
+    <!-- Testimonials -->
+    <section class="container">
+        <h2>What Participants Say</h2>
+        <div class="testimonials-grid">
+            <div class="testimonial">
+                <p class="testimonial-text">"I came in feeling overwhelmed and left feeling like I'd shed a layer. The sound was like a warm hand holding me. I don't have words, only sensation."</p>
+                <p class="testimonial-author">Sarah M.</p>
+                <p class="testimonial-role">Wellness Practitioner</p>
+            </div>
+
+            <div class="testimonial">
+                <p class="testimonial-text">"The gong session was transformative. I felt the vibrations move through places I didn't even know were holding tension. It's like the sound knew exactly where to go."</p>
+                <p class="testimonial-author">David K.</p>
+                <p class="testimonial-role">Corporate Professional</p>
+            </div>
+
+            <div class="testimonial">
+                <p class="testimonial-text">"After years of anxiety and overthinking, this was the first time my mind actually stopped. Not forced silence—genuine, embodied rest. I'm coming back."</p>
+                <p class="testimonial-author">Emma T.</p>
+                <p class="testimonial-role">Creative & Seeker</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Final CTA -->
+    <section class="container">
+        <div class="cta-section">
+            <h2>Ready to Experience Deep Sound?</h2>
+            <p style="text-align: center; max-width: 600px; margin: 0 auto 2rem;">Let your nervous system find rest. Let sound carry you home.</p>
+            <div class="cta-buttons">
+                <a href="#events" class="cta-primary">View Upcoming Events</a>
+                <button class="cta-secondary" onclick="openBookingModal()">Book a Private Session</button>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <div class="footer-content">
+            <div class="footer-section">
+                <h4>Integral Sound</h4>
+                <p>Sound-based experiences for deep rest, grounding, and nervous system regulation.</p>
+            </div>
+            <div class="footer-section">
+                <h4>Quick Links</h4>
+                <ul>
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="music-therapy.html">Music Therapy</a></li>
+                    <li><a href="workshops-events.html">Workshops</a></li>
+                    <li><a href="contact.html">Contact</a></li>
+                </ul>
+            </div>
+            <div class="footer-section">
+                <h4>Venues</h4>
+                <ul>
+                    <li><a href="#">Humans Being Counselling</a></li>
+                    <li><a href="#">AN/ARI Balaclava</a></li>
+                    <li><a href="#">Wanderlust Festival</a></li>
+                    <li><a href="#">Giddy Garden</a></li>
+                </ul>
+            </div>
+            <div class="footer-section">
+                <h4>Connect</h4>
+                <ul>
+                    <li><a href="mailto:hello@integralsound.com.au">hello@integralsound.com.au</a></li>
+                    <li><a href="tel:+61412345678">(+61) 412 345 678</a></li>
+                    <li><a href="#">Instagram</a></li>
+                    <li><a href="#">Facebook</a></li>
+                </ul>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2026 Integral Sound. All rights reserved. | <a href="#">Privacy Policy</a> | <a href="#">Terms of Service</a></p>
+        </div>
+    </footer>
+
+    <!-- Booking Modal -->
+    <div id="bookingModal" class="modal">
+        <div class="modal-content">
+            <div class="modal-header">
+                <h2>Book Your Experience</h2>
+                <button class="close" onclick="closeBookingModal()">&times;</button>
+            </div>
+            <form class="modal-form" onsubmit="handleSubmit(event)">
+                <div class="form-group">
+                    <label for="name">Full Name *</label>
+                    <input type="text" id="name" name="name" required>
+                </div>
+                <div class="form-group">
+                    <label for="email">Email Address *</label>
+                    <input type="email" id="email" name="email" required>
+                </div>
+                <div class="form-group">
+                    <label for="phone">Phone Number</label>
+                    <input type="tel" id="phone" name="phone">
+                </div>
+                <div class="form-group">
+                    <label for="sessionType">Session Type *</label>
+                    <select id="sessionType" name="sessionType" required>
+                        <option value="">Select a session type</option>
+                        <option value="group">Group Sound Journey - $35</option>
+                        <option value="private">Private Sound Journey - $250</option>
+                        <option value="collaboration">Collaboration Event - Custom</option>
+                    </select>
+                </div>
+                <div class="form-group">
+                    <label for="message">Message or Questions</label>
+                    <textarea id="message" name="message" placeholder="Tell us about your intentions or specific needs..."></textarea>
+                </div>
+                <button type="submit" class="modal-submit">Send Enquiry</button>
+            </form>
+            <p style="font-size: 0.85rem; color: var(--text-secondary); text-align: center; margin-top: 1rem;">We'll respond within 24 hours to confirm your booking or discuss your enquiry.</p>
+        </div>
+    </div>
+
+    <!-- Accessibility Toggle -->
+    <button class="accessibility-toggle" onclick="toggleAccessibility()" title="Toggle High Contrast Mode" aria-label="High Contrast Mode Toggle">A+</button>
+
+    <!-- Schema.org Event Markup -->
+    <script type="application/ld+json">
+    {
+        "@context": "https://schema.org",
+        "@type": "Event",
+        "name": "Integral Sound Journeys",
+        "description": "Sound-based sessions using therapeutic instruments for deep rest, grounding and embodied awareness",
+        "organizer": {
+            "@type": "Organization",
+            "name": "Integral Sound",
+            "url": "https://integral-sound.com.au"
+        },
+        "events": [
+            {
+                "@type": "Event",
+                "name": "Full Moon Sound Journey",
+                "startDate": "2026-04-26T19:30:00+10:00",
+                "endDate": "2026-04-26T21:00:00+10:00",
+                "location": {
+                    "@type": "Place",
+                    "name": "Humans Being Counselling",
+                    "address": {
+                        "@type": "PostalAddress",
+                        "addressLocality": "St Kilda",
+                        "addressRegion": "VIC",
+                        "addressCountry": "AU"
+                    }
+                },
+                "offers": {
+                    "@type": "Offer",
+                    "price": "35",
+                    "priceCurrency": "AUD"
+                }
+            },
+            {
+                "@type": "Event",
+                "name": "Deep Rest Sound Bath",
+                "startDate": "2026-05-09T19:00:00+10:00",
+                "endDate": "2026-05-09T20:30:00+10:00",
+                "location": {
+                    "@type": "Place",
+                    "name": "AN/ARI",
+                    "address": {
+                        "@type": "PostalAddress",
+                        "addressLocality": "Balaclava",
+                        "addressRegion": "VIC",
+                        "addressCountry": "AU"
+                    }
+                },
+                "offers": {
+                    "@type": "Offer",
+                    "price": "35",
+                    "priceCurrency": "AUD"
+                }
+            }
+        ]
+    }
+    </script>
+
+    <script>
+        // Booking Modal Functions
+        function openBookingModal() {
+            document.getElementById('bookingModal').style.display = 'block';
+            document.body.style.overflow = 'hidden';
+        }
+
+        function closeBookingModal() {
+            document.getElementById('bookingModal').style.display = 'none';
+            document.body.style.overflow = 'auto';
+        }
+
+        function handleSubmit(e) {
+            e.preventDefault();
+            const name = document.getElementById('name').value;
+            const email = document.getElementById('email').value;
+            const sessionType = document.getElementById('sessionType').value;
+            alert(`Thank you, ${name}! We'll contact you at ${email} shortly to confirm your ${sessionType} booking.`);
+            closeBookingModal();
+            document.querySelector('.modal-form').reset();
+        }
+
+        // Close modal on outside click
+        window.onclick = function(e) {
+            const modal = document.getElementById('bookingModal');
+            if (e.target === modal) {
+                closeBookingModal();
+            }
+        }
+
+        // Accessibility Toggle
+        function toggleAccessibility() {
+            document.body.classList.toggle('high-contrast');
+            localStorage.setItem('highContrast', document.body.classList.contains('high-contrast'));
+        }
+
+        // Load accessibility preference on page load
+        window.addEventListener('load', function() {
+            if (localStorage.getItem('highContrast') === 'true') {
+                document.body.classList.add('high-contrast');
+            }
+        });
+
+        // Scroll reveal animations
+        const revealElements = document.querySelectorAll('section');
+        const observer = new IntersectionObserver((entries) => {
+            entries.forEach(entry => {
+                if (entry.isIntersecting) {
+                    entry.target.style.opacity = '1';
+                    entry.target.style.transform = 'translateY(0)';
+                }
+            });
+        }, { threshold: 0.1 });
+
+        revealElements.forEach(el => {
+            el.style.opacity = '0';
+            el.style.transform = 'translateY(20px)';
+            el.style.transition = 'opacity 0.6s ease, transform 0.6s ease';
+            observer.observe(el);
+        });
+
+        // Set active nav link
+        document.addEventListener('DOMContentLoaded', function() {
+            const currentPath = window.location.pathname;
+            document.querySelectorAll('.nav-links a').forEach(link => {
+                if (link.getAttribute('href') === currentPath ||
+                    (currentPath.includes('integral-sound') && link.getAttribute('href').includes('integral-sound'))) {
+                    link.classList.add('active');
+                }
+            });
+        });
+    </script>
+</body>
+</html>

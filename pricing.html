@@ -1,225 +1,933 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-<meta charset="UTF-8">
-<meta name="viewport" content="width=device-width,initial-scale=1">
-<title>Pricing — Integral Sound | Music Therapy & Sound Healing Melbourne</title>
-<meta name="description" content="Session pricing for Integral Sound — Music Therapy, Sound Journeys, Paediatric, Corporate Wellness, Palliative Care & Mental Health Support. NDIS registered provider.">
-<meta name="robots" content="noindex">
-<link rel="canonical" href="https://integralsound.com.au/pricing">
-<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;0,700;1,400&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet">
-<style>
-:root{
-    --midnight:#0a0e17;--deep-navy:#111827;--slate:#1e293b;--gold:#c9a96e;--gold-light:#e8d5a8;
-    --warm-stone:#d4c5a9;--text-primary:#f5f0e8;--text-secondary:#d4c5a9;--cream:#faf7f0;
-    --font-heading:'Cormorant Garamond',Georgia,serif;--font-body:'Inter',system-ui,sans-serif;
-}
-*{margin:0;padding:0;box-sizing:border-box}
-body{font-family:var(--font-body);background:var(--midnight);color:var(--text-primary);line-height:1.7;min-height:100vh;display:flex;flex-direction:column}
-a{color:var(--gold);text-decoration:none;transition:color .3s}
-a:hover{color:var(--gold-light)}
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Pricing | Music Therapy & Sound Healing Sessions | Music Therapy Hub × Integral Sound</title>
+    <meta name="description" content="Transparent pricing for music therapy, sound baths, corporate wellbeing, and NDIS-funded sessions. All ages, all abilities.">
+    <meta name="keywords" content="music therapy pricing, sound healing sessions, NDIS funding, corporate wellbeing">
 
-/* NAV */
-.nav{position:fixed;top:0;left:0;right:0;z-index:1000;padding:1rem 2rem;transition:all .4s;background:rgba(10,14,23,.95);backdrop-filter:blur(20px);border-bottom:1px solid rgba(201,169,110,.1)}
-.nav-inner{max-width:1200px;margin:0 auto;display:flex;align-items:center;justify-content:space-between}
-.nav-brand{font-family:var(--font-heading);font-size:1.5rem;color:var(--cream);font-weight:600;letter-spacing:.5px}
-.nav-brand span{color:var(--gold)}
-.nav-links{display:flex;gap:2rem;list-style:none;align-items:center}
-.nav-links a{color:var(--text-secondary);font-size:.85rem;font-weight:400;letter-spacing:.5px;text-transform:uppercase;transition:color .3s}
-.nav-links a:hover{color:var(--gold)}
+    <!-- Structured Data (Schema.org) -->
+    <script type="application/ld+json">
+    {
+        "@context": "https://schema.org",
+        "@type": "LocalBusiness",
+        "name": "Music Therapy Hub × Integral Sound",
+        "url": "https://musictherapyhub.com.au",
+        "image": "https://musictherapyhub.com.au/logo.png",
+        "description": "Music Therapy and Sound Healing Services",
+        "areaServed": "AU",
+        "serviceType": "Music Therapy",
+        "priceRange": "$35-$450"
+    }
+    </script>
 
-/* HERO / PAGE HEADER */
-.page-header{padding:8rem 2rem 4rem;text-align:center;background:var(--deep-navy);border-bottom:1px solid rgba(201,169,110,.1)}
-.page-header h1{font-family:var(--font-heading);font-size:clamp(2rem,5vw,3.2rem);color:var(--cream);font-weight:400;margin-bottom:.75rem}
-.page-header p{color:var(--text-secondary);max-width:600px;margin:0 auto;font-size:1rem}
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600;700&family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
 
-/* CONTAINER */
-.container{max-width:1200px;margin:0 auto;padding:0 2rem}
+    <style>
+        /* Design System Variables */
+        :root {
+            --midnight: #0a0e17;
+            --deep-navy: #111827;
+            --slate: #1e293b;
+            --warm-stone: #d4c5a9;
+            --gold: #c9a96e;
+            --gold-light: #e8d5a8;
+            --soft-white: #f5f0e8;
+            --cream: #faf7f0;
+            --text-primary: #f5f0e8;
+            --text-secondary: #a0977e;
+            --text-body: #c4bca6;
+            --container-max: 1200px;
+            --transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+        }
 
-/* PRICING GRID */
-.pricing-section{padding:5rem 2rem}
-.pricing-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:2rem;margin-top:3rem}
-.pricing-card{background:var(--slate);border:1px solid rgba(201,169,110,.1);border-radius:16px;padding:2.5rem 2rem;transition:all .4s;position:relative;overflow:hidden}
-.pricing-card:hover{transform:translateY(-6px) scale(1.01);box-shadow:0 20px 60px rgba(0,0,0,.4),0 0 30px rgba(201,169,110,.06);border-color:rgba(201,169,110,.25)}
-.pricing-card-icon{width:48px;height:48px;background:rgba(201,169,110,.1);border-radius:12px;display:flex;align-items:center;justify-content:center;margin-bottom:1.5rem}
-.pricing-card-icon svg{width:24px;height:24px;stroke:var(--gold);fill:none;stroke-width:1.5}
-.pricing-card h3{font-family:var(--font-heading);font-size:1.4rem;color:var(--cream);font-weight:400;margin-bottom:.75rem}
-.pricing-card p{font-size:.9rem;color:var(--text-secondary);margin-bottom:1.5rem;line-height:1.6}
-.price-row{display:flex;justify-content:space-between;align-items:center;padding:.6rem 0;border-bottom:1px solid rgba(201,169,110,.08)}
-.price-row:last-of-type{border-bottom:none}
-.price-label{font-size:.85rem;color:var(--text-secondary)}
-.price-value{font-family:var(--font-heading);font-size:1.2rem;color:var(--gold);font-weight:600}
-.pricing-card .btn{margin-top:1.5rem;display:block;text-align:center;width:100%}
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
 
-.btn{padding:.85rem 2rem;border-radius:8px;font-weight:500;font-size:.9rem;cursor:pointer;transition:all .3s;border:none;font-family:var(--font-body)}
-.btn-primary{background:var(--gold);color:var(--midnight)}
-.btn-primary:hover{background:var(--gold-light);transform:translateY(-2px)}
-.btn-outline{background:transparent;border:1px solid var(--gold);color:var(--gold)}
-.btn-outline:hover{background:var(--gold);color:var(--midnight)}
+        html {
+            scroll-behavior: smooth;
+        }
 
-/* NDIS NOTE */
-.ndis-note{text-align:center;padding:3rem 2rem 5rem;max-width:700px;margin:0 auto}
-.ndis-badge{display:inline-flex;align-items:center;gap:.75rem;background:rgba(201,169,110,.08);border:1px solid rgba(201,169,110,.15);border-radius:12px;padding:1.25rem 2rem;margin-bottom:1.5rem}
-.ndis-badge svg{width:28px;height:28px;stroke:var(--gold);fill:none;stroke-width:1.5}
-.ndis-badge span{font-family:var(--font-heading);font-size:1.1rem;color:var(--gold)}
-.ndis-note p{font-size:.9rem;color:var(--text-secondary);line-height:1.7}
+        body {
+            font-family: 'Inter', sans-serif;
+            background-color: var(--midnight);
+            color: var(--text-body);
+            line-height: 1.6;
+            overflow-x: hidden;
+        }
 
-/* FOOTER */
-.footer{padding:2rem;border-top:1px solid rgba(201,169,110,.1);margin-top:auto}
-.footer-content{max-width:1200px;margin:0 auto;display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:1rem}
-.footer-content p{font-size:.8rem;color:var(--warm-stone)}
-.footer-links{display:flex;gap:1.5rem}
-.footer-links a{font-size:.8rem;color:var(--warm-stone);transition:color .3s}
-.footer-links a:hover{color:var(--gold)}
+        /* Accessibility Toggle */
+        .accessibility-toggle {
+            position: fixed;
+            top: 20px;
+            right: 20px;
+            z-index: 1000;
+            background: var(--gold);
+            border: none;
+            padding: 8px 12px;
+            border-radius: 4px;
+            cursor: pointer;
+            font-size: 12px;
+            font-weight: 600;
+            color: var(--midnight);
+            transition: var(--transition);
+        }
 
-/* ACCESSIBLE MODE */
-body.accessible{font-size:18px;line-height:1.9}
-body.accessible .pricing-card{padding:3rem 2.5rem}
-body.accessible .price-label,body.accessible .price-value{font-size:1.1rem}
-body.accessible .btn{padding:1rem 2.5rem;font-size:1rem}
+        .accessibility-toggle:hover {
+            background: var(--gold-light);
+        }
 
-.a11y-toggle{position:fixed;bottom:1.5rem;left:1.5rem;z-index:999;width:44px;height:44px;border-radius:50%;background:var(--slate);border:1px solid rgba(201,169,110,.2);color:var(--gold);cursor:pointer;display:flex;align-items:center;justify-content:center;transition:all .3s;box-shadow:0 4px 15px rgba(0,0,0,.3)}
-.a11y-toggle:hover{background:var(--gold);color:var(--midnight);border-color:var(--gold)}
+        body.high-contrast {
+            --text-body: #ffffff;
+            --text-primary: #ffffff;
+            --text-secondary: #e0e0e0;
+        }
 
-/* RESPONSIVE */
-@media(max-width:900px){
-    .pricing-grid{grid-template-columns:repeat(2,1fr)}
-}
-@media(max-width:600px){
-    .pricing-grid{grid-template-columns:1fr}
-    .nav-links{display:none}
-    .footer-content{flex-direction:column;text-align:center}
-}
-</style>
+        /* Sticky Navigation */
+        nav {
+            position: sticky;
+            top: 0;
+            z-index: 999;
+            background: rgba(10, 14, 23, 0.95);
+            backdrop-filter: blur(10px);
+            border-bottom: 1px solid var(--slate);
+            padding: 1rem 0;
+        }
+
+        .nav-container {
+            max-width: var(--container-max);
+            margin: 0 auto;
+            padding: 0 2rem;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+
+        .logo {
+            font-family: 'Cormorant Garamond', serif;
+            font-size: 1.25rem;
+            font-weight: 700;
+            color: var(--gold);
+            text-decoration: none;
+        }
+
+        .nav-links {
+            display: flex;
+            gap: 2rem;
+            list-style: none;
+            align-items: center;
+            flex-wrap: wrap;
+        }
+
+        .nav-links a {
+            color: var(--text-primary);
+            text-decoration: none;
+            font-size: 0.95rem;
+            transition: var(--transition);
+            position: relative;
+        }
+
+        .nav-links a:hover {
+            color: var(--gold);
+        }
+
+        .nav-links a::after {
+            content: '';
+            position: absolute;
+            bottom: -4px;
+            left: 0;
+            width: 0;
+            height: 2px;
+            background: var(--gold);
+            transition: var(--transition);
+        }
+
+        .nav-links a:hover::after {
+            width: 100%;
+        }
+
+        .cta-button {
+            background: var(--gold);
+            color: var(--midnight);
+            padding: 0.75rem 1.5rem;
+            border-radius: 4px;
+            font-weight: 600;
+            transition: var(--transition);
+        }
+
+        .cta-button:hover {
+            background: var(--gold-light);
+            transform: translateY(-2px);
+        }
+
+        /* Main Container */
+        .container {
+            max-width: var(--container-max);
+            margin: 0 auto;
+            padding: 0 2rem;
+        }
+
+        /* Hero Section */
+        .hero {
+            padding: 6rem 0;
+            text-align: center;
+            border-bottom: 1px solid var(--slate);
+        }
+
+        .breadcrumb {
+            font-size: 0.85rem;
+            color: var(--text-secondary);
+            margin-bottom: 2rem;
+        }
+
+        .breadcrumb a {
+            color: var(--gold);
+            text-decoration: none;
+            transition: var(--transition);
+        }
+
+        .breadcrumb a:hover {
+            color: var(--gold-light);
+        }
+
+        .hero h1 {
+            font-family: 'Cormorant Garamond', serif;
+            font-size: clamp(2.5rem, 5vw, 3.5rem);
+            font-weight: 700;
+            color: var(--text-primary);
+            margin-bottom: 1rem;
+            letter-spacing: -1px;
+        }
+
+        .hero .subheading {
+            font-size: 1.1rem;
+            color: var(--text-secondary);
+            max-width: 700px;
+            margin: 0 auto;
+            line-height: 1.8;
+        }
+
+        /* Pricing Grid */
+        .pricing-section {
+            padding: 5rem 0;
+        }
+
+        .pricing-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(360px, 1fr));
+            gap: 2rem;
+            margin: 3rem 0;
+        }
+
+        @media (max-width: 1200px) {
+            .pricing-grid {
+                grid-template-columns: repeat(2, 1fr);
+            }
+        }
+
+        @media (max-width: 768px) {
+            .pricing-grid {
+                grid-template-columns: 1fr;
+            }
+        }
+
+        .pricing-card {
+            background: rgba(17, 24, 39, 0.8);
+            border: 1px solid var(--slate);
+            border-top: 3px solid var(--gold);
+            border-radius: 8px;
+            padding: 2rem;
+            transition: var(--transition);
+            display: flex;
+            flex-direction: column;
+            position: relative;
+            overflow: hidden;
+        }
+
+        .pricing-card::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: -100%;
+            width: 100%;
+            height: 100%;
+            background: linear-gradient(90deg, transparent, rgba(201, 169, 110, 0.1), transparent);
+            transition: var(--transition);
+        }
+
+        .pricing-card:hover {
+            border-color: var(--gold);
+            transform: translateY(-8px);
+            box-shadow: 0 10px 30px rgba(201, 169, 110, 0.15);
+        }
+
+        .pricing-card:hover::before {
+            left: 100%;
+        }
+
+        .card-title {
+            font-family: 'Cormorant Garamond', serif;
+            font-size: 1.5rem;
+            font-weight: 600;
+            color: var(--text-primary);
+            margin-bottom: 1rem;
+        }
+
+        .card-price {
+            font-size: 1.3rem;
+            font-weight: 700;
+            color: var(--gold);
+            margin-bottom: 0.5rem;
+        }
+
+        .card-price-secondary {
+            font-size: 0.95rem;
+            color: var(--text-secondary);
+            margin-bottom: 1.5rem;
+        }
+
+        .card-description {
+            color: var(--text-body);
+            margin-bottom: 1.5rem;
+            flex-grow: 1;
+            font-size: 0.95rem;
+            line-height: 1.7;
+        }
+
+        .card-tags {
+            display: flex;
+            gap: 0.5rem;
+            flex-wrap: wrap;
+            margin-bottom: 1.5rem;
+        }
+
+        .tag {
+            font-size: 0.75rem;
+            padding: 0.4rem 0.8rem;
+            background: rgba(201, 169, 110, 0.1);
+            color: var(--gold);
+            border-radius: 20px;
+            font-weight: 600;
+            text-transform: uppercase;
+            letter-spacing: 0.5px;
+        }
+
+        .card-cta {
+            display: inline-block;
+            background: var(--gold);
+            color: var(--midnight);
+            padding: 0.75rem 1.5rem;
+            border-radius: 4px;
+            text-decoration: none;
+            font-weight: 600;
+            font-size: 0.95rem;
+            border: none;
+            cursor: pointer;
+            transition: var(--transition);
+            text-align: center;
+            margin-top: auto;
+        }
+
+        .card-cta:hover {
+            background: var(--gold-light);
+            transform: translateX(4px);
+        }
+
+        /* NDIS Section */
+        .ndis-section {
+            background: rgba(201, 169, 110, 0.05);
+            border: 1px solid var(--slate);
+            border-left: 4px solid var(--gold);
+            padding: 3rem;
+            border-radius: 8px;
+            margin: 4rem 0;
+        }
+
+        .ndis-badge {
+            display: inline-block;
+            background: var(--gold);
+            color: var(--midnight);
+            padding: 0.5rem 1rem;
+            border-radius: 4px;
+            font-weight: 700;
+            font-size: 0.85rem;
+            margin-bottom: 1rem;
+            text-transform: uppercase;
+            letter-spacing: 1px;
+        }
+
+        .ndis-section h3 {
+            font-family: 'Cormorant Garamond', serif;
+            font-size: 1.5rem;
+            color: var(--text-primary);
+            margin-bottom: 1rem;
+        }
+
+        .ndis-section p {
+            color: var(--text-body);
+            margin-bottom: 0.8rem;
+            line-height: 1.8;
+        }
+
+        .ndis-list {
+            list-style: none;
+            margin-top: 1rem;
+        }
+
+        .ndis-list li {
+            padding-left: 1.5rem;
+            margin-bottom: 0.5rem;
+            position: relative;
+            color: var(--text-body);
+        }
+
+        .ndis-list li::before {
+            content: '✓';
+            position: absolute;
+            left: 0;
+            color: var(--gold);
+            font-weight: bold;
+        }
+
+        /* Notes Section */
+        .notes-section {
+            background: rgba(30, 41, 59, 0.5);
+            padding: 3rem;
+            border-radius: 8px;
+            margin: 4rem 0;
+            border: 1px solid var(--slate);
+        }
+
+        .notes-section h3 {
+            font-family: 'Cormorant Garamond', serif;
+            font-size: 1.3rem;
+            color: var(--text-primary);
+            margin-bottom: 1.5rem;
+        }
+
+        .notes-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 2rem;
+        }
+
+        .note-item h4 {
+            color: var(--gold);
+            font-size: 1rem;
+            margin-bottom: 0.5rem;
+            font-weight: 600;
+        }
+
+        .note-item p {
+            color: var(--text-body);
+            font-size: 0.95rem;
+            line-height: 1.6;
+        }
+
+        /* CTA Section */
+        .cta-section {
+            text-align: center;
+            padding: 4rem 2rem;
+            background: rgba(201, 169, 110, 0.05);
+            border-radius: 8px;
+            margin: 4rem 0;
+            border: 1px solid var(--slate);
+        }
+
+        .cta-section h3 {
+            font-family: 'Cormorant Garamond', serif;
+            font-size: 1.5rem;
+            color: var(--text-primary);
+            margin-bottom: 1.5rem;
+        }
+
+        .cta-section .cta-button {
+            padding: 1rem 2rem;
+            font-size: 1rem;
+        }
+
+        /* Footer */
+        footer {
+            background: var(--deep-navy);
+            border-top: 1px solid var(--slate);
+            padding: 3rem 0;
+            margin-top: 6rem;
+        }
+
+        .footer-content {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 2rem;
+            margin-bottom: 2rem;
+        }
+
+        .footer-section h4 {
+            color: var(--gold);
+            margin-bottom: 1rem;
+            font-weight: 600;
+        }
+
+        .footer-section a {
+            display: block;
+            color: var(--text-body);
+            text-decoration: none;
+            margin-bottom: 0.5rem;
+            transition: var(--transition);
+            font-size: 0.95rem;
+        }
+
+        .footer-section a:hover {
+            color: var(--gold);
+        }
+
+        .footer-bottom {
+            text-align: center;
+            color: var(--text-secondary);
+            font-size: 0.85rem;
+            border-top: 1px solid var(--slate);
+            padding-top: 2rem;
+        }
+
+        /* Scroll Reveal Animation */
+        .scroll-reveal {
+            opacity: 0;
+            transform: translateY(20px);
+            transition: var(--transition);
+        }
+
+        .scroll-reveal.revealed {
+            opacity: 1;
+            transform: translateY(0);
+        }
+
+        /* Booking Modal */
+        .modal {
+            display: none;
+            position: fixed;
+            z-index: 2000;
+            left: 0;
+            top: 0;
+            width: 100%;
+            height: 100%;
+            background-color: rgba(0, 0, 0, 0.8);
+            animation: fadeIn 0.3s ease;
+        }
+
+        @keyframes fadeIn {
+            from { opacity: 0; }
+            to { opacity: 1; }
+        }
+
+        .modal-content {
+            background: var(--deep-navy);
+            margin: auto;
+            padding: 2rem;
+            border: 1px solid var(--slate);
+            border-radius: 8px;
+            width: 90%;
+            max-width: 500px;
+            position: absolute;
+            top: 50%;
+            left: 50%;
+            transform: translate(-50%, -50%);
+            box-shadow: 0 20px 60px rgba(0, 0, 0, 0.5);
+        }
+
+        .close {
+            color: var(--text-primary);
+            float: right;
+            font-size: 1.5rem;
+            font-weight: bold;
+            cursor: pointer;
+            transition: var(--transition);
+        }
+
+        .close:hover {
+            color: var(--gold);
+        }
+
+        .modal h2 {
+            font-family: 'Cormorant Garamond', serif;
+            color: var(--text-primary);
+            margin-bottom: 1rem;
+            font-size: 1.5rem;
+        }
+
+        .modal p {
+            color: var(--text-body);
+            margin-bottom: 1.5rem;
+        }
+
+        .modal .cta-button {
+            width: 100%;
+            text-align: center;
+        }
+
+        /* Responsive Design */
+        @media (max-width: 900px) {
+            .nav-links {
+                gap: 1rem;
+            }
+
+            .hero {
+                padding: 4rem 0;
+            }
+
+            .hero h1 {
+                font-size: 2rem;
+            }
+
+            .container {
+                padding: 0 1.5rem;
+            }
+        }
+
+        @media (max-width: 560px) {
+            .nav-links {
+                flex-direction: column;
+                gap: 0.5rem;
+                font-size: 0.85rem;
+            }
+
+            .hero {
+                padding: 2rem 0;
+            }
+
+            .hero h1 {
+                font-size: 1.5rem;
+            }
+
+            .pricing-section {
+                padding: 3rem 0;
+            }
+
+            .pricing-card {
+                padding: 1.5rem;
+            }
+
+            .card-title {
+                font-size: 1.25rem;
+            }
+
+            .ndis-section,
+            .notes-section,
+            .cta-section {
+                padding: 1.5rem;
+            }
+
+            .notes-grid {
+                grid-template-columns: 1fr;
+            }
+
+            .accessibility-toggle {
+                right: 10px;
+                top: 10px;
+                padding: 6px 10px;
+                font-size: 11px;
+            }
+        }
+    </style>
 </head>
 <body>
+    <!-- Accessibility Toggle -->
+    <button class="accessibility-toggle" aria-label="Toggle high contrast mode" title="High Contrast">HC</button>
 
-<!-- NAV -->
-<nav class="nav">
-    <div class="nav-inner">
-        <a href="index.html" class="nav-brand">Integral <span>Sound</span></a>
-        <ul class="nav-links">
-            <li><a href="index.html">Home</a></li>
-            <li><a href="index.html#services">Services</a></li>
-            <li><a href="index.html#about">About</a></li>
-            <li><a href="index.html#contact">Contact</a></li>
-        </ul>
-    </div>
-</nav>
+    <!-- Navigation -->
+    <nav>
+        <div class="nav-container">
+            <a href="index.html" class="logo">Music Therapy Hub</a>
+            <ul class="nav-links">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="music-therapy.html">Music Therapy</a></li>
+                <li><a href="integral-sound.html">Integral Sound</a></li>
+                <li><a href="workshops-events.html">Workshops</a></li>
+                <li><a href="corporate-wellbeing.html">Corporate</a></li>
+                <li><a href="end-of-life.html">End of Life</a></li>
+                <li><a href="contact.html">Contact</a></li>
+                <li><a href="#" class="cta-button" id="nav-book-btn">Book Now</a></li>
+            </ul>
+        </div>
+    </nav>
 
-<!-- PAGE HEADER -->
-<div class="page-header">
-    <h1>Session Pricing</h1>
-    <p>Transparent pricing for all services. NDIS funding accepted. Corporate and facility rates available on enquiry.</p>
-</div>
-
-<!-- PRICING CARDS -->
-<section class="pricing-section">
+    <!-- Main Content -->
     <div class="container">
-        <div class="pricing-grid">
-
-            <!-- 1. Individual Music Therapy -->
-            <div class="pricing-card">
-                <div class="pricing-card-icon">
-                    <svg viewBox="0 0 24 24"><path d="M9 18V5l12-2v13"/><circle cx="6" cy="18" r="3"/><circle cx="18" cy="16" r="3"/></svg>
-                </div>
-                <h3>Individual Music Therapy</h3>
-                <p>One-on-one clinical sessions tailored to your therapeutic goals. All ages, all abilities.</p>
-                <div class="price-row"><span class="price-label">60-minute session</span><span class="price-value">$140</span></div>
-                <div class="price-row"><span class="price-label">90-minute session</span><span class="price-value">$180</span></div>
-                <a href="index.html#contact" class="btn btn-outline">Enquire Now</a>
+        <!-- Hero Section -->
+        <section class="hero scroll-reveal">
+            <div class="breadcrumb">
+                <a href="index.html">Home</a> > <span>Pricing</span>
             </div>
+            <h1>Session Pricing</h1>
+            <p class="subheading">Transparent pricing for all services. NDIS funding accepted. Corporate and facility rates available on enquiry.</p>
+        </section>
 
-            <!-- 2. Integral Sound Journey -->
-            <div class="pricing-card">
-                <div class="pricing-card-icon">
-                    <svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="10"/><path d="M12 2a15 15 0 010 20M12 2a15 15 0 000 20M2 12h20"/></svg>
+        <!-- Pricing Grid Section -->
+        <section class="pricing-section">
+            <div class="pricing-grid">
+                <!-- Card 1: Individual Music Therapy -->
+                <div class="pricing-card scroll-reveal">
+                    <h3 class="card-title">Individual Music Therapy</h3>
+                    <div class="card-price">$140 / 60 min</div>
+                    <div class="card-price-secondary">$180 / 90 min session</div>
+                    <p class="card-description">One-on-one clinical sessions tailored to your therapeutic goals. All ages, all abilities.</p>
+                    <div class="card-tags">
+                        <span class="tag">NDIS Funded</span>
+                        <span class="tag">Clinical</span>
+                    </div>
+                    <a href="#booking-modal" class="card-cta book-session" data-service="Individual Music Therapy">Book a Session →</a>
                 </div>
-                <h3>Integral Sound Journey</h3>
-                <p>Immersive group sound baths and private sound healing experiences with singing bowls, gongs, and overtone instruments.</p>
-                <div class="price-row"><span class="price-label">Group session (per person)</span><span class="price-value">$35</span></div>
-                <div class="price-row"><span class="price-label">Private session</span><span class="price-value">$250</span></div>
-                <a href="index.html#contact" class="btn btn-outline">Enquire Now</a>
-            </div>
 
-            <!-- 3. Paediatric Music Therapy -->
-            <div class="pricing-card">
-                <div class="pricing-card-icon">
-                    <svg viewBox="0 0 24 24"><path d="M20 21v-2a4 4 0 00-4-4H8a4 4 0 00-4 4v2"/><circle cx="12" cy="7" r="4"/></svg>
+                <!-- Card 2: Integral Sound Journey -->
+                <div class="pricing-card scroll-reveal">
+                    <h3 class="card-title">Integral Sound Journey</h3>
+                    <div class="card-price">$35 / person</div>
+                    <div class="card-price-secondary">$250 private session</div>
+                    <p class="card-description">Immersive group sound baths and private sound journey experiences.</p>
+                    <div class="card-tags">
+                        <span class="tag">Group</span>
+                        <span class="tag">Private</span>
+                    </div>
+                    <a href="workshops-events.html" class="card-cta">View Events →</a>
                 </div>
-                <h3>Paediatric Music Therapy</h3>
-                <p>Specialised sessions for children supporting development, communication, sensory processing, and emotional regulation.</p>
-                <div class="price-row"><span class="price-label">45-60 minute session</span><span class="price-value">$140</span></div>
-                <div class="price-row"><span class="price-label">NDIS rates</span><span class="price-value">Available</span></div>
-                <a href="index.html#contact" class="btn btn-outline">Enquire Now</a>
-            </div>
 
-            <!-- 4. Corporate Wellness -->
-            <div class="pricing-card">
-                <div class="pricing-card-icon">
-                    <svg viewBox="0 0 24 24"><rect x="2" y="7" width="20" height="14" rx="2" ry="2"/><path d="M16 21V5a2 2 0 00-2-2h-4a2 2 0 00-2 2v16"/></svg>
+                <!-- Card 3: Paediatric Music Therapy -->
+                <div class="pricing-card scroll-reveal">
+                    <h3 class="card-title">Paediatric Music Therapy</h3>
+                    <div class="card-price">$140 / 45-60 min</div>
+                    <div class="card-price-secondary">NDIS rates available</div>
+                    <p class="card-description">Specialised sessions for children supporting development, communication, sensory processing, and emotional regulation.</p>
+                    <div class="card-tags">
+                        <span class="tag">NDIS Funded</span>
+                        <span class="tag">Paediatric</span>
+                    </div>
+                    <a href="#booking-modal" class="card-cta book-session" data-service="Paediatric Music Therapy">Book a Session →</a>
                 </div>
-                <h3>Corporate Wellness</h3>
-                <p>Sound-based wellness workshops, team retreats, and stress management programs for organisations.</p>
-                <div class="price-row"><span class="price-label">Single workshop (up to 20 ppl)</span><span class="price-value">From $450</span></div>
-                <div class="price-row"><span class="price-label">Ongoing programs</span><span class="price-value">Custom quote</span></div>
-                <a href="index.html#contact" class="btn btn-outline">Get a Quote</a>
-            </div>
 
-            <!-- 5. Palliative & Aged Care -->
-            <div class="pricing-card">
-                <div class="pricing-card-icon">
-                    <svg viewBox="0 0 24 24"><path d="M20.84 4.61a5.5 5.5 0 00-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 00-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 000-7.78z"/></svg>
+                <!-- Card 4: Corporate Wellbeing -->
+                <div class="pricing-card scroll-reveal">
+                    <h3 class="card-title">Corporate Wellbeing</h3>
+                    <div class="card-price">From $450</div>
+                    <div class="card-price-secondary">Custom quotes available</div>
+                    <p class="card-description">Nervous system regulation experiences for teams. Monthly retainer packages available.</p>
+                    <div class="card-tags">
+                        <span class="tag">Corporate</span>
+                        <span class="tag">Custom</span>
+                    </div>
+                    <a href="contact.html" class="card-cta">Request a Quote →</a>
                 </div>
-                <h3>Palliative &amp; Aged Care</h3>
-                <p>Gentle, receptive music therapy for residents in aged care, hospitals, and palliative settings.</p>
-                <div class="price-row"><span class="price-label">Individual session</span><span class="price-value">$140</span></div>
-                <div class="price-row"><span class="price-label">Facility / group rates</span><span class="price-value">On enquiry</span></div>
-                <a href="index.html#contact" class="btn btn-outline">Enquire Now</a>
-            </div>
 
-            <!-- 6. Mental Health Support -->
-            <div class="pricing-card">
-                <div class="pricing-card-icon">
-                    <svg viewBox="0 0 24 24"><path d="M12 2a7 7 0 017 7c0 5-7 13-7 13S5 14 5 9a7 7 0 017-7z"/><circle cx="12" cy="9" r="2.5"/></svg>
+                <!-- Card 5: Palliative & Aged Care -->
+                <div class="pricing-card scroll-reveal">
+                    <h3 class="card-title">Palliative & Aged Care</h3>
+                    <div class="card-price">$140 / session</div>
+                    <div class="card-price-secondary">Facility rates on enquiry</div>
+                    <p class="card-description">Gentle, person-centred music therapy for those in palliative care, aged care, and dementia support.</p>
+                    <div class="card-tags">
+                        <span class="tag">Palliative</span>
+                        <span class="tag">Aged Care</span>
+                    </div>
+                    <a href="contact.html" class="card-cta">Get in Touch →</a>
                 </div>
-                <h3>Mental Health Support</h3>
-                <p>Music therapy for anxiety, depression, trauma, grief, and emotional regulation. Individual and group formats.</p>
-                <div class="price-row"><span class="price-label">60-minute session</span><span class="price-value">$140</span></div>
-                <div class="price-row"><span class="price-label">90-minute session</span><span class="price-value">$180</span></div>
-                <a href="index.html#contact" class="btn btn-outline">Enquire Now</a>
-            </div>
 
+                <!-- Card 6: Mental Health Support -->
+                <div class="pricing-card scroll-reveal">
+                    <h3 class="card-title">Mental Health Support</h3>
+                    <div class="card-price">$140 / 60 min</div>
+                    <div class="card-price-secondary">$180 / 90 min session</div>
+                    <p class="card-description">Music therapy for anxiety, depression, PTSD, trauma recovery, and emotional wellbeing.</p>
+                    <div class="card-tags">
+                        <span class="tag">Mental Health</span>
+                        <span class="tag">Clinical</span>
+                    </div>
+                    <a href="#booking-modal" class="card-cta book-session" data-service="Mental Health Support">Book a Session →</a>
+                </div>
+            </div>
+        </section>
+
+        <!-- NDIS Section -->
+        <section class="ndis-section scroll-reveal">
+            <span class="ndis-badge">NDIS Provider</span>
+            <h3>Music Therapy Hub is a registered NDIS provider</h3>
+            <p><strong>ABN: 96 754 692 317</strong></p>
+            <p>We're approved for Community Participation and Therapeutic Supports under NDIS funding.</p>
+            <ul class="ndis-list">
+                <li>Plan-managed and self-managed funding accepted</li>
+                <li>Support coordination funding available</li>
+                <li>Detailed progress reports provided for plan reviews</li>
+                <li>Flexible session options tailored to your plan</li>
+            </ul>
+        </section>
+
+        <!-- Notes Section -->
+        <section class="notes-section scroll-reveal">
+            <h3>Important Information</h3>
+            <div class="notes-grid">
+                <div class="note-item">
+                    <h4>Cancellation Policy</h4>
+                    <p>24 hours notice required for session cancellations. Late cancellations may incur full session fees.</p>
+                </div>
+                <div class="note-item">
+                    <h4>Travel Surcharge</h4>
+                    <p>Travel surcharge may apply for in-home and community-based sessions outside central areas.</p>
+                </div>
+                <div class="note-item">
+                    <h4>Group & Facility Rates</h4>
+                    <p>Custom group packages and facility rates available on enquiry. Contact us for bulk pricing.</p>
+                </div>
+                <div class="note-item">
+                    <h4>GST Included</h4>
+                    <p>All prices include GST where applicable. Invoices provided for all sessions.</p>
+                </div>
+                <div class="note-item">
+                    <h4>Payment Methods</h4>
+                    <p>We accept all major payment methods including direct bank transfer, card payments, and EFTPOS.</p>
+                </div>
+                <div class="note-item">
+                    <h4>Session Packages</h4>
+                    <p>Multi-session packages available with negotiated rates. Ask us about our retainer options.</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- CTA Section -->
+        <section class="cta-section scroll-reveal">
+            <h3>Questions About Pricing?</h3>
+            <p style="margin-bottom: 1.5rem; color: var(--text-body);">Our team is here to help you find the right package for your needs.</p>
+            <a href="contact.html" class="cta-button">Contact Us</a>
+        </section>
+    </div>
+
+    <!-- Booking Modal -->
+    <div id="booking-modal" class="modal">
+        <div class="modal-content">
+            <span class="close">&times;</span>
+            <h2>Ready to Book?</h2>
+            <p>Let's find the perfect time for your <span id="service-name">session</span>.</p>
+            <p style="font-size: 0.9rem; color: var(--text-secondary); margin-bottom: 1.5rem;">We'll connect you with Poj to schedule your appointment and answer any questions you may have.</p>
+            <a href="contact.html#booking-form" class="cta-button">Complete Booking Form</a>
         </div>
     </div>
-</section>
 
-<!-- NDIS NOTE -->
-<div class="ndis-note">
-    <div class="ndis-badge">
-        <svg viewBox="0 0 24 24"><path d="M22 11.08V12a10 10 0 11-5.93-9.14"/><polyline points="22 4 12 14.01 9 11.01"/></svg>
-        <span>NDIS Registered Provider</span>
-    </div>
-    <p>Integral Sound is a registered NDIS provider under Community Participation and Therapeutic Supports. Sessions can be funded through NDIS plans (plan-managed or self-managed). Contact us to discuss how music therapy can be included in your plan, or speak with your support coordinator.</p>
-</div>
-
-<!-- FOOTER -->
-<footer class="footer">
-    <div class="footer-content">
-        <p>&copy; 2026 Integral Sound &mdash; Music Therapy Hub. ABN to be confirmed. All rights reserved.</p>
-        <div class="footer-links">
-            <a href="index.html">Home</a>
-            <a href="index.html#services">Services</a>
-            <a href="index.html#about">About</a>
-            <a href="index.html#contact">Contact</a>
+    <!-- Footer -->
+    <footer>
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h4>Services</h4>
+                    <a href="music-therapy.html">Music Therapy</a>
+                    <a href="integral-sound.html">Integral Sound</a>
+                    <a href="workshops-events.html">Workshops</a>
+                    <a href="corporate-wellbeing.html">Corporate Wellbeing</a>
+                </div>
+                <div class="footer-section">
+                    <h4>About</h4>
+                    <a href="index.html">Home</a>
+                    <a href="music-therapy.html">Our Approach</a>
+                    <a href="pricing.html">Pricing</a>
+                    <a href="contact.html">Contact</a>
+                </div>
+                <div class="footer-section">
+                    <h4>Support</h4>
+                    <a href="end-of-life.html">Palliative Care</a>
+                    <a href="#">Mental Health</a>
+                    <a href="#">NDIS Funding</a>
+                    <a href="contact.html">Get in Touch</a>
+                </div>
+                <div class="footer-section">
+                    <h4>Music Therapy Hub</h4>
+                    <p style="color: var(--text-body); font-size: 0.95rem; line-height: 1.6; margin-bottom: 1rem;">Integrating music therapy and sound healing to support your wellbeing.</p>
+                    <p style="color: var(--text-secondary); font-size: 0.85rem;">ABN: 96 754 692 317</p>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2024 Music Therapy Hub × Integral Sound. All rights reserved.</p>
+            </div>
         </div>
-    </div>
-</footer>
+    </footer>
 
-<!-- ACCESSIBILITY TOGGLE -->
-<button class="a11y-toggle" onclick="document.body.classList.toggle('accessible');this.setAttribute('aria-pressed',document.body.classList.contains('accessible'))" aria-label="Toggle accessibility mode" title="Accessibility: larger fonts &amp; higher contrast">
-    <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="4.5" r="2.5"/><path d="M12 7v5m0 0l-4 7m4-7l4 7"/><path d="M6 11h12"/></svg>
-</button>
+    <!-- JavaScript -->
+    <script>
+        // Accessibility Toggle
+        const accessibilityToggle = document.querySelector('.accessibility-toggle');
+        accessibilityToggle.addEventListener('click', () => {
+            document.body.classList.toggle('high-contrast');
+            accessibilityToggle.textContent = document.body.classList.contains('high-contrast') ? 'Normal' : 'HC';
+            localStorage.setItem('highContrast', document.body.classList.contains('high-contrast'));
+        });
 
+        // Load saved accessibility preference
+        if (localStorage.getItem('highContrast') === 'true') {
+            document.body.classList.add('high-contrast');
+            accessibilityToggle.textContent = 'Normal';
+        }
+
+        // Scroll Reveal Animation
+        const observerOptions = {
+            threshold: 0.1,
+            rootMargin: '0px 0px -50px 0px'
+        };
+
+        const observer = new IntersectionObserver((entries) => {
+            entries.forEach(entry => {
+                if (entry.isIntersecting) {
+                    entry.target.classList.add('revealed');
+                    observer.unobserve(entry.target);
+                }
+            });
+        }, observerOptions);
+
+        document.querySelectorAll('.scroll-reveal').forEach(el => {
+            observer.observe(el);
+        });
+
+        // Booking Modal
+        const modal = document.getElementById('booking-modal');
+        const closeBtn = document.querySelector('.close');
+        const bookingButtons = document.querySelectorAll('.book-session');
+        const serviceNameSpan = document.getElementById('service-name');
+
+        bookingButtons.forEach(btn => {
+            btn.addEventListener('click', (e) => {
+                e.preventDefault();
+                const serviceName = btn.getAttribute('data-service');
+                serviceNameSpan.textContent = serviceName;
+                modal.style.display = 'block';
+            });
+        });
+
+        closeBtn.addEventListener('click', () => {
+            modal.style.display = 'none';
+        });
+
+        window.addEventListener('click', (e) => {
+            if (e.target === modal) {
+                modal.style.display = 'none';
+            }
+        });
+
+        // Navigation Book Now Button
+        const navBookBtn = document.getElementById('nav-book-btn');
+        navBookBtn.addEventListener('click', (e) => {
+            e.preventDefault();
+            serviceNameSpan.textContent = 'Music Therapy Session';
+            modal.style.display = 'block';
+        });
+    </script>
+
+    <!-- VERSION SWITCHER -->
+    <a href="index-single.html" class="version-switcher" title="View single-page version" aria-label="Switch to single-page version">
+        <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><ellipse cx="12" cy="10" rx="9" ry="4"/><path d="M3 10v4c0 2.21 4.03 4 9 4s9-1.79 9-4v-4"/><path d="M7 4l-2 6"/><path d="M17 4l2 6"/></svg>
+    </a>
+
+    <style>
+      .version-switcher{position:fixed;bottom:1.5rem;right:1.5rem;z-index:999;width:44px;height:44px;border-radius:50%;background:rgba(17,24,39,.9);border:1px solid rgba(201,169,110,.2);color:#c9a96e;display:flex;align-items:center;justify-content:center;text-decoration:none;transition:all .3s;backdrop-filter:blur(10px);-webkit-backdrop-filter:blur(10px)}
+      .version-switcher:hover{border-color:#c9a96e;background:rgba(201,169,110,.15);color:#e8d5a8}
+    </style>
 </body>
 </html>

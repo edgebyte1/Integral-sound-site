@@ -1,0 +1,225 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Pricing — Integral Sound | Music Therapy & Sound Healing Melbourne</title>
+<meta name="description" content="Session pricing for Integral Sound — Music Therapy, Sound Journeys, Paediatric, Corporate Wellness, Palliative Care & Mental Health Support. NDIS registered provider.">
+<meta name="robots" content="noindex">
+<link rel="canonical" href="https://integralsound.com.au/pricing">
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;0,700;1,400&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{
+    --midnight:#0a0e17;--deep-navy:#111827;--slate:#1e293b;--gold:#c9a96e;--gold-light:#e8d5a8;
+    --warm-stone:#d4c5a9;--text-primary:#f5f0e8;--text-secondary:#d4c5a9;--cream:#faf7f0;
+    --font-heading:'Cormorant Garamond',Georgia,serif;--font-body:'Inter',system-ui,sans-serif;
+}
+*{margin:0;padding:0;box-sizing:border-box}
+body{font-family:var(--font-body);background:var(--midnight);color:var(--text-primary);line-height:1.7;min-height:100vh;display:flex;flex-direction:column}
+a{color:var(--gold);text-decoration:none;transition:color .3s}
+a:hover{color:var(--gold-light)}
+
+/* NAV */
+.nav{position:fixed;top:0;left:0;right:0;z-index:1000;padding:1rem 2rem;transition:all .4s;background:rgba(10,14,23,.95);backdrop-filter:blur(20px);border-bottom:1px solid rgba(201,169,110,.1)}
+.nav-inner{max-width:1200px;margin:0 auto;display:flex;align-items:center;justify-content:space-between}
+.nav-brand{font-family:var(--font-heading);font-size:1.5rem;color:var(--cream);font-weight:600;letter-spacing:.5px}
+.nav-brand span{color:var(--gold)}
+.nav-links{display:flex;gap:2rem;list-style:none;align-items:center}
+.nav-links a{color:var(--text-secondary);font-size:.85rem;font-weight:400;letter-spacing:.5px;text-transform:uppercase;transition:color .3s}
+.nav-links a:hover{color:var(--gold)}
+
+/* HERO / PAGE HEADER */
+.page-header{padding:8rem 2rem 4rem;text-align:center;background:var(--deep-navy);border-bottom:1px solid rgba(201,169,110,.1)}
+.page-header h1{font-family:var(--font-heading);font-size:clamp(2rem,5vw,3.2rem);color:var(--cream);font-weight:400;margin-bottom:.75rem}
+.page-header p{color:var(--text-secondary);max-width:600px;margin:0 auto;font-size:1rem}
+
+/* CONTAINER */
+.container{max-width:1200px;margin:0 auto;padding:0 2rem}
+
+/* PRICING GRID */
+.pricing-section{padding:5rem 2rem}
+.pricing-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:2rem;margin-top:3rem}
+.pricing-card{background:var(--slate);border:1px solid rgba(201,169,110,.1);border-radius:16px;padding:2.5rem 2rem;transition:all .4s;position:relative;overflow:hidden}
+.pricing-card:hover{transform:translateY(-6px) scale(1.01);box-shadow:0 20px 60px rgba(0,0,0,.4),0 0 30px rgba(201,169,110,.06);border-color:rgba(201,169,110,.25)}
+.pricing-card-icon{width:48px;height:48px;background:rgba(201,169,110,.1);border-radius:12px;display:flex;align-items:center;justify-content:center;margin-bottom:1.5rem}
+.pricing-card-icon svg{width:24px;height:24px;stroke:var(--gold);fill:none;stroke-width:1.5}
+.pricing-card h3{font-family:var(--font-heading);font-size:1.4rem;color:var(--cream);font-weight:400;margin-bottom:.75rem}
+.pricing-card p{font-size:.9rem;color:var(--text-secondary);margin-bottom:1.5rem;line-height:1.6}
+.price-row{display:flex;justify-content:space-between;align-items:center;padding:.6rem 0;border-bottom:1px solid rgba(201,169,110,.08)}
+.price-row:last-of-type{border-bottom:none}
+.price-label{font-size:.85rem;color:var(--text-secondary)}
+.price-value{font-family:var(--font-heading);font-size:1.2rem;color:var(--gold);font-weight:600}
+.pricing-card .btn{margin-top:1.5rem;display:block;text-align:center;width:100%}
+
+.btn{padding:.85rem 2rem;border-radius:8px;font-weight:500;font-size:.9rem;cursor:pointer;transition:all .3s;border:none;font-family:var(--font-body)}
+.btn-primary{background:var(--gold);color:var(--midnight)}
+.btn-primary:hover{background:var(--gold-light);transform:translateY(-2px)}
+.btn-outline{background:transparent;border:1px solid var(--gold);color:var(--gold)}
+.btn-outline:hover{background:var(--gold);color:var(--midnight)}
+
+/* NDIS NOTE */
+.ndis-note{text-align:center;padding:3rem 2rem 5rem;max-width:700px;margin:0 auto}
+.ndis-badge{display:inline-flex;align-items:center;gap:.75rem;background:rgba(201,169,110,.08);border:1px solid rgba(201,169,110,.15);border-radius:12px;padding:1.25rem 2rem;margin-bottom:1.5rem}
+.ndis-badge svg{width:28px;height:28px;stroke:var(--gold);fill:none;stroke-width:1.5}
+.ndis-badge span{font-family:var(--font-heading);font-size:1.1rem;color:var(--gold)}
+.ndis-note p{font-size:.9rem;color:var(--text-secondary);line-height:1.7}
+
+/* FOOTER */
+.footer{padding:2rem;border-top:1px solid rgba(201,169,110,.1);margin-top:auto}
+.footer-content{max-width:1200px;margin:0 auto;display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:1rem}
+.footer-content p{font-size:.8rem;color:var(--warm-stone)}
+.footer-links{display:flex;gap:1.5rem}
+.footer-links a{font-size:.8rem;color:var(--warm-stone);transition:color .3s}
+.footer-links a:hover{color:var(--gold)}
+
+/* ACCESSIBLE MODE */
+body.accessible{font-size:18px;line-height:1.9}
+body.accessible .pricing-card{padding:3rem 2.5rem}
+body.accessible .price-label,body.accessible .price-value{font-size:1.1rem}
+body.accessible .btn{padding:1rem 2.5rem;font-size:1rem}
+
+.a11y-toggle{position:fixed;bottom:1.5rem;left:1.5rem;z-index:999;width:44px;height:44px;border-radius:50%;background:var(--slate);border:1px solid rgba(201,169,110,.2);color:var(--gold);cursor:pointer;display:flex;align-items:center;justify-content:center;transition:all .3s;box-shadow:0 4px 15px rgba(0,0,0,.3)}
+.a11y-toggle:hover{background:var(--gold);color:var(--midnight);border-color:var(--gold)}
+
+/* RESPONSIVE */
+@media(max-width:900px){
+    .pricing-grid{grid-template-columns:repeat(2,1fr)}
+}
+@media(max-width:600px){
+    .pricing-grid{grid-template-columns:1fr}
+    .nav-links{display:none}
+    .footer-content{flex-direction:column;text-align:center}
+}
+</style>
+</head>
+<body>
+
+<!-- NAV -->
+<nav class="nav">
+    <div class="nav-inner">
+        <a href="index.html" class="nav-brand">Integral <span>Sound</span></a>
+        <ul class="nav-links">
+            <li><a href="index.html">Home</a></li>
+            <li><a href="index.html#services">Services</a></li>
+            <li><a href="index.html#about">About</a></li>
+            <li><a href="index.html#contact">Contact</a></li>
+        </ul>
+    </div>
+</nav>
+
+<!-- PAGE HEADER -->
+<div class="page-header">
+    <h1>Session Pricing</h1>
+    <p>Transparent pricing for all services. NDIS funding accepted. Corporate and facility rates available on enquiry.</p>
+</div>
+
+<!-- PRICING CARDS -->
+<section class="pricing-section">
+    <div class="container">
+        <div class="pricing-grid">
+
+            <!-- 1. Individual Music Therapy -->
+            <div class="pricing-card">
+                <div class="pricing-card-icon">
+                    <svg viewBox="0 0 24 24"><path d="M9 18V5l12-2v13"/><circle cx="6" cy="18" r="3"/><circle cx="18" cy="16" r="3"/></svg>
+                </div>
+                <h3>Individual Music Therapy</h3>
+                <p>One-on-one clinical sessions tailored to your therapeutic goals. All ages, all abilities.</p>
+                <div class="price-row"><span class="price-label">60-minute session</span><span class="price-value">$140</span></div>
+                <div class="price-row"><span class="price-label">90-minute session</span><span class="price-value">$180</span></div>
+                <a href="index.html#contact" class="btn btn-outline">Enquire Now</a>
+            </div>
+
+            <!-- 2. Integral Sound Journey -->
+            <div class="pricing-card">
+                <div class="pricing-card-icon">
+                    <svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="10"/><path d="M12 2a15 15 0 010 20M12 2a15 15 0 000 20M2 12h20"/></svg>
+                </div>
+                <h3>Integral Sound Journey</h3>
+                <p>Immersive group sound baths and private sound healing experiences with singing bowls, gongs, and overtone instruments.</p>
+                <div class="price-row"><span class="price-label">Group session (per person)</span><span class="price-value">$35</span></div>
+                <div class="price-row"><span class="price-label">Private session</span><span class="price-value">$250</span></div>
+                <a href="index.html#contact" class="btn btn-outline">Enquire Now</a>
+            </div>
+
+            <!-- 3. Paediatric Music Therapy -->
+            <div class="pricing-card">
+                <div class="pricing-card-icon">
+                    <svg viewBox="0 0 24 24"><path d="M20 21v-2a4 4 0 00-4-4H8a4 4 0 00-4 4v2"/><circle cx="12" cy="7" r="4"/></svg>
+                </div>
+                <h3>Paediatric Music Therapy</h3>
+                <p>Specialised sessions for children supporting development, communication, sensory processing, and emotional regulation.</p>
+                <div class="price-row"><span class="price-label">45-60 minute session</span><span class="price-value">$140</span></div>
+                <div class="price-row"><span class="price-label">NDIS rates</span><span class="price-value">Available</span></div>
+                <a href="index.html#contact" class="btn btn-outline">Enquire Now</a>
+            </div>
+
+            <!-- 4. Corporate Wellness -->
+            <div class="pricing-card">
+                <div class="pricing-card-icon">
+                    <svg viewBox="0 0 24 24"><rect x="2" y="7" width="20" height="14" rx="2" ry="2"/><path d="M16 21V5a2 2 0 00-2-2h-4a2 2 0 00-2 2v16"/></svg>
+                </div>
+                <h3>Corporate Wellness</h3>
+                <p>Sound-based wellness workshops, team retreats, and stress management programs for organisations.</p>
+                <div class="price-row"><span class="price-label">Single workshop (up to 20 ppl)</span><span class="price-value">From $450</span></div>
+                <div class="price-row"><span class="price-label">Ongoing programs</span><span class="price-value">Custom quote</span></div>
+                <a href="index.html#contact" class="btn btn-outline">Get a Quote</a>
+            </div>
+
+            <!-- 5. Palliative & Aged Care -->
+            <div class="pricing-card">
+                <div class="pricing-card-icon">
+                    <svg viewBox="0 0 24 24"><path d="M20.84 4.61a5.5 5.5 0 00-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 00-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 000-7.78z"/></svg>
+                </div>
+                <h3>Palliative &amp; Aged Care</h3>
+                <p>Gentle, receptive music therapy for residents in aged care, hospitals, and palliative settings.</p>
+                <div class="price-row"><span class="price-label">Individual session</span><span class="price-value">$140</span></div>
+                <div class="price-row"><span class="price-label">Facility / group rates</span><span class="price-value">On enquiry</span></div>
+                <a href="index.html#contact" class="btn btn-outline">Enquire Now</a>
+            </div>
+
+            <!-- 6. Mental Health Support -->
+            <div class="pricing-card">
+                <div class="pricing-card-icon">
+                    <svg viewBox="0 0 24 24"><path d="M12 2a7 7 0 017 7c0 5-7 13-7 13S5 14 5 9a7 7 0 017-7z"/><circle cx="12" cy="9" r="2.5"/></svg>
+                </div>
+                <h3>Mental Health Support</h3>
+                <p>Music therapy for anxiety, depression, trauma, grief, and emotional regulation. Individual and group formats.</p>
+                <div class="price-row"><span class="price-label">60-minute session</span><span class="price-value">$140</span></div>
+                <div class="price-row"><span class="price-label">90-minute session</span><span class="price-value">$180</span></div>
+                <a href="index.html#contact" class="btn btn-outline">Enquire Now</a>
+            </div>
+
+        </div>
+    </div>
+</section>
+
+<!-- NDIS NOTE -->
+<div class="ndis-note">
+    <div class="ndis-badge">
+        <svg viewBox="0 0 24 24"><path d="M22 11.08V12a10 10 0 11-5.93-9.14"/><polyline points="22 4 12 14.01 9 11.01"/></svg>
+        <span>NDIS Registered Provider</span>
+    </div>
+    <p>Integral Sound is a registered NDIS provider under Community Participation and Therapeutic Supports. Sessions can be funded through NDIS plans (plan-managed or self-managed). Contact us to discuss how music therapy can be included in your plan, or speak with your support coordinator.</p>
+</div>
+
+<!-- FOOTER -->
+<footer class="footer">
+    <div class="footer-content">
+        <p>&copy; 2026 Integral Sound &mdash; Music Therapy Hub. ABN to be confirmed. All rights reserved.</p>
+        <div class="footer-links">
+            <a href="index.html">Home</a>
+            <a href="index.html#services">Services</a>
+            <a href="index.html#about">About</a>
+            <a href="index.html#contact">Contact</a>
+        </div>
+    </div>
+</footer>
+
+<!-- ACCESSIBILITY TOGGLE -->
+<button class="a11y-toggle" onclick="document.body.classList.toggle('accessible');this.setAttribute('aria-pressed',document.body.classList.contains('accessible'))" aria-label="Toggle accessibility mode" title="Accessibility: larger fonts &amp; higher contrast">
+    <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="4.5" r="2.5"/><path d="M12 7v5m0 0l-4 7m4-7l4 7"/><path d="M6 11h12"/></svg>
+</button>
+
+</body>
+</html>

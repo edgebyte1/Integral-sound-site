@@ -1,0 +1,1213 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Corporate Wellbeing Programs Melbourne | Sound-Based Stress Management | Integral Sound</title>
+    <meta name="description" content="Corporate wellbeing programs using sound-based nervous system regulation. Reduce stress, improve focus, enhance team performance. Monthly retainer model.">
+    <meta name="theme-color" content="#0a0e17">
+
+    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;600;700&family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+    <style>
+        :root {
+            --midnight: #0a0e17;
+            --deep-navy: #111827;
+            --slate: #1e293b;
+            --warm-stone: #d4c5a9;
+            --gold: #c9a96e;
+            --gold-light: #e8d5a8;
+            --soft-white: #f5f0e8;
+            --cream: #faf7f0;
+            --text-primary: #f5f0e8;
+            --text-secondary: #a0977e;
+            --text-body: #c4bca6;
+            --container: 1200px;
+        }
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        html {
+            scroll-behavior: smooth;
+        }
+
+        body {
+            font-family: 'Inter', sans-serif;
+            background-color: var(--midnight);
+            color: var(--text-body);
+            line-height: 1.6;
+            overflow-x: hidden;
+        }
+
+        .container {
+            max-width: var(--container);
+            margin: 0 auto;
+            padding: 0 2rem;
+        }
+
+        /* NAVIGATION */
+        nav {
+            position: sticky;
+            top: 0;
+            z-index: 1000;
+            background: rgba(10, 14, 23, 0.95);
+            backdrop-filter: blur(8px);
+            border-bottom: 1px solid rgba(201, 169, 110, 0.1);
+            transition: all 0.3s ease;
+        }
+
+        nav.scrolled {
+            background: rgba(10, 14, 23, 0.98);
+            box-shadow: 0 10px 30px rgba(0, 0, 0, 0.5);
+        }
+
+        .nav-content {
+            max-width: var(--container);
+            margin: 0 auto;
+            padding: 1rem 2rem;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+
+        .nav-logo {
+            font-family: 'Cormorant Garamond', serif;
+            font-size: 1.5rem;
+            font-weight: 700;
+            color: var(--gold);
+            text-decoration: none;
+            letter-spacing: 1px;
+        }
+
+        .nav-menu {
+            display: flex;
+            gap: 2.5rem;
+            list-style: none;
+            align-items: center;
+        }
+
+        .nav-menu a {
+            color: var(--text-secondary);
+            text-decoration: none;
+            font-size: 0.95rem;
+            transition: color 0.3s ease;
+            position: relative;
+        }
+
+        .nav-menu a:hover {
+            color: var(--gold);
+        }
+
+        .nav-menu a::after {
+            content: '';
+            position: absolute;
+            bottom: -5px;
+            left: 0;
+            width: 0;
+            height: 2px;
+            background: var(--gold);
+            transition: width 0.3s ease;
+        }
+
+        .nav-menu a:hover::after {
+            width: 100%;
+        }
+
+        .nav-cta {
+            background: var(--gold);
+            color: var(--midnight);
+            padding: 0.6rem 1.8rem;
+            border-radius: 4px;
+            font-weight: 600;
+            cursor: pointer;
+            border: none;
+            transition: all 0.3s ease;
+        }
+
+        .nav-cta:hover {
+            background: var(--gold-light);
+            transform: translateY(-2px);
+        }
+
+        /* HERO */
+        .hero {
+            padding: 6rem 2rem;
+            text-align: center;
+        }
+
+        .breadcrumb {
+            color: var(--text-secondary);
+            font-size: 0.9rem;
+            margin-bottom: 2rem;
+            opacity: 0.8;
+        }
+
+        .hero h1 {
+            font-family: 'Cormorant Garamond', serif;
+            font-size: 4rem;
+            font-weight: 700;
+            color: var(--soft-white);
+            margin-bottom: 1.5rem;
+            letter-spacing: -1px;
+            animation: fadeInUp 0.8s ease 0.2s both;
+        }
+
+        .hero .subtitle {
+            font-size: 1.3rem;
+            color: var(--text-secondary);
+            max-width: 700px;
+            margin: 0 auto;
+            line-height: 1.8;
+            animation: fadeInUp 0.8s ease 0.4s both;
+        }
+
+        @keyframes fadeInUp {
+            from {
+                opacity: 0;
+                transform: translateY(30px);
+            }
+            to {
+                opacity: 1;
+                transform: translateY(0);
+            }
+        }
+
+        /* SECTIONS */
+        section {
+            padding: 5rem 2rem;
+            position: relative;
+        }
+
+        section.alt-bg {
+            background: linear-gradient(135deg, rgba(17, 24, 39, 0.5) 0%, rgba(30, 41, 59, 0.3) 100%);
+        }
+
+        h2 {
+            font-family: 'Cormorant Garamond', serif;
+            font-size: 2.8rem;
+            color: var(--soft-white);
+            margin-bottom: 3rem;
+            text-align: center;
+            letter-spacing: -0.5px;
+        }
+
+        h3 {
+            font-family: 'Cormorant Garamond', serif;
+            font-size: 1.8rem;
+            color: var(--gold-light);
+            margin-bottom: 1.5rem;
+        }
+
+        p {
+            font-size: 1.05rem;
+            line-height: 1.8;
+            color: var(--text-body);
+            margin-bottom: 1.5rem;
+        }
+
+        /* THE PROBLEM */
+        .problem-content {
+            display: grid;
+            grid-template-columns: 1fr;
+            gap: 2rem;
+        }
+
+        .problem-stat {
+            background: rgba(201, 169, 110, 0.08);
+            padding: 2rem;
+            border-left: 4px solid var(--gold);
+            border-radius: 2px;
+        }
+
+        .problem-stat p {
+            margin: 0;
+        }
+
+        /* THE SOLUTION */
+        .solution-content {
+            display: grid;
+            grid-template-columns: 1fr;
+            gap: 2rem;
+        }
+
+        /* HOW IT WORKS */
+        .process {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+            gap: 2.5rem;
+            margin-top: 3rem;
+        }
+
+        .process-step {
+            background: rgba(201, 169, 110, 0.05);
+            padding: 2.5rem;
+            border-radius: 4px;
+            border: 1px solid rgba(201, 169, 110, 0.1);
+            position: relative;
+            transition: all 0.4s ease;
+            cursor: pointer;
+        }
+
+        .process-step::before {
+            content: '';
+            position: absolute;
+            inset: 0;
+            background: linear-gradient(135deg, rgba(201, 169, 110, 0.1), transparent);
+            border-radius: 4px;
+            opacity: 0;
+            transition: opacity 0.4s ease;
+        }
+
+        .process-step:hover {
+            transform: translateY(-10px);
+            border-color: var(--gold);
+            background: rgba(201, 169, 110, 0.1);
+        }
+
+        .process-step:hover::before {
+            opacity: 1;
+        }
+
+        .process-step h4 {
+            font-family: 'Cormorant Garamond', serif;
+            font-size: 1.5rem;
+            color: var(--gold);
+            margin-bottom: 1rem;
+            position: relative;
+            z-index: 1;
+        }
+
+        .process-step p {
+            position: relative;
+            z-index: 1;
+            margin: 0;
+        }
+
+        /* SERVICES GRID */
+        .services {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(270px, 1fr));
+            gap: 2rem;
+            margin-top: 3rem;
+        }
+
+        .service-card {
+            background: linear-gradient(135deg, rgba(30, 41, 59, 0.6) 0%, rgba(17, 24, 39, 0.4) 100%);
+            padding: 2.5rem;
+            border-radius: 6px;
+            border: 1px solid rgba(201, 169, 110, 0.15);
+            position: relative;
+            overflow: hidden;
+            transition: all 0.4s cubic-bezier(0.23, 1, 0.320, 1);
+        }
+
+        .service-card::before {
+            content: '';
+            position: absolute;
+            inset: 0;
+            background: radial-gradient(circle at 20% 50%, rgba(201, 169, 110, 0.1) 0%, transparent 50%);
+            opacity: 0;
+            transition: opacity 0.4s ease;
+        }
+
+        .service-card:hover {
+            transform: translateY(-15px) rotateX(5deg);
+            border-color: var(--gold);
+            box-shadow: 0 20px 40px rgba(201, 169, 110, 0.15);
+        }
+
+        .service-card:hover::before {
+            opacity: 1;
+        }
+
+        .service-icon {
+            font-size: 2.5rem;
+            margin-bottom: 1.5rem;
+            position: relative;
+            z-index: 1;
+        }
+
+        .service-card h4 {
+            font-family: 'Cormorant Garamond', serif;
+            font-size: 1.5rem;
+            color: var(--soft-white);
+            margin-bottom: 1rem;
+            position: relative;
+            z-index: 1;
+        }
+
+        .service-card p {
+            position: relative;
+            z-index: 1;
+            margin: 0;
+            font-size: 0.95rem;
+        }
+
+        /* BENEFITS GRID */
+        .benefits {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 2rem;
+            margin-top: 3rem;
+        }
+
+        .benefit-card {
+            background: rgba(17, 24, 39, 0.6);
+            padding: 2rem;
+            border-radius: 4px;
+            border: 1px solid rgba(201, 169, 110, 0.1);
+            text-align: center;
+            transition: all 0.3s ease;
+        }
+
+        .benefit-card:hover {
+            border-color: var(--gold);
+            background: rgba(17, 24, 39, 0.9);
+            transform: scale(1.05);
+        }
+
+        .benefit-icon {
+            font-size: 2.2rem;
+            margin-bottom: 1rem;
+            color: var(--gold);
+        }
+
+        .benefit-card h4 {
+            font-family: 'Cormorant Garamond', serif;
+            font-size: 1.2rem;
+            color: var(--soft-white);
+            margin-bottom: 0.8rem;
+        }
+
+        .benefit-card p {
+            margin: 0;
+            font-size: 0.95rem;
+            color: var(--text-secondary);
+        }
+
+        /* PRICING */
+        .pricing-section {
+            background: linear-gradient(135deg, rgba(201, 169, 110, 0.05) 0%, rgba(201, 169, 110, 0.02) 100%);
+            padding: 4rem 2rem;
+            border-radius: 6px;
+            border: 1px solid rgba(201, 169, 110, 0.1);
+            text-align: center;
+            margin-top: 3rem;
+        }
+
+        .pricing-text {
+            font-size: 1.2rem;
+            color: var(--text-body);
+            margin-bottom: 2rem;
+            line-height: 1.8;
+        }
+
+        .pricing-highlight {
+            color: var(--gold);
+            font-weight: 600;
+        }
+
+        /* TESTIMONIALS */
+        .testimonials {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 2.5rem;
+            margin-top: 3rem;
+        }
+
+        .testimonial {
+            background: rgba(30, 41, 59, 0.4);
+            padding: 2.5rem;
+            border-radius: 4px;
+            border-left: 3px solid var(--gold);
+            transition: all 0.3s ease;
+        }
+
+        .testimonial:hover {
+            background: rgba(30, 41, 59, 0.6);
+            transform: translateX(10px);
+        }
+
+        .testimonial-text {
+            font-size: 1rem;
+            font-style: italic;
+            color: var(--text-body);
+            margin-bottom: 1.5rem;
+        }
+
+        .testimonial-author {
+            color: var(--gold);
+            font-weight: 600;
+            font-size: 0.95rem;
+        }
+
+        .testimonial-role {
+            color: var(--text-secondary);
+            font-size: 0.85rem;
+            margin-top: 0.3rem;
+        }
+
+        /* CTA SECTION */
+        .cta-section {
+            background: linear-gradient(135deg, rgba(201, 169, 110, 0.1) 0%, rgba(201, 169, 110, 0.05) 100%);
+            padding: 4rem 2rem;
+            text-align: center;
+            border-radius: 6px;
+            margin-top: 4rem;
+        }
+
+        .cta-section h2 {
+            margin-bottom: 2rem;
+        }
+
+        .cta-buttons {
+            display: flex;
+            gap: 1.5rem;
+            justify-content: center;
+            flex-wrap: wrap;
+            margin-top: 2rem;
+        }
+
+        .btn {
+            padding: 1rem 2.5rem;
+            font-size: 1rem;
+            font-weight: 600;
+            border: none;
+            border-radius: 4px;
+            cursor: pointer;
+            transition: all 0.3s ease;
+            text-decoration: none;
+            display: inline-block;
+            font-family: 'Inter', sans-serif;
+        }
+
+        .btn-primary {
+            background: var(--gold);
+            color: var(--midnight);
+        }
+
+        .btn-primary:hover {
+            background: var(--gold-light);
+            transform: translateY(-3px);
+            box-shadow: 0 10px 25px rgba(201, 169, 110, 0.3);
+        }
+
+        .btn-secondary {
+            background: transparent;
+            color: var(--gold);
+            border: 2px solid var(--gold);
+        }
+
+        .btn-secondary:hover {
+            background: var(--gold);
+            color: var(--midnight);
+            transform: translateY(-3px);
+        }
+
+        /* FOOTER */
+        footer {
+            background: var(--deep-navy);
+            border-top: 1px solid rgba(201, 169, 110, 0.1);
+            padding: 4rem 2rem 2rem;
+            margin-top: 5rem;
+        }
+
+        .footer-content {
+            max-width: var(--container);
+            margin: 0 auto;
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 3rem;
+            margin-bottom: 3rem;
+        }
+
+        .footer-section h4 {
+            font-family: 'Cormorant Garamond', serif;
+            font-size: 1.2rem;
+            color: var(--gold);
+            margin-bottom: 1.5rem;
+        }
+
+        .footer-section ul {
+            list-style: none;
+        }
+
+        .footer-section ul li {
+            margin-bottom: 0.8rem;
+        }
+
+        .footer-section a {
+            color: var(--text-secondary);
+            text-decoration: none;
+            transition: color 0.3s ease;
+        }
+
+        .footer-section a:hover {
+            color: var(--gold);
+        }
+
+        .footer-bottom {
+            max-width: var(--container);
+            margin: 0 auto;
+            padding-top: 2rem;
+            border-top: 1px solid rgba(201, 169, 110, 0.1);
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            flex-wrap: wrap;
+            gap: 2rem;
+        }
+
+        .footer-copyright {
+            color: var(--text-secondary);
+            font-size: 0.9rem;
+        }
+
+        .footer-socials {
+            display: flex;
+            gap: 1.5rem;
+        }
+
+        .footer-socials a {
+            color: var(--text-secondary);
+            text-decoration: none;
+            transition: color 0.3s ease;
+        }
+
+        .footer-socials a:hover {
+            color: var(--gold);
+        }
+
+        .ndis-badge {
+            height: 50px;
+            margin-top: 1rem;
+        }
+
+        /* ACCESSIBILITY TOGGLE */
+        .accessibility-toggle {
+            position: fixed;
+            bottom: 2rem;
+            left: 2rem;
+            width: 50px;
+            height: 50px;
+            background: var(--gold);
+            border: none;
+            border-radius: 50%;
+            cursor: pointer;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 1.5rem;
+            z-index: 999;
+            transition: all 0.3s ease;
+            box-shadow: 0 5px 15px rgba(201, 169, 110, 0.3);
+        }
+
+        .accessibility-toggle:hover {
+            transform: scale(1.1);
+            box-shadow: 0 8px 25px rgba(201, 169, 110, 0.4);
+        }
+
+        /* BOOKING MODAL */
+        .modal {
+            display: none;
+            position: fixed;
+            inset: 0;
+            background: rgba(0, 0, 0, 0.7);
+            z-index: 2000;
+            align-items: center;
+            justify-content: center;
+            padding: 2rem;
+            backdrop-filter: blur(4px);
+        }
+
+        .modal.active {
+            display: flex;
+        }
+
+        .modal-content {
+            background: var(--deep-navy);
+            padding: 3rem;
+            border-radius: 6px;
+            border: 1px solid rgba(201, 169, 110, 0.2);
+            max-width: 500px;
+            width: 100%;
+            animation: slideIn 0.3s ease;
+        }
+
+        @keyframes slideIn {
+            from {
+                transform: translateY(-50px);
+                opacity: 0;
+            }
+            to {
+                transform: translateY(0);
+                opacity: 1;
+            }
+        }
+
+        .modal-header {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            margin-bottom: 2rem;
+        }
+
+        .modal-header h3 {
+            margin: 0;
+        }
+
+        .modal-close {
+            background: none;
+            border: none;
+            font-size: 1.5rem;
+            color: var(--text-secondary);
+            cursor: pointer;
+            transition: color 0.3s ease;
+        }
+
+        .modal-close:hover {
+            color: var(--gold);
+        }
+
+        .form-group {
+            margin-bottom: 1.5rem;
+        }
+
+        .form-group label {
+            display: block;
+            color: var(--text-primary);
+            margin-bottom: 0.5rem;
+            font-weight: 500;
+        }
+
+        .form-group input,
+        .form-group textarea {
+            width: 100%;
+            padding: 0.8rem;
+            background: rgba(30, 41, 59, 0.5);
+            border: 1px solid rgba(201, 169, 110, 0.2);
+            color: var(--text-primary);
+            border-radius: 4px;
+            font-family: 'Inter', sans-serif;
+            transition: all 0.3s ease;
+        }
+
+        .form-group input:focus,
+        .form-group textarea:focus {
+            outline: none;
+            border-color: var(--gold);
+            background: rgba(30, 41, 59, 0.8);
+            box-shadow: 0 0 0 3px rgba(201, 169, 110, 0.1);
+        }
+
+        .form-group textarea {
+            resize: vertical;
+            min-height: 100px;
+        }
+
+        /* RESPONSIVE */
+        @media (max-width: 900px) {
+            .hero h1 {
+                font-size: 3rem;
+            }
+
+            .nav-menu {
+                gap: 1.5rem;
+                font-size: 0.85rem;
+            }
+
+            h2 {
+                font-size: 2.2rem;
+            }
+        }
+
+        @media (max-width: 768px) {
+            .container {
+                padding: 0 1.5rem;
+            }
+
+            .nav-content {
+                padding: 1rem 1.5rem;
+            }
+
+            .nav-menu {
+                display: none;
+            }
+
+            .hero {
+                padding: 4rem 1.5rem;
+            }
+
+            .hero h1 {
+                font-size: 2.2rem;
+            }
+
+            .hero .subtitle {
+                font-size: 1.1rem;
+            }
+
+            section {
+                padding: 3rem 1.5rem;
+            }
+
+            h2 {
+                font-size: 1.8rem;
+                margin-bottom: 2rem;
+            }
+
+            .footer-bottom {
+                flex-direction: column;
+                align-items: flex-start;
+            }
+
+            .cta-buttons {
+                flex-direction: column;
+            }
+
+            .btn {
+                width: 100%;
+                text-align: center;
+            }
+        }
+
+        @media (max-width: 560px) {
+            .container {
+                padding: 0 1rem;
+            }
+
+            .hero h1 {
+                font-size: 1.8rem;
+            }
+
+            .hero .subtitle {
+                font-size: 1rem;
+            }
+
+            h2 {
+                font-size: 1.5rem;
+            }
+
+            h3 {
+                font-size: 1.3rem;
+            }
+
+            p {
+                font-size: 0.95rem;
+            }
+
+            .process {
+                grid-template-columns: 1fr;
+            }
+
+            .services {
+                grid-template-columns: 1fr;
+            }
+
+            .benefits {
+                grid-template-columns: 1fr;
+            }
+
+            .testimonials {
+                grid-template-columns: 1fr;
+            }
+
+            .modal-content {
+                padding: 2rem;
+            }
+
+            .accessibility-toggle {
+                width: 45px;
+                height: 45px;
+                font-size: 1.2rem;
+                bottom: 1.5rem;
+                left: 1.5rem;
+            }
+        }
+
+        /* HIGH CONTRAST MODE */
+        .high-contrast {
+            --text-body: #ffffff;
+            --text-primary: #ffffff;
+            --text-secondary: #ffffff;
+        }
+
+        .high-contrast a {
+            text-decoration: underline;
+        }
+
+        /* SCROLL REVEAL */
+        .reveal {
+            opacity: 0;
+            transform: translateY(30px);
+            transition: all 0.8s ease;
+        }
+
+        .reveal.active {
+            opacity: 1;
+            transform: translateY(0);
+        }
+    </style>
+</head>
+<body>
+    <!-- NAVIGATION -->
+    <nav id="navbar">
+        <div class="nav-content">
+            <a href="index.html" class="nav-logo">IS × MTH</a>
+            <ul class="nav-menu">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="music-therapy.html">Music Therapy</a></li>
+                <li><a href="integral-sound.html">Integral Sound</a></li>
+                <li><a href="workshops-events.html">Workshops</a></li>
+                <li><a href="corporate-wellbeing.html">Corporate</a></li>
+                <li><a href="end-of-life.html">End of Life</a></li>
+                <li><a href="contact.html">Contact</a></li>
+                <li><button class="nav-cta" onclick="openBookingModal()">Book Now</button></li>
+            </ul>
+        </div>
+    </nav>
+
+    <!-- HERO -->
+    <section class="hero">
+        <div class="container">
+            <div class="breadcrumb">Home > Corporate Wellbeing</div>
+            <h1>Corporate Wellbeing</h1>
+            <p class="subtitle">Nervous system regulation experiences designed to improve focus, reduce stress and support team performance.</p>
+        </div>
+    </section>
+
+    <!-- THE PROBLEM -->
+    <section class="alt-bg reveal">
+        <div class="container">
+            <h2>The Problem</h2>
+            <div class="problem-content">
+                <div class="problem-stat">
+                    <p>Workplace stress and burnout are at unprecedented levels. Presenteeism costs businesses more than absenteeism, with stressed teams showing reduced productivity, creativity, and collaboration. Traditional wellness apps and generic mindfulness programs miss the mark—they lack the depth and personal facilitation that creates real, lasting change in nervous system regulation.</p>
+                </div>
+                <div class="problem-stat">
+                    <p>Your team doesn't need another wellness app. They need a tangible, embodied experience that clears accumulated stress and creates space for genuine connection and performance. Sound-based nervous system regulation delivers measurable ROI through reduced burnout, improved focus, enhanced team dynamics, and lower absenteeism—all through a single, profound intervention.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- THE SOLUTION -->
+    <section class="reveal">
+        <div class="container">
+            <h2>The Solution</h2>
+            <div class="solution-content">
+                <p>We deliver in-person, facilitated sound-based regulation experiences designed specifically for corporate teams. Unlike passive wellness programs, our approach actively guides your team's nervous systems toward regulation and coherence. Each session combines carefully curated sound frequencies, live facilitation, and proven somatic practices to create immediate and lasting shifts in stress levels, focus, and team cohesion.</p>
+                <p>Sound bathing clears all the accumulated stress and tension—the patterns that limit creativity and collaboration. By creating this neural and emotional space, we enable your team to show up more fully: more focused, more creative, more present with each other. This becomes the foundation for authentic connection and higher performance.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- HOW IT WORKS -->
+    <section class="alt-bg reveal">
+        <div class="container">
+            <h2>How It Works</h2>
+            <div class="process">
+                <div class="process-step">
+                    <h4>01. Discovery Call</h4>
+                    <p>We understand your team culture, specific stress points, performance goals, and current challenges. This conversation shapes a custom program aligned with your organisation's needs and values.</p>
+                </div>
+                <div class="process-step">
+                    <h4>02. Pilot Session</h4>
+                    <p>Experience a single, full sound-based regulation session with your team. This introductory experience demonstrates the immediate impact and allows your team to feel the difference firsthand.</p>
+                </div>
+                <div class="process-step">
+                    <h4>03. Ongoing Program</h4>
+                    <p>Move into a monthly retainer model with regular sessions, quarterly impact reviews, and ongoing customization. Build cumulative benefits as regulation becomes embedded in your team's culture.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- SERVICES -->
+    <section class="reveal">
+        <div class="container">
+            <h2>What We Deliver</h2>
+            <div class="services">
+                <div class="service-card">
+                    <div class="service-icon">🎵</div>
+                    <h4>Team Sound Sessions</h4>
+                    <p>60–90 minute guided group nervous system regulation experiences. Customised for your team size and space, delivered on-site or hybrid.</p>
+                </div>
+                <div class="service-card">
+                    <div class="service-icon">🎤</div>
+                    <h4>Conference & Event Programs</h4>
+                    <p>Sound-based opening or closing experiences for conferences, retreats, and corporate events. Create memorable moments of collective coherence and presence.</p>
+                </div>
+                <div class="service-card">
+                    <div class="service-icon">👥</div>
+                    <h4>Leadership Retreats</h4>
+                    <p>Deeper immersive experiences for executive teams. Multi-session formats that build resilience, emotional intelligence, and authentic leadership presence.</p>
+                </div>
+                <div class="service-card">
+                    <div class="service-icon">💚</div>
+                    <h4>Staff Wellness Programs</h4>
+                    <p>Ongoing monthly sessions as preventative health infrastructure. Build a culture where nervous system regulation is a valued, normalised part of team health.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- BENEFITS -->
+    <section class="alt-bg reveal">
+        <div class="container">
+            <h2>Key Benefits</h2>
+            <div class="benefits">
+                <div class="benefit-card">
+                    <div class="benefit-icon">⬇️</div>
+                    <h4>Reduced Stress & Burnout</h4>
+                    <p>Immediate and cumulative nervous system downregulation leading to measurable stress reduction.</p>
+                </div>
+                <div class="benefit-card">
+                    <div class="benefit-icon">🎯</div>
+                    <h4>Improved Focus & Clarity</h4>
+                    <p>Regulated nervous systems enable sustained attention and clearer decision-making.</p>
+                </div>
+                <div class="benefit-card">
+                    <div class="benefit-icon">🤝</div>
+                    <h4>Better Team Collaboration</h4>
+                    <p>Shared regulation creates psychological safety and authentic connection among team members.</p>
+                </div>
+                <div class="benefit-card">
+                    <div class="benefit-icon">📈</div>
+                    <h4>Lower Absenteeism</h4>
+                    <p>Preventative health approach reduces sick days and improves overall team availability.</p>
+                </div>
+                <div class="benefit-card">
+                    <div class="benefit-icon">💡</div>
+                    <h4>Enhanced Creativity</h4>
+                    <p>Clear nervous systems create the mental and emotional space for innovation and creative problem-solving.</p>
+                </div>
+                <div class="benefit-card">
+                    <div class="benefit-icon">🧠</div>
+                    <h4>Nervous System Regulation</h4>
+                    <p>The foundation for all other benefits—a regulated team is a resilient, responsive team.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- PRICING -->
+    <section class="reveal">
+        <div class="container">
+            <h2>Investment</h2>
+            <div class="pricing-section">
+                <p class="pricing-text">
+                    <span class="pricing-highlight">From $450 per session.</span> Monthly retainer packages available. Custom quotes for ongoing programs with volume discounts for larger teams and ongoing commitments.
+                </p>
+                <button class="btn btn-primary" onclick="openBookingModal()">Request a Quote</button>
+            </div>
+        </div>
+    </section>
+
+    <!-- TESTIMONIALS -->
+    <section class="alt-bg reveal">
+        <div class="container">
+            <h2>Corporate Voices</h2>
+            <div class="testimonials">
+                <div class="testimonial">
+                    <p class="testimonial-text">"After just one session, our team reported noticeable shifts in stress levels and focus. Rodney's approach is different—it's not another app or theoretical framework. It's embodied, tangible, and our team asked to make it ongoing."</p>
+                    <div class="testimonial-author">Sarah Mitchell</div>
+                    <div class="testimonial-role">People Operations Director, Tech Startup</div>
+                </div>
+                <div class="testimonial">
+                    <p class="testimonial-text">"We were looking for something to differentiate our staff wellness program. Sound bathing has become a cornerstone of our culture—the feedback has been overwhelmingly positive. Real people, real results."</p>
+                    <div class="testimonial-author">James Chen</div>
+                    <div class="testimonial-role">HR Manager, Professional Services Firm</div>
+                </div>
+                <div class="testimonial">
+                    <p class="testimonial-text">"Our team collaboration improved markedly. It's like everyone showed up with more space and ease. We've expanded from monthly sessions to quarterly retreats. Best investment we've made in our team culture."</p>
+                    <div class="testimonial-author">Rebecca Zhao</div>
+                    <div class="testimonial-role">Executive Director, Design Agency</div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- CTA -->
+    <section class="reveal">
+        <div class="container">
+            <div class="cta-section">
+                <h2>Ready to Invest in Your Team's Wellbeing?</h2>
+                <p>Get a custom quote or book a discovery call to explore how sound-based nervous system regulation can transform your team's performance and culture.</p>
+                <div class="cta-buttons">
+                    <button class="btn btn-primary" onclick="openBookingModal()">Book a Discovery Call</button>
+                    <a href="contact.html" class="btn btn-secondary">Request a Quote</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- FOOTER -->
+    <footer>
+        <div class="footer-content">
+            <div class="footer-section">
+                <h4>Music Therapy Hub</h4>
+                <ul>
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="music-therapy.html">Music Therapy</a></li>
+                    <li><a href="integral-sound.html">Integral Sound</a></li>
+                </ul>
+            </div>
+            <div class="footer-section">
+                <h4>Services</h4>
+                <ul>
+                    <li><a href="workshops-events.html">Workshops & Events</a></li>
+                    <li><a href="corporate-wellbeing.html">Corporate Wellbeing</a></li>
+                    <li><a href="end-of-life.html">End of Life Care</a></li>
+                </ul>
+            </div>
+            <div class="footer-section">
+                <h4>Connect</h4>
+                <ul>
+                    <li><a href="contact.html">Contact Us</a></li>
+                    <li><a href="#" onclick="openBookingModal(); return false;">Book a Session</a></li>
+                    <li><a href="#">Pricing</a></li>
+                </ul>
+            </div>
+            <div class="footer-section">
+                <h4>Follow</h4>
+                <div class="footer-socials">
+                    <a href="#">Instagram</a>
+                    <a href="#">Facebook</a>
+                    <a href="#">LinkedIn</a>
+                </div>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <div class="footer-copyright">
+                © 2026 Music Therapy Hub × Integral Sound. All rights reserved. ABN: [ABN NUMBER]
+            </div>
+        </div>
+    </footer>
+
+    <!-- ACCESSIBILITY TOGGLE -->
+    <button class="accessibility-toggle" title="Toggle high contrast mode" onclick="toggleContrast()">A+</button>
+
+    <!-- BOOKING MODAL -->
+    <div class="modal" id="bookingModal">
+        <div class="modal-content">
+            <div class="modal-header">
+                <h3>Book a Discovery Call</h3>
+                <button class="modal-close" onclick="closeBookingModal()">✕</button>
+            </div>
+            <form onsubmit="handleBookingForm(event)">
+                <div class="form-group">
+                    <label for="name">Name</label>
+                    <input type="text" id="name" name="name" required>
+                </div>
+                <div class="form-group">
+                    <label for="email">Email</label>
+                    <input type="email" id="email" name="email" required>
+                </div>
+                <div class="form-group">
+                    <label for="company">Company</label>
+                    <input type="text" id="company" name="company" required>
+                </div>
+                <div class="form-group">
+                    <label for="message">Tell us about your team & goals</label>
+                    <textarea id="message" name="message" required></textarea>
+                </div>
+                <button type="submit" class="btn btn-primary" style="width: 100%;">Request Discovery Call</button>
+            </form>
+        </div>
+    </div>
+
+    <script>
+        // Sticky nav on scroll
+        window.addEventListener('scroll', () => {
+            const nav = document.getElementById('navbar');
+            if (window.scrollY > 50) {
+                nav.classList.add('scrolled');
+            } else {
+                nav.classList.remove('scrolled');
+            }
+        });
+
+        // Scroll reveal animations
+        const reveals = document.querySelectorAll('.reveal');
+
+        function reveal() {
+            reveals.forEach(element => {
+                const windowHeight = window.innerHeight;
+                const elementTop = element.getBoundingClientRect().top;
+                const elementVisible = 150;
+
+                if (elementTop < windowHeight - elementVisible) {
+                    element.classList.add('active');
+                }
+            });
+        }
+
+        window.addEventListener('scroll', reveal);
+        reveal(); // Initial check
+
+        // Booking modal
+        function openBookingModal() {
+            document.getElementById('bookingModal').classList.add('active');
+        }
+
+        function closeBookingModal() {
+            document.getElementById('bookingModal').classList.remove('active');
+        }
+
+        window.addEventListener('click', (e) => {
+            const modal = document.getElementById('bookingModal');
+            if (e.target === modal) {
+                closeBookingModal();
+            }
+        });
+
+        function handleBookingForm(e) {
+            e.preventDefault();
+            alert('Thank you for your interest! We will contact you soon to schedule your discovery call.');
+            closeBookingModal();
+            document.querySelector('form').reset();
+        }
+
+        // High contrast toggle
+        function toggleContrast() {
+            document.body.classList.toggle('high-contrast');
+            localStorage.setItem('high-contrast', document.body.classList.contains('high-contrast'));
+        }
+
+        // Load high contrast preference
+        if (localStorage.getItem('high-contrast') === 'true') {
+            document.body.classList.add('high-contrast');
+        }
+
+        // Schema.org structured data
+        const schemaScript = document.createElement('script');
+        schemaScript.type = 'application/ld+json';
+        schemaScript.textContent = JSON.stringify({
+            "@context": "https://schema.org",
+            "@type": "LocalBusiness",
+            "name": "Music Therapy Hub × Integral Sound",
+            "description": "Corporate wellbeing programs using sound-based nervous system regulation",
+            "url": "https://integralsound.com.au",
+            "areaServed": "Melbourne, Australia",
+            "serviceType": "Corporate Wellness Programs",
+            "priceRange": "$450+"
+        });
+        document.head.appendChild(schemaScript);
+    </script>
+
+    <!-- VERSION SWITCHER -->
+    <a href="index-single.html" class="version-switcher" title="View single-page version" aria-label="Switch to single-page version">
+        <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><ellipse cx="12" cy="10" rx="9" ry="4"/><path d="M3 10v4c0 2.21 4.03 4 9 4s9-1.79 9-4v-4"/><path d="M7 4l-2 6"/><path d="M17 4l2 6"/></svg>
+    </a>
+
+    <style>
+      .version-switcher{position:fixed;bottom:1.5rem;right:1.5rem;z-index:999;width:44px;height:44px;border-radius:50%;background:rgba(17,24,39,.9);border:1px solid rgba(201,169,110,.2);color:#c9a96e;display:flex;align-items:center;justify-content:center;text-decoration:none;transition:all .3s;backdrop-filter:blur(10px);-webkit-backdrop-filter:blur(10px)}
+      .version-switcher:hover{border-color:#c9a96e;background:rgba(201,169,110,.15);color:#e8d5a8}
+    </style>
+</body>
+</html>

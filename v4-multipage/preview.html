@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="en-AU">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Preview — Music Therapy Hub × Integral Sound | Website Options</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;0,600;1,300;1,400&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet">
+    <style>
+        *,*::before,*::after{margin:0;padding:0;box-sizing:border-box}
+        :root{
+            --midnight:#0a0e17;--deep-navy:#111827;--slate:#1e293b;
+            --warm-stone:#d4c5a9;--gold:#c9a96e;--gold-light:#e8d5a8;
+            --soft-white:#f5f0e8;--cream:#faf7f0;
+            --text-primary:#f5f0e8;--text-secondary:#a0977e;--text-body:#c4bca6;
+            --font-heading:'Cormorant Garamond',Georgia,serif;
+            --font-body:'Inter',-apple-system,sans-serif;
+        }
+        html{font-size:16px}
+        body{font-family:var(--font-body);background:var(--midnight);color:var(--text-body);line-height:1.7;font-weight:300;min-height:100vh;display:flex;flex-direction:column;align-items:center;justify-content:center;padding:2rem}
+        .container{max-width:900px;width:100%;text-align:center}
+        h1{font-family:var(--font-heading);color:var(--text-primary);font-weight:300;font-size:clamp(2rem,5vw,3.5rem);margin-bottom:.5rem;letter-spacing:-.02em}
+        h1 span{color:var(--gold)}
+        .subtitle{color:var(--text-secondary);font-size:1.05rem;margin-bottom:3rem}
+        .options{display:grid;grid-template-columns:1fr 1fr;gap:2rem;margin-bottom:3rem}
+        @media(max-width:600px){.options{grid-template-columns:1fr}}
+        .option{background:rgba(30,41,59,.5);border:1px solid rgba(201,169,110,.1);border-radius:8px;padding:2.5rem 2rem;transition:all .4s;cursor:pointer;text-decoration:none;display:block}
+        .option:hover{border-color:rgba(201,169,110,.3);transform:translateY(-6px);box-shadow:0 20px 60px rgba(0,0,0,.4),0 0 30px rgba(201,169,110,.08)}
+        .option-label{font-size:.7rem;letter-spacing:.2em;text-transform:uppercase;color:var(--gold);margin-bottom:1rem;font-weight:500}
+        .option h2{font-family:var(--font-heading);color:var(--text-primary);font-size:1.8rem;font-weight:300;margin-bottom:1rem}
+        .option p{font-size:.9rem;line-height:1.7;margin-bottom:1.5rem}
+        .option-meta{font-size:.8rem;color:var(--text-secondary)}
+        .option-meta strong{color:var(--gold)}
+        .btn{display:inline-block;margin-top:1rem;padding:.75rem 2rem;font-family:var(--font-body);font-size:.8rem;letter-spacing:.12em;text-transform:uppercase;font-weight:500;border-radius:2px;transition:all .3s}
+        .btn-primary{background:var(--gold);color:var(--midnight)}
+        .btn-primary:hover{background:var(--gold-light)}
+        .btn-outline{background:transparent;border:1px solid var(--warm-stone);color:var(--warm-stone)}
+        .btn-outline:hover{border-color:var(--gold);color:var(--gold)}
+        .pages-list{text-align:left;background:rgba(30,41,59,.3);border:1px solid rgba(201,169,110,.08);border-radius:8px;padding:2rem;margin-bottom:2rem}
+        .pages-list h3{font-family:var(--font-heading);color:var(--gold);font-size:1.2rem;margin-bottom:1rem;font-weight:400}
+        .pages-list ul{list-style:none;display:grid;grid-template-columns:1fr 1fr;gap:.5rem}
+        @media(max-width:600px){.pages-list ul{grid-template-columns:1fr}}
+        .pages-list a{color:var(--text-body);font-size:.9rem;transition:color .3s;display:flex;align-items:center;gap:.5rem}
+        .pages-list a:hover{color:var(--gold)}
+        .pages-list a::before{content:'→';color:var(--gold);font-size:.75rem}
+        .footer-note{font-size:.8rem;color:var(--text-secondary);margin-top:2rem}
+        .footer-note a{color:var(--gold)}
+        .badge{display:inline-block;padding:.3rem .75rem;border:1px solid rgba(201,169,110,.2);border-radius:2px;font-size:.7rem;letter-spacing:.1em;text-transform:uppercase;color:var(--gold);margin-top:.5rem}
+    </style>
+</head>
+<body>
+    <div class="container">
+        <p style="font-size:.75rem;letter-spacing:.2em;text-transform:uppercase;color:var(--gold);margin-bottom:1rem">Client Preview</p>
+        <h1>Music Therapy Hub × Integral <span>Sound</span></h1>
+        <p class="subtitle">Two website options for your review — click either to explore.</p>
+
+        <div class="options">
+            <a href="index.html" class="option">
+                <div class="option-label">Option A</div>
+                <h2>Multi-Page Website</h2>
+                <p>Full 8-page site with dedicated pages for each service area. Music Therapy, Integral Sound, Workshops, Corporate, End of Life, Contact, and Pricing — each with its own in-depth content.</p>
+                <div class="option-meta"><strong>8 pages</strong> · Best for SEO · Detailed content per service</div>
+                <div class="btn btn-primary">View Multi-Page Site →</div>
+            </a>
+            <a href="index-single.html" class="option">
+                <div class="option-label">Option B</div>
+                <h2>Single-Page Website</h2>
+                <p>Everything on one elegant scrolling page. All services, testimonials, FAQ, and contact in a single flow. Clean, concise, and easy to navigate on any device.</p>
+                <div class="option-meta"><strong>1 page</strong> · Concise overview · Smooth scroll experience</div>
+                <div class="btn btn-outline">View Single-Page Site →</div>
+            </a>
+        </div>
+
+        <div class="pages-list">
+            <h3>Multi-Page Site Map</h3>
+            <ul>
+                <li><a href="index.html">Home</a></li>
+                <li><a href="music-therapy.html">Music Therapy (Clinical)</a></li>
+                <li><a href="integral-sound.html">Integral Sound Journeys</a></li>
+                <li><a href="workshops-events.html">Workshops & Events</a></li>
+                <li><a href="corporate-wellbeing.html">Corporate Wellbeing</a></li>
+                <li><a href="end-of-life.html">End of Life Support</a></li>
+                <li><a href="contact.html">Contact</a></li>
+                <li><a href="pricing.html">Pricing</a></li>
+            </ul>
+        </div>
+
+        <div class="badge">v4.0.0 — Draft for Review</div>
+        <p class="footer-note">Built by <a href="https://cre8m8.io" target="_blank">Cre8m8</a> · All content is draft and subject to client approval</p>
+    </div>
+</body>
+</html>

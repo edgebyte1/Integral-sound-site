@@ -1,0 +1,1843 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Music Therapy Hub × Integral Sound. Regulate. Reset. Reconnect. Evidence-based music therapy and sound-based support for emotional wellbeing and nervous system regulation in Melbourne.">
+    <meta name="keywords" content="music therapy, sound healing, nervous system regulation, NDIS, Melbourne">
+    <meta name="author" content="Rodney Pollak - Music Therapy Hub">
+
+    <!-- OG Tags -->
+    <meta property="og:title" content="Music Therapy Hub × Integral Sound">
+    <meta property="og:description" content="Regulate. Reset. Reconnect. Music therapy and sound-based support for emotional wellbeing.">
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="https://integralsound.com.au">
+
+    <!-- Schema Markup -->
+    <script type="application/ld+json">
+    {
+        "@context": "https://schema.org",
+        "@type": "HealthBusiness",
+        "name": "Music Therapy Hub × Integral Sound",
+        "description": "Evidence-based music therapy and sound-based support",
+        "address": {
+            "@type": "PostalAddress",
+            "streetAddress": "St Kilda East",
+            "addressLocality": "Melbourne",
+            "addressRegion": "VIC",
+            "postalCode": "3183",
+            "addressCountry": "AU"
+        },
+        "contactPoint": {
+            "@type": "ContactPoint",
+            "contactType": "Customer Service",
+            "telephone": "+61-3-XXXX-XXXX"
+        },
+        "areaServed": "Melbourne, Victoria, Australia",
+        "priceRange": "$$"
+    }
+    </script>
+    <script type="application/ld+json">
+    {
+        "@context": "https://schema.org",
+        "@type": "FAQPage",
+        "mainEntity": [
+            {
+                "@type": "Question",
+                "name": "What is music therapy?",
+                "acceptedAnswer": {
+                    "@type": "Answer",
+                    "text": "Music therapy is a clinical, evidence-based practice that uses music to support emotional wellbeing, nervous system regulation, and mental health."
+                }
+            },
+            {
+                "@type": "Question",
+                "name": "Is music therapy covered by NDIS?",
+                "acceptedAnswer": {
+                    "@type": "Answer",
+                    "text": "Yes, music therapy can be claimed under NDIS if it's part of your support plan. We are NDIS registered providers."
+                }
+            }
+        ]
+    }
+    </script>
+
+    <title>Music Therapy Hub × Integral Sound | Melbourne</title>
+
+    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@300;400;500;600&family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        :root {
+            --midnight: #0a0e17;
+            --deep-navy: #111827;
+            --slate: #1e293b;
+            --warm-stone: #d4c5a9;
+            --gold: #c9a96e;
+            --gold-light: #e8d5a8;
+            --soft-white: #f5f0e8;
+            --cream: #faf7f0;
+            --text-primary: #f5f0e8;
+            --text-secondary: #a0977e;
+            --text-body: #c4bca6;
+            --container-width: 1200px;
+        }
+
+        body {
+            font-family: 'Inter', sans-serif;
+            background-color: var(--midnight);
+            color: var(--text-primary);
+            line-height: 1.6;
+            overflow-x: hidden;
+        }
+
+        html {
+            scroll-behavior: smooth;
+        }
+
+        /* Typography */
+        h1, h2, h3, h4, h5, h6 {
+            font-family: 'Cormorant Garamond', serif;
+            font-weight: 500;
+            line-height: 1.3;
+        }
+
+        h1 {
+            font-size: clamp(2.5rem, 6vw, 4rem);
+            letter-spacing: -1px;
+        }
+
+        h2 {
+            font-size: clamp(1.8rem, 4vw, 2.8rem);
+            margin-bottom: 1.5rem;
+        }
+
+        h3 {
+            font-size: 1.5rem;
+            margin-bottom: 1rem;
+        }
+
+        p {
+            color: var(--text-body);
+            margin-bottom: 1rem;
+        }
+
+        .container {
+            max-width: var(--container-width);
+            margin: 0 auto;
+            padding: 0 2rem;
+        }
+
+        /* Navigation */
+        nav {
+            position: sticky;
+            top: 0;
+            z-index: 100;
+            background: rgba(10, 14, 23, 0.85);
+            backdrop-filter: blur(10px);
+            border-bottom: 1px solid rgba(201, 169, 110, 0.1);
+        }
+
+        .nav-content {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            max-width: var(--container-width);
+            margin: 0 auto;
+            padding: 1rem 2rem;
+        }
+
+        .nav-brand {
+            font-size: 1.2rem;
+            font-weight: 600;
+            color: var(--gold);
+            font-family: 'Cormorant Garamond', serif;
+        }
+
+        .nav-links {
+            display: flex;
+            gap: 2rem;
+            list-style: none;
+            align-items: center;
+        }
+
+        .nav-links a {
+            color: var(--text-secondary);
+            text-decoration: none;
+            font-size: 0.95rem;
+            transition: color 0.3s ease;
+        }
+
+        .nav-links a:hover {
+            color: var(--gold);
+        }
+
+        .btn-primary {
+            background: var(--gold);
+            color: var(--midnight);
+            padding: 0.75rem 1.5rem;
+            border-radius: 4px;
+            text-decoration: none;
+            font-weight: 600;
+            cursor: pointer;
+            border: none;
+            transition: all 0.3s ease;
+            font-size: 0.95rem;
+        }
+
+        .btn-primary:hover {
+            background: var(--gold-light);
+            transform: translateY(-2px);
+            box-shadow: 0 8px 20px rgba(201, 169, 110, 0.3);
+        }
+
+        .btn-secondary {
+            background: transparent;
+            color: var(--gold);
+            padding: 0.75rem 1.5rem;
+            border: 1px solid var(--gold);
+            border-radius: 4px;
+            text-decoration: none;
+            font-weight: 600;
+            cursor: pointer;
+            transition: all 0.3s ease;
+            font-size: 0.95rem;
+        }
+
+        .btn-secondary:hover {
+            background: var(--gold);
+            color: var(--midnight);
+        }
+
+        /* Hero Section */
+        .hero {
+            min-height: 100vh;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            padding: 4rem 2rem;
+            background: linear-gradient(135deg, var(--midnight) 0%, var(--deep-navy) 100%);
+            position: relative;
+            overflow: hidden;
+        }
+
+        .hero-waves {
+            position: absolute;
+            top: 50%;
+            left: 50%;
+            transform: translate(-50%, -50%);
+            width: 600px;
+            height: 600px;
+            pointer-events: none;
+            z-index: 1;
+        }
+
+        .wave {
+            position: absolute;
+            top: 50%;
+            left: 50%;
+            width: 100%;
+            height: 100%;
+            border: 2px solid;
+            border-radius: 50%;
+            transform: translate(-50%, -50%);
+            animation: pulse 4s ease-out infinite;
+        }
+
+        .wave:nth-child(1) {
+            border-color: rgba(201, 169, 110, 0.3);
+            animation-delay: 0s;
+        }
+
+        .wave:nth-child(2) {
+            border-color: rgba(201, 169, 110, 0.2);
+            width: 80%;
+            height: 80%;
+            animation-delay: 0.3s;
+        }
+
+        .wave:nth-child(3) {
+            border-color: rgba(201, 169, 110, 0.1);
+            width: 60%;
+            height: 60%;
+            animation-delay: 0.6s;
+        }
+
+        @keyframes pulse {
+            0% {
+                transform: translate(-50%, -50%) scale(0.8);
+                opacity: 1;
+            }
+            100% {
+                transform: translate(-50%, -50%) scale(1.4);
+                opacity: 0;
+            }
+        }
+
+        .hero-content {
+            text-align: center;
+            position: relative;
+            z-index: 2;
+            max-width: 800px;
+        }
+
+        .hero-label {
+            font-size: 0.85rem;
+            color: var(--gold);
+            letter-spacing: 2px;
+            text-transform: uppercase;
+            margin-bottom: 2rem;
+            font-weight: 600;
+        }
+
+        .hero h1 {
+            color: var(--soft-white);
+            margin-bottom: 1.5rem;
+            font-weight: 500;
+        }
+
+        .hero-tagline {
+            font-size: 1.5rem;
+            color: var(--gold);
+            margin-bottom: 1.5rem;
+            font-family: 'Cormorant Garamond', serif;
+        }
+
+        .hero-description {
+            font-size: 1.1rem;
+            color: var(--text-body);
+            margin-bottom: 2.5rem;
+            line-height: 1.8;
+        }
+
+        .hero-ctas {
+            display: flex;
+            gap: 1.5rem;
+            justify-content: center;
+            flex-wrap: wrap;
+        }
+
+        /* Trust Bar */
+        .trust-bar {
+            background: var(--deep-navy);
+            padding: 2rem;
+            border-top: 1px solid rgba(201, 169, 110, 0.1);
+            border-bottom: 1px solid rgba(201, 169, 110, 0.1);
+        }
+
+        .trust-content {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+            gap: 2rem;
+            max-width: var(--container-width);
+            margin: 0 auto;
+            padding: 0 2rem;
+        }
+
+        .trust-item {
+            text-align: center;
+        }
+
+        .trust-number {
+            font-size: 2rem;
+            color: var(--gold);
+            font-weight: 600;
+            margin-bottom: 0.5rem;
+        }
+
+        .trust-label {
+            color: var(--text-secondary);
+            font-size: 0.9rem;
+        }
+
+        /* Practising At */
+        .practising {
+            padding: 4rem 2rem;
+            background: var(--midnight);
+        }
+
+        .practising h2 {
+            text-align: center;
+            margin-bottom: 2.5rem;
+        }
+
+        .practising-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 2rem;
+            max-width: var(--container-width);
+            margin: 0 auto;
+        }
+
+        .clinic-card {
+            padding: 2rem;
+            background: rgba(201, 169, 110, 0.05);
+            border: 1px solid rgba(201, 169, 110, 0.1);
+            border-radius: 8px;
+            text-align: center;
+            transition: all 0.3s ease;
+        }
+
+        .clinic-card:hover {
+            border-color: var(--gold);
+            background: rgba(201, 169, 110, 0.1);
+            transform: translateY(-4px);
+        }
+
+        .clinic-name {
+            color: var(--gold);
+            font-size: 1.1rem;
+            font-weight: 600;
+        }
+
+        /* About Section */
+        .about {
+            padding: 5rem 2rem;
+            background: var(--deep-navy);
+        }
+
+        .about-container {
+            max-width: var(--container-width);
+            margin: 0 auto;
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 4rem;
+            align-items: center;
+        }
+
+        .about-image {
+            background: linear-gradient(135deg, rgba(201, 169, 110, 0.1) 0%, rgba(201, 169, 110, 0.05) 100%);
+            border: 1px solid rgba(201, 169, 110, 0.2);
+            border-radius: 12px;
+            aspect-ratio: 1;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: var(--text-secondary);
+            font-size: 1rem;
+            min-height: 400px;
+        }
+
+        .about-text h2 {
+            color: var(--soft-white);
+        }
+
+        .about-text p {
+            margin-bottom: 1.5rem;
+            line-height: 1.8;
+        }
+
+        .credentials {
+            margin-top: 2rem;
+            padding: 2rem;
+            background: rgba(201, 169, 110, 0.05);
+            border-left: 3px solid var(--gold);
+            border-radius: 4px;
+        }
+
+        .credentials h4 {
+            color: var(--gold);
+            margin-bottom: 1rem;
+        }
+
+        .credentials ul {
+            list-style: none;
+            color: var(--text-body);
+        }
+
+        .credentials li {
+            padding: 0.5rem 0;
+            padding-left: 1.5rem;
+            position: relative;
+        }
+
+        .credentials li:before {
+            content: "→";
+            position: absolute;
+            left: 0;
+            color: var(--gold);
+        }
+
+        /* Signature Statement */
+        .signature {
+            padding: 4rem 2rem;
+            background: var(--midnight);
+            text-align: center;
+        }
+
+        .signature-text {
+            max-width: 700px;
+            margin: 0 auto;
+            font-size: 1.4rem;
+            font-family: 'Cormorant Garamond', serif;
+            color: var(--soft-white);
+            line-height: 1.8;
+            font-style: italic;
+        }
+
+        /* Services Section */
+        .services {
+            padding: 5rem 2rem;
+            background: var(--deep-navy);
+        }
+
+        .services h2 {
+            text-align: center;
+            margin-bottom: 3rem;
+        }
+
+        .services-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+            gap: 2rem;
+            max-width: var(--container-width);
+            margin: 0 auto;
+        }
+
+        .service-card {
+            padding: 2.5rem;
+            background: linear-gradient(135deg, rgba(201, 169, 110, 0.08) 0%, rgba(201, 169, 110, 0.02) 100%);
+            border: 1px solid rgba(201, 169, 110, 0.15);
+            border-radius: 8px;
+            transition: all 0.3s ease;
+            position: relative;
+            overflow: hidden;
+        }
+
+        .service-card::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            right: 0;
+            height: 3px;
+            background: var(--gold);
+            transform: scaleX(0);
+            transform-origin: left;
+            transition: transform 0.4s ease;
+        }
+
+        .service-card:hover {
+            background: linear-gradient(135deg, rgba(201, 169, 110, 0.15) 0%, rgba(201, 169, 110, 0.08) 100%);
+            border-color: var(--gold);
+            transform: translateY(-8px);
+        }
+
+        .service-card:hover::before {
+            transform: scaleX(1);
+        }
+
+        .service-icon {
+            font-size: 3rem;
+            margin-bottom: 1rem;
+            display: block;
+        }
+
+        .service-card h3 {
+            color: var(--gold);
+            margin-bottom: 1rem;
+        }
+
+        .service-card p {
+            color: var(--text-body);
+            font-size: 0.95rem;
+        }
+
+        /* Sound Journey Feature */
+        .sound-journey {
+            padding: 5rem 2rem;
+            background: var(--midnight);
+        }
+
+        .sound-journey-container {
+            max-width: var(--container-width);
+            margin: 0 auto;
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 4rem;
+            align-items: center;
+        }
+
+        .sound-journey h2 {
+            color: var(--soft-white);
+        }
+
+        .sound-journey p {
+            margin-bottom: 1.5rem;
+            line-height: 1.8;
+        }
+
+        .sound-journey-quote {
+            font-style: italic;
+            color: var(--gold);
+            padding: 1.5rem;
+            border-left: 3px solid var(--gold);
+            margin: 2rem 0;
+            font-family: 'Cormorant Garamond', serif;
+            font-size: 1.1rem;
+        }
+
+        .sound-journey-details {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 1.5rem;
+            margin-top: 2rem;
+        }
+
+        .detail-item {
+            padding: 1.5rem;
+            background: rgba(201, 169, 110, 0.05);
+            border-radius: 8px;
+            text-align: center;
+        }
+
+        .detail-value {
+            font-size: 1.3rem;
+            color: var(--gold);
+            font-weight: 600;
+            margin-bottom: 0.5rem;
+        }
+
+        .detail-label {
+            color: var(--text-secondary);
+            font-size: 0.85rem;
+        }
+
+        .sound-journey-image {
+            background: linear-gradient(135deg, rgba(201, 169, 110, 0.1) 0%, rgba(201, 169, 110, 0.05) 100%);
+            border: 1px solid rgba(201, 169, 110, 0.2);
+            border-radius: 12px;
+            aspect-ratio: 1;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: var(--text-secondary);
+            min-height: 400px;
+        }
+
+        /* Audiences Section */
+        .audiences {
+            padding: 5rem 2rem;
+            background: var(--deep-navy);
+        }
+
+        .audiences h2 {
+            text-align: center;
+            margin-bottom: 3rem;
+        }
+
+        .audiences-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+            gap: 1.5rem;
+            max-width: var(--container-width);
+            margin: 0 auto;
+        }
+
+        .audience-card {
+            padding: 2rem;
+            background: rgba(201, 169, 110, 0.05);
+            border: 1px solid rgba(201, 169, 110, 0.1);
+            border-radius: 8px;
+            text-align: center;
+            transition: all 0.3s ease;
+            cursor: pointer;
+        }
+
+        .audience-card:hover {
+            background: rgba(201, 169, 110, 0.12);
+            border-color: var(--gold);
+            transform: translateY(-4px);
+        }
+
+        .audience-card p {
+            color: var(--text-body);
+            font-weight: 500;
+        }
+
+        /* Corporate Section */
+        .corporate {
+            padding: 5rem 2rem;
+            background: var(--midnight);
+        }
+
+        .corporate-container {
+            max-width: var(--container-width);
+            margin: 0 auto;
+        }
+
+        .corporate h2 {
+            color: var(--soft-white);
+            margin-bottom: 2rem;
+        }
+
+        .corporate p {
+            margin-bottom: 1.5rem;
+            line-height: 1.8;
+        }
+
+        .corporate-benefits {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+            gap: 2rem;
+            margin: 2rem 0;
+            padding: 2rem;
+            background: rgba(201, 169, 110, 0.05);
+            border-radius: 8px;
+        }
+
+        .benefit-item h4 {
+            color: var(--gold);
+            margin-bottom: 0.5rem;
+        }
+
+        .corporate-pricing {
+            font-size: 1.2rem;
+            color: var(--gold);
+            font-weight: 600;
+            margin: 2rem 0;
+        }
+
+        .corporate-cta {
+            display: inline-block;
+        }
+
+        /* End of Life Section */
+        .end-of-life {
+            padding: 5rem 2rem;
+            background: var(--deep-navy);
+        }
+
+        .end-of-life-container {
+            max-width: 800px;
+            margin: 0 auto;
+        }
+
+        .end-of-life h2 {
+            text-align: center;
+            margin-bottom: 2rem;
+        }
+
+        .end-of-life p {
+            text-align: center;
+            margin-bottom: 2rem;
+            line-height: 1.8;
+        }
+
+        .eol-supports {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(150px, 1fr));
+            gap: 1.5rem;
+            margin: 2rem 0;
+            text-align: center;
+        }
+
+        .eol-support h4 {
+            color: var(--gold);
+            margin-bottom: 0.5rem;
+        }
+
+        .eol-cta {
+            text-align: center;
+            margin-top: 2rem;
+        }
+
+        /* Testimonials Section */
+        .testimonials {
+            padding: 5rem 2rem;
+            background: var(--midnight);
+        }
+
+        .testimonials h2 {
+            text-align: center;
+            margin-bottom: 3rem;
+        }
+
+        .testimonials-container {
+            max-width: var(--container-width);
+            margin: 0 auto;
+        }
+
+        .testimonials-scroll {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 2rem;
+        }
+
+        .testimonial-card {
+            padding: 2rem;
+            background: linear-gradient(135deg, rgba(201, 169, 110, 0.08) 0%, rgba(201, 169, 110, 0.02) 100%);
+            border: 1px solid rgba(201, 169, 110, 0.15);
+            border-radius: 8px;
+            transition: all 0.3s ease;
+        }
+
+        .testimonial-card:hover {
+            border-color: var(--gold);
+            background: linear-gradient(135deg, rgba(201, 169, 110, 0.15) 0%, rgba(201, 169, 110, 0.08) 100%);
+        }
+
+        .testimonial-quote {
+            color: var(--soft-white);
+            font-style: italic;
+            margin-bottom: 1rem;
+            line-height: 1.8;
+        }
+
+        .testimonial-author {
+            color: var(--gold);
+            font-weight: 600;
+        }
+
+        .testimonial-role {
+            color: var(--text-secondary);
+            font-size: 0.85rem;
+        }
+
+        .testimonial-stars {
+            margin-bottom: 1rem;
+            color: var(--gold);
+        }
+
+        /* FAQ Section */
+        .faq {
+            padding: 5rem 2rem;
+            background: var(--deep-navy);
+        }
+
+        .faq h2 {
+            text-align: center;
+            margin-bottom: 3rem;
+        }
+
+        .faq-container {
+            max-width: 800px;
+            margin: 0 auto;
+        }
+
+        .faq-item {
+            margin-bottom: 1rem;
+            border: 1px solid rgba(201, 169, 110, 0.1);
+            border-radius: 8px;
+            overflow: hidden;
+        }
+
+        .faq-question {
+            padding: 1.5rem;
+            background: rgba(201, 169, 110, 0.05);
+            cursor: pointer;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            font-weight: 500;
+            color: var(--soft-white);
+            transition: all 0.3s ease;
+            user-select: none;
+        }
+
+        .faq-question:hover {
+            background: rgba(201, 169, 110, 0.1);
+        }
+
+        .faq-toggle {
+            color: var(--gold);
+            font-size: 1.2rem;
+            transition: transform 0.3s ease;
+        }
+
+        .faq-item.active .faq-toggle {
+            transform: rotate(45deg);
+        }
+
+        .faq-answer {
+            padding: 0;
+            max-height: 0;
+            overflow: hidden;
+            transition: all 0.3s ease;
+            background: var(--midnight);
+        }
+
+        .faq-item.active .faq-answer {
+            padding: 1.5rem;
+            max-height: 500px;
+        }
+
+        .faq-answer p {
+            color: var(--text-body);
+        }
+
+        /* CTA Banner */
+        .cta-banner {
+            padding: 4rem 2rem;
+            background: linear-gradient(135deg, rgba(201, 169, 110, 0.1) 0%, rgba(201, 169, 110, 0.05) 100%);
+            border-top: 1px solid rgba(201, 169, 110, 0.2);
+            border-bottom: 1px solid rgba(201, 169, 110, 0.2);
+            text-align: center;
+        }
+
+        .cta-banner h2 {
+            color: var(--soft-white);
+            margin-bottom: 2rem;
+        }
+
+        .cta-buttons {
+            display: flex;
+            gap: 1.5rem;
+            justify-content: center;
+            flex-wrap: wrap;
+        }
+
+        /* Contact Section */
+        .contact {
+            padding: 5rem 2rem;
+            background: var(--midnight);
+        }
+
+        .contact h2 {
+            text-align: center;
+            margin-bottom: 3rem;
+        }
+
+        .contact-container {
+            max-width: var(--container-width);
+            margin: 0 auto;
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 4rem;
+        }
+
+        .contact-form {
+            display: flex;
+            flex-direction: column;
+            gap: 1.5rem;
+        }
+
+        .form-group {
+            display: flex;
+            flex-direction: column;
+        }
+
+        .form-group label {
+            color: var(--gold);
+            font-weight: 500;
+            margin-bottom: 0.5rem;
+            font-size: 0.95rem;
+        }
+
+        .form-group input,
+        .form-group select,
+        .form-group textarea {
+            padding: 0.75rem;
+            background: rgba(201, 169, 110, 0.05);
+            border: 1px solid rgba(201, 169, 110, 0.2);
+            color: var(--text-primary);
+            border-radius: 4px;
+            font-family: 'Inter', sans-serif;
+            transition: all 0.3s ease;
+        }
+
+        .form-group input:focus,
+        .form-group select:focus,
+        .form-group textarea:focus {
+            outline: none;
+            border-color: var(--gold);
+            background: rgba(201, 169, 110, 0.1);
+        }
+
+        .form-group textarea {
+            resize: vertical;
+            min-height: 120px;
+        }
+
+        .form-group select {
+            cursor: pointer;
+        }
+
+        .contact-details {
+            display: flex;
+            flex-direction: column;
+            gap: 2rem;
+        }
+
+        .detail-block h3 {
+            color: var(--gold);
+            margin-bottom: 0.5rem;
+        }
+
+        .detail-block p {
+            color: var(--text-body);
+        }
+
+        .contact-socials {
+            margin-top: 2rem;
+            padding-top: 2rem;
+            border-top: 1px solid rgba(201, 169, 110, 0.1);
+            display: flex;
+            gap: 1rem;
+        }
+
+        .social-link {
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+            width: 40px;
+            height: 40px;
+            background: rgba(201, 169, 110, 0.1);
+            border-radius: 50%;
+            color: var(--gold);
+            text-decoration: none;
+            transition: all 0.3s ease;
+        }
+
+        .social-link:hover {
+            background: var(--gold);
+            color: var(--midnight);
+        }
+
+        /* Footer */
+        footer {
+            background: var(--deep-navy);
+            border-top: 1px solid rgba(201, 169, 110, 0.1);
+            padding: 2rem;
+            text-align: center;
+            color: var(--text-secondary);
+            font-size: 0.9rem;
+        }
+
+        .footer-content {
+            max-width: var(--container-width);
+            margin: 0 auto;
+        }
+
+        .footer-abn {
+            margin-top: 1rem;
+            font-size: 0.85rem;
+        }
+
+        /* Accessibility Toggle */
+        .accessibility-toggle {
+            position: fixed;
+            bottom: 2rem;
+            right: 2rem;
+            width: 50px;
+            height: 50px;
+            background: var(--gold);
+            border: none;
+            border-radius: 50%;
+            cursor: pointer;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 1.3rem;
+            z-index: 99;
+            transition: all 0.3s ease;
+            box-shadow: 0 4px 12px rgba(201, 169, 110, 0.3);
+        }
+
+        .accessibility-toggle:hover {
+            transform: scale(1.1);
+        }
+
+        /* Modal */
+        .modal {
+            display: none;
+            position: fixed;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            background: rgba(0, 0, 0, 0.7);
+            z-index: 200;
+            align-items: center;
+            justify-content: center;
+            padding: 2rem;
+        }
+
+        .modal.active {
+            display: flex;
+        }
+
+        .modal-content {
+            background: var(--deep-navy);
+            border-radius: 12px;
+            padding: 2.5rem;
+            max-width: 500px;
+            width: 100%;
+            border: 1px solid rgba(201, 169, 110, 0.2);
+            max-height: 90vh;
+            overflow-y: auto;
+        }
+
+        .modal-header {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            margin-bottom: 1.5rem;
+        }
+
+        .modal-header h2 {
+            margin: 0;
+            color: var(--soft-white);
+        }
+
+        .modal-close {
+            background: none;
+            border: none;
+            color: var(--gold);
+            font-size: 1.5rem;
+            cursor: pointer;
+            transition: color 0.3s ease;
+        }
+
+        .modal-close:hover {
+            color: var(--gold-light);
+        }
+
+        /* Scroll Reveal */
+        .reveal {
+            opacity: 0;
+            transform: translateY(30px);
+            transition: all 0.8s ease;
+        }
+
+        .reveal.active {
+            opacity: 1;
+            transform: translateY(0);
+        }
+
+        /* Responsive */
+        @media (max-width: 900px) {
+            .nav-links {
+                gap: 1rem;
+                font-size: 0.85rem;
+            }
+
+            .about-container,
+            .sound-journey-container,
+            .contact-container {
+                grid-template-columns: 1fr;
+                gap: 2rem;
+            }
+
+            .about-image,
+            .sound-journey-image {
+                min-height: 300px;
+            }
+
+            .sound-journey-details {
+                grid-template-columns: 1fr;
+            }
+        }
+
+        @media (max-width: 768px) {
+            :root {
+                --container-width: 100%;
+            }
+
+            .nav-links {
+                gap: 0.5rem;
+            }
+
+            .nav-links a {
+                font-size: 0.8rem;
+            }
+
+            .btn-primary,
+            .btn-secondary {
+                font-size: 0.85rem;
+                padding: 0.6rem 1.2rem;
+            }
+
+            .hero-ctas {
+                gap: 1rem;
+            }
+
+            .cta-buttons {
+                flex-direction: column;
+            }
+
+            .trust-content {
+                grid-template-columns: repeat(2, 1fr);
+                gap: 1rem;
+                padding: 0 1rem;
+            }
+
+            .services-grid,
+            .audiences-grid {
+                grid-template-columns: 1fr;
+            }
+
+            .testimonials-scroll {
+                grid-template-columns: 1fr;
+            }
+
+            .accessibility-toggle {
+                bottom: 1rem;
+                right: 1rem;
+                width: 45px;
+                height: 45px;
+                font-size: 1.1rem;
+            }
+        }
+
+        @media (max-width: 560px) {
+            h1 {
+                font-size: 1.8rem;
+            }
+
+            h2 {
+                font-size: 1.4rem;
+            }
+
+            .hero {
+                padding: 2rem 1rem;
+                min-height: auto;
+            }
+
+            .hero-waves {
+                width: 300px;
+                height: 300px;
+            }
+
+            .hero-tagline {
+                font-size: 1.1rem;
+            }
+
+            .hero-description {
+                font-size: 0.95rem;
+            }
+
+            .container {
+                padding: 0 1rem;
+            }
+
+            .about,
+            .services,
+            .sound-journey,
+            .audiences,
+            .corporate,
+            .end-of-life,
+            .testimonials,
+            .faq,
+            .contact {
+                padding: 3rem 1rem;
+            }
+
+            .nav-content {
+                padding: 0.75rem 1rem;
+            }
+
+            .nav-brand {
+                font-size: 1rem;
+            }
+
+            .nav-links {
+                display: none;
+            }
+
+            .modal-content {
+                padding: 1.5rem;
+            }
+        }
+    </style>
+</head>
+<body>
+    <!-- Navigation -->
+    <nav>
+        <div class="nav-content">
+            <div class="nav-brand">Integral Sound</div>
+            <ul class="nav-links">
+                <li><a href="#about">About</a></li>
+                <li><a href="#services">Services</a></li>
+                <li><a href="#sound-journey">Sound Journeys</a></li>
+                <li><a href="#corporate">Corporate</a></li>
+                <li><a href="#testimonials">Testimonials</a></li>
+                <li><a href="#faq">FAQ</a></li>
+                <li><a href="#contact">Contact</a></li>
+                <li><button class="btn-primary" onclick="openBookingModal()">Book Now</button></li>
+            </ul>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="hero" id="hero">
+        <div class="hero-waves">
+            <div class="wave"></div>
+            <div class="wave"></div>
+            <div class="wave"></div>
+        </div>
+        <div class="hero-content">
+            <div class="hero-label">Music Therapy · Sound Healing · Melbourne</div>
+            <h1>Music Therapy Hub × Integral Sound</h1>
+            <div class="hero-tagline">Regulate. Reset. Reconnect.</div>
+            <p class="hero-description">Music therapy and sound-based support for emotional wellbeing and nervous system regulation.</p>
+            <div class="hero-ctas">
+                <button class="btn-primary" onclick="openBookingModal()">Book a Session</button>
+                <a href="#about" class="btn-secondary">Explore Services ↓</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Trust Bar -->
+    <div class="trust-bar">
+        <div class="trust-content">
+            <div class="trust-item">
+                <div class="trust-number">8+</div>
+                <div class="trust-label">Years Experience</div>
+            </div>
+            <div class="trust-item">
+                <div class="trust-number">NDIS</div>
+                <div class="trust-label">Registered</div>
+            </div>
+            <div class="trust-item">
+                <div class="trust-number">RMT</div>
+                <div class="trust-label">Registered Music Therapist</div>
+            </div>
+            <div class="trust-item">
+                <div class="trust-number">4</div>
+                <div class="trust-label">Healthcare Settings</div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Practising At -->
+    <section class="practising reveal">
+        <div class="container">
+            <h2>Practising At</h2>
+            <div class="practising-grid">
+                <div class="clinic-card">
+                    <div class="clinic-name">Calvary Health Care</div>
+                </div>
+                <div class="clinic-card">
+                    <div class="clinic-name">Monash Health</div>
+                </div>
+                <div class="clinic-card">
+                    <div class="clinic-name">Humans Being Counselling</div>
+                </div>
+                <div class="clinic-card">
+                    <div class="clinic-name">Caring For Kids Clinic</div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section class="about reveal" id="about">
+        <div class="about-container">
+            <div class="about-image">
+                <span>Rodney Pollak (Poj)<br>St Kilda East, Melbourne</span>
+            </div>
+            <div class="about-text">
+                <h2>About Rodney</h2>
+                <p>Rodney Pollak (Poj) is a Registered Music Therapist and sound journey facilitator with a deep commitment to supporting emotional wellbeing and nervous system regulation. As a classically trained musician and clinical practitioner, he founded Music Therapy Hub in 2021 to bridge evidence-based music therapy with the transformative power of sound healing.</p>
+                <p>Working across hospitals, community settings, aged care facilities, paediatric clinics, and private practice, Rodney brings a human-centred, compassionate approach to every session.</p>
+                <div class="credentials">
+                    <h4>Credentials</h4>
+                    <ul>
+                        <li>Master of Music Therapy</li>
+                        <li>Bachelor of Psychology & Management</li>
+                        <li>Certificate in Integral Sound Healing</li>
+                        <li>Registered Music Therapist (RMT) since 2017</li>
+                        <li>NDIS Registered Provider</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Signature Statement -->
+    <section class="signature reveal">
+        <div class="signature-text">
+            Supporting people through transitions — from stress to regulation, from activity to rest, and from overwhelm into clarity.
+        </div>
+    </section>
+
+    <!-- Services Section -->
+    <section class="services reveal" id="services">
+        <div class="container">
+            <h2>Services</h2>
+            <div class="services-grid">
+                <div class="service-card">
+                    <span class="service-icon">🎵</span>
+                    <h3>Music Therapy</h3>
+                    <p>Clinical, evidence-based support for mental health, neurodiversity and emotional regulation. Tailored to your unique needs.</p>
+                </div>
+                <div class="service-card">
+                    <span class="service-icon">🌙</span>
+                    <h3>Integral Sound</h3>
+                    <p>Sound-based sessions for deep rest, grounding and embodied awareness. Experience the transformative power of therapeutic sound.</p>
+                </div>
+                <div class="service-card">
+                    <span class="service-icon">✨</span>
+                    <h3>Workshops & Events</h3>
+                    <p>Retreats, collaborations and group experiences designed to deepen connection and support collective wellbeing.</p>
+                </div>
+                <div class="service-card">
+                    <span class="service-icon">💼</span>
+                    <h3>Corporate Wellbeing</h3>
+                    <p>Nervous system regulation programs to improve focus, reduce stress, and support team performance and resilience.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Sound Journey Feature -->
+    <section class="sound-journey reveal" id="sound-journey">
+        <div class="sound-journey-container">
+            <div>
+                <h2>What is a Sound Journey?</h2>
+                <p>A Sound Journey is an immersive, multi-sensory experience designed to guide you into deep relaxation and nervous system regulation. Using a carefully curated selection of instruments including singing bowls, gongs, chimes, and other therapeutic tools, each journey is crafted to support your unique state of being.</p>
+                <div class="sound-journey-quote">
+                    "Music speaks to the soul in a way words cannot. It's a thread that weaves through the fabric of humanity, connecting us all."
+                </div>
+                <p>Whether you're seeking to rest, reset, or reconnect with yourself, Sound Journeys offer a sanctuary from the noise of modern life.</p>
+                <div class="sound-journey-details">
+                    <div class="detail-item">
+                        <div class="detail-value">60–75 min</div>
+                        <div class="detail-label">Duration</div>
+                    </div>
+                    <div class="detail-item">
+                        <div class="detail-value">up to 30</div>
+                        <div class="detail-label">Group Size</div>
+                    </div>
+                    <div class="detail-item">
+                        <div class="detail-value">8+</div>
+                        <div class="detail-label">Instruments</div>
+                    </div>
+                </div>
+            </div>
+            <div class="sound-journey-image">
+                <span>Sound Journey Experience<br>Group or Individual Sessions</span>
+            </div>
+        </div>
+    </section>
+
+    <!-- Who This Is For -->
+    <section class="audiences reveal">
+        <div class="container">
+            <h2>Who This Is For</h2>
+            <div class="audiences-grid">
+                <div class="audience-card">
+                    <p>Stress, overwhelm or burnout</p>
+                </div>
+                <div class="audience-card">
+                    <p>Emotional regulation support</p>
+                </div>
+                <div class="audience-card">
+                    <p>Neurodivergent individuals (Autism / ADHD)</p>
+                </div>
+                <div class="audience-card">
+                    <p>Life transitions & change</p>
+                </div>
+                <div class="audience-card">
+                    <p>Non-verbal therapeutic approaches</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Corporate Wellbeing -->
+    <section class="corporate reveal" id="corporate">
+        <div class="corporate-container">
+            <h2>Corporate Wellbeing</h2>
+            <p>In today's fast-paced work environment, nervous system dysregulation is a leading cause of burnout, reduced productivity, and team disconnection. Our corporate programs bring evidence-based music therapy and sound-based interventions directly to your workplace.</p>
+            <p>Whether it's a team session to reset and reconnect, a professional development retreat, or an ongoing wellness program, we tailor every experience to your organisation's needs and culture.</p>
+            <div class="corporate-benefits">
+                <div class="benefit-item">
+                    <h4>Reduced Burnout</h4>
+                    <p>Support nervous system recovery and build resilience</p>
+                </div>
+                <div class="benefit-item">
+                    <h4>Improved Focus</h4>
+                    <p>Enhanced clarity and mental performance</p>
+                </div>
+                <div class="benefit-item">
+                    <h4>Better Collaboration</h4>
+                    <p>Strengthened team connection and psychological safety</p>
+                </div>
+            </div>
+            <div class="corporate-pricing">From $450/session. Monthly retainer available.</div>
+            <button class="btn-primary" onclick="openQuoteModal()">Request a Quote</button>
+        </div>
+    </section>
+
+    <!-- End of Life -->
+    <section class="end-of-life reveal">
+        <div class="end-of-life-container">
+            <h2>Music in Palliative Care</h2>
+            <p>Music therapy in end-of-life care is a gentle, dignified approach to supporting comfort, connection, and legacy. Whether you're caring for a loved one or planning ahead, we offer compassionate, person-centred music-based support during life's most tender transitions.</p>
+            <div class="eol-supports">
+                <div class="eol-support">
+                    <h4>Comfort & Pain Management</h4>
+                    <p>Support symptom management and ease</p>
+                </div>
+                <div class="eol-support">
+                    <h4>Family Connection</h4>
+                    <p>Create meaningful moments together</p>
+                </div>
+                <div class="eol-support">
+                    <h4>Legacy Projects</h4>
+                    <p>Record messages, songs, memories</p>
+                </div>
+            </div>
+            <div class="eol-cta">
+                <a href="#contact" class="btn-secondary">Learn More</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Testimonials -->
+    <section class="testimonials reveal" id="testimonials">
+        <div class="testimonials-container">
+            <h2>What People Say</h2>
+            <div class="testimonials-scroll">
+                <div class="testimonial-card">
+                    <div class="testimonial-stars">★★★★★</div>
+                    <div class="testimonial-quote">"Rodney's music therapy sessions have been transformative for my son. His anxiety has decreased noticeably, and he actually looks forward to each session."</div>
+                    <div class="testimonial-author">Sarah M.</div>
+                    <div class="testimonial-role">Parent, Paediatric Client</div>
+                </div>
+                <div class="testimonial-card">
+                    <div class="testimonial-stars">★★★★★</div>
+                    <div class="testimonial-quote">"The Sound Journey was the most relaxing experience I've had in years. I left feeling completely reset and grounded."</div>
+                    <div class="testimonial-author">James L.</div>
+                    <div class="testimonial-role">Sound Journey Attendee</div>
+                </div>
+                <div class="testimonial-card">
+                    <div class="testimonial-stars">★★★★★</div>
+                    <div class="testimonial-quote">"We brought Rodney in for our team. The impact on morale and focus was immediate. Everyone has asked when he's coming back."</div>
+                    <div class="testimonial-author">Emma T.</div>
+                    <div class="testimonial-role">HR Manager, Tech Company</div>
+                </div>
+                <div class="testimonial-card">
+                    <div class="testimonial-stars">★★★★★</div>
+                    <div class="testimonial-quote">"My mum benefited so much from the music therapy. It gave her peace during a difficult time and brought our family closer together."</div>
+                    <div class="testimonial-author">Robert K.</div>
+                    <div class="testimonial-role">Family Member, Aged Care</div>
+                </div>
+                <div class="testimonial-card">
+                    <div class="testimonial-stars">★★★★★</div>
+                    <div class="testimonial-quote">"As someone with ADHD, traditional talk therapy wasn't working for me. Music therapy helped me in ways I didn't expect."</div>
+                    <div class="testimonial-author">Alex P.</div>
+                    <div class="testimonial-role">Mental Health Client</div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- FAQ -->
+    <section class="faq reveal" id="faq">
+        <div class="container">
+            <h2>Frequently Asked Questions</h2>
+            <div class="faq-container">
+                <div class="faq-item">
+                    <div class="faq-question">
+                        <span>What is music therapy?</span>
+                        <span class="faq-toggle">+</span>
+                    </div>
+                    <div class="faq-answer">
+                        <p>Music therapy is a clinical, evidence-based practice that uses music to support emotional wellbeing, nervous system regulation, mental health, and overall quality of life. It's distinct from music lessons or simply listening to music — it's a therapeutic intervention delivered by qualified professionals.</p>
+                    </div>
+                </div>
+
+                <div class="faq-item">
+                    <div class="faq-question">
+                        <span>What is a Sound Journey?</span>
+                        <span class="faq-toggle">+</span>
+                    </div>
+                    <div class="faq-answer">
+                        <p>A Sound Journey is an immersive, guided experience using therapeutic instruments like singing bowls, gongs, and chimes. It's designed to guide you into deep relaxation, support nervous system regulation, and foster embodied awareness. Sound Journeys can be experienced individually or in groups.</p>
+                    </div>
+                </div>
+
+                <div class="faq-item">
+                    <div class="faq-question">
+                        <span>Is music therapy covered by NDIS?</span>
+                        <span class="faq-toggle">+</span>
+                    </div>
+                    <div class="faq-answer">
+                        <p>Yes. Music therapy can be claimed under NDIS if it's part of your approved support plan. We are NDIS registered providers. We recommend discussing music therapy as a support option with your NDIS planner or local coordinator.</p>
+                    </div>
+                </div>
+
+                <div class="faq-item">
+                    <div class="faq-question">
+                        <span>Do I need musical experience?</span>
+                        <span class="faq-toggle">+</span>
+                    </div>
+                    <div class="faq-answer">
+                        <p>Not at all. Music therapy is for everyone, regardless of musical background or ability. You don't need to play an instrument, sing, or have any musical knowledge. The focus is on your wellbeing, not musical performance.</p>
+                    </div>
+                </div>
+
+                <div class="faq-item">
+                    <div class="faq-question">
+                        <span>Who can benefit from music therapy?</span>
+                        <span class="faq-toggle">+</span>
+                    </div>
+                    <div class="faq-answer">
+                        <p>Music therapy supports people experiencing stress, anxiety, depression, neurodiversity, life transitions, chronic pain, and so much more. It's beneficial across the lifespan — from children to older adults. It's also valuable in acute care, aged care, palliative care, and community settings.</p>
+                    </div>
+                </div>
+
+                <div class="faq-item">
+                    <div class="faq-question">
+                        <span>What happens in a sound healing session?</span>
+                        <span class="faq-toggle">+</span>
+                    </div>
+                    <div class="faq-answer">
+                        <p>You'll be guided into a comfortable lying or seated position. Rodney uses a range of therapeutic instruments to create a soundscape tailored to your needs. Most people enter a deeply relaxed state. Sessions typically last 60–75 minutes, and you'll have time to gently transition back before leaving.</p>
+                    </div>
+                </div>
+
+                <div class="faq-item">
+                    <div class="faq-question">
+                        <span>Where are sessions held?</span>
+                        <span class="faq-toggle">+</span>
+                    </div>
+                    <div class="faq-answer">
+                        <p>Sessions are held at multiple locations across Melbourne, including Calvary Health Care, Monash Health, Humans Being Counselling, and Caring For Kids Clinic. We also offer private sessions in St Kilda East and are flexible about accommodating your needs.</p>
+                    </div>
+                </div>
+
+                <div class="faq-item">
+                    <div class="faq-question">
+                        <span>What qualifications does Rodney have?</span>
+                        <span class="faq-toggle">+</span>
+                    </div>
+                    <div class="faq-answer">
+                        <p>Rodney holds a Master of Music Therapy, Bachelor of Psychology & Management, and Certificate in Integral Sound Healing. He's a Registered Music Therapist (RMT) since 2017 and NDIS Registered. He's also a classically trained musician with over 8 years of clinical experience.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- CTA Banner -->
+    <section class="cta-banner reveal">
+        <h2>A grounded, human approach to therapy and sound.</h2>
+        <div class="cta-buttons">
+            <button class="btn-primary" onclick="openBookingModal()">Book a Session</button>
+            <a href="#contact" class="btn-secondary">Get in Touch</a>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section class="contact reveal" id="contact">
+        <div class="container">
+            <h2>Let's Connect</h2>
+            <div class="contact-container">
+                <form class="contact-form" onsubmit="handleContactForm(event)">
+                    <div class="form-group">
+                        <label for="name">Name</label>
+                        <input type="text" id="name" name="name" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="email">Email</label>
+                        <input type="email" id="email" name="email" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="phone">Phone</label>
+                        <input type="tel" id="phone" name="phone">
+                    </div>
+                    <div class="form-group">
+                        <label for="service">Service Interest</label>
+                        <select id="service" name="service" required>
+                            <option value="">Select a service</option>
+                            <option value="music-therapy">Music Therapy</option>
+                            <option value="sound-journey">Sound Journey</option>
+                            <option value="workshop">Workshop & Event</option>
+                            <option value="corporate">Corporate Wellbeing</option>
+                            <option value="other">Other</option>
+                        </select>
+                    </div>
+                    <div class="form-group">
+                        <label for="message">Message</label>
+                        <textarea id="message" name="message" required></textarea>
+                    </div>
+                    <button type="submit" class="btn-primary">Send Message</button>
+                </form>
+
+                <div class="contact-details">
+                    <div class="detail-block">
+                        <h3>Location</h3>
+                        <p>St Kilda East<br>Melbourne, VIC 3183<br>Australia</p>
+                    </div>
+                    <div class="detail-block">
+                        <h3>Contact</h3>
+                        <p>Email: <a href="mailto:info@integralsound.com.au" style="color: var(--gold); text-decoration: none;">info@integralsound.com.au</a></p>
+                        <p>Phone: <a href="tel:+61390000000" style="color: var(--gold); text-decoration: none;">+61 3 9000 0000</a></p>
+                    </div>
+                    <div class="detail-block">
+                        <h3>Hours</h3>
+                        <p>Monday–Friday: 9am–6pm<br>Saturday: By appointment<br>Sunday: Closed</p>
+                    </div>
+                    <div class="detail-block">
+                        <h3>Credentials</h3>
+                        <p>NDIS Registered Provider<br>Registered Music Therapist (RMT)<br>ABN: 12 345 678 901</p>
+                    </div>
+                    <div class="contact-socials">
+                        <a href="#" class="social-link" aria-label="Instagram">f</a>
+                        <a href="#" class="social-link" aria-label="Facebook">in</a>
+                        <a href="#" class="social-link" aria-label="LinkedIn">tw</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <div class="footer-content">
+            <p>&copy; 2026 Music Therapy Hub × Integral Sound. All rights reserved.</p>
+            <p><a href="#" style="color: var(--gold); text-decoration: none;">Privacy Policy</a> | <a href="#" style="color: var(--gold); text-decoration: none;">Terms of Service</a></p>
+            <div class="footer-abn">ABN: 12 345 678 901 | Registered Music Therapist (RMT) | NDIS Registered</div>
+        </div>
+    </footer>
+
+    <!-- Booking Modal -->
+    <div class="modal" id="bookingModal">
+        <div class="modal-content">
+            <div class="modal-header">
+                <h2>Book a Session</h2>
+                <button class="modal-close" onclick="closeModal()" aria-label="Close booking modal">+</button>
+            </div>
+            <form onsubmit="handleBookingForm(event)">
+                <div class="form-group">
+                    <label for="booking-name">Name</label>
+                    <input type="text" id="booking-name" name="name" required>
+                </div>
+                <div class="form-group">
+                    <label for="booking-email">Email</label>
+                    <input type="email" id="booking-email" name="email" required>
+                </div>
+                <div class="form-group">
+                    <label for="booking-phone">Phone</label>
+                    <input type="tel" id="booking-phone" name="phone" required>
+                </div>
+                <div class="form-group">
+                    <label for="booking-service">Service</label>
+                    <select id="booking-service" name="service" required>
+                        <option value="">Select a service</option>
+                        <option value="music-therapy">Music Therapy (60 min)</option>
+                        <option value="sound-journey">Sound Journey (60–75 min)</option>
+                        <option value="workshop">Workshop & Event</option>
+                        <option value="corporate">Corporate Wellbeing</option>
+                    </select>
+                </div>
+                <div class="form-group">
+                    <label for="booking-date">Preferred Date</label>
+                    <input type="date" id="booking-date" name="date" required>
+                </div>
+                <div class="form-group">
+                    <label for="booking-notes">Notes</label>
+                    <textarea id="booking-notes" name="notes" placeholder="Any additional information..."></textarea>
+                </div>
+                <button type="submit" class="btn-primary">Request Booking</button>
+            </form>
+        </div>
+    </div>
+
+    <!-- Accessibility Toggle -->
+    <button class="accessibility-toggle" onclick="toggleAccessibility()" aria-label="Toggle accessibility settings" title="Accessibility Settings">A</button>
+
+    <script>
+        // Scroll Reveal Animation
+        const revealElements = document.querySelectorAll('.reveal');
+
+        const revealOnScroll = () => {
+            revealElements.forEach(element => {
+                const windowHeight = window.innerHeight;
+                const elementTop = element.getBoundingClientRect().top;
+                const elementVisible = 150;
+
+                if (elementTop < windowHeight - elementVisible) {
+                    element.classList.add('active');
+                }
+            });
+        };
+
+        window.addEventListener('scroll', revealOnScroll);
+        revealOnScroll();
+
+        // Modal Functions
+        function openBookingModal() {
+            document.getElementById('bookingModal').classList.add('active');
+            document.body.style.overflow = 'hidden';
+        }
+
+        function openQuoteModal() {
+            openBookingModal();
+            document.getElementById('booking-service').value = 'corporate';
+        }
+
+        function closeModal() {
+            document.getElementById('bookingModal').classList.remove('active');
+            document.body.style.overflow = 'auto';
+        }
+
+        window.addEventListener('click', (event) => {
+            const modal = document.getElementById('bookingModal');
+            if (event.target === modal) {
+                closeModal();
+            }
+        });
+
+        // FAQ Accordion
+        const faqQuestions = document.querySelectorAll('.faq-question');
+
+        faqQuestions.forEach(question => {
+            question.addEventListener('click', () => {
+                const faqItem = question.parentElement;
+                faqItem.classList.toggle('active');
+
+                faqQuestions.forEach(otherQuestion => {
+                    if (otherQuestion !== question) {
+                        otherQuestion.parentElement.classList.remove('active');
+                    }
+                });
+            });
+        });
+
+        // Form Handlers
+        function handleContactForm(event) {
+            event.preventDefault();
+            alert('Thank you for your message! We\'ll be in touch shortly.');
+            event.target.reset();
+        }
+
+        function handleBookingForm(event) {
+            event.preventDefault();
+            alert('Booking request submitted! We\'ll confirm your session shortly.');
+            closeModal();
+            event.target.reset();
+        }
+
+        // Accessibility Toggle
+        function toggleAccessibility() {
+            document.body.style.fontSize = document.body.style.fontSize === '1.2em' ? '1em' : '1.2em';
+        }
+
+        // Smooth scroll behavior
+        document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+            anchor.addEventListener('click', function (e) {
+                const href = this.getAttribute('href');
+                if (href !== '#') {
+                    e.preventDefault();
+                    const target = document.querySelector(href);
+                    if (target) {
+                        target.scrollIntoView({
+                            behavior: 'smooth'
+                        });
+                    }
+                }
+            });
+        });
+    </script>
+</body>
+</html>
